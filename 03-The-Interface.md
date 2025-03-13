@@ -9,10 +9,11 @@ After [uploading an image folder](https://github.com/rsimon/immarkus/wiki/02-Upl
 7. **Help** leads you back to this wiki page.
 
 
-![Fig 1](update-images/03_the-interface_fig1.png)
+
+![03_the-interface_fig1](https://github.com/user-attachments/assets/50cd4a35-df3e-462f-b729-bc2f7f81c285)  
 **Figure 1.** The IMMARKUS Interface Showing the Image Gallery
 
 In the Image Gallery of your subfolder, you can click **Hide Unannotated** to display only the annotated images. Click the button again to **Show Unannotated** images.
 
-![Fig 2](update-images/03_the-interface_fig2.png)
+![03_the-interface_fig2](https://github.com/user-attachments/assets/a3c536f6-dad1-4cf8-8d36-81d85900e604)  
 **Figure 2.** Hiding an Image without Annotation in the Upper Part by Clicking **Hide Unannotated**; It Can Be Shown Again by Clicking **Show Unannotated** 
