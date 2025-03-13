@@ -39,12 +39,12 @@ You can add and save annotations, relationships, and other content added to impo
 ### Importing IIIF Manifest
 Click **Import IIIF** and paste the URL to a **IIIF Presentation Manifest** into the dialogue box.
 
-![02-fig2](update-images/02_importing-images_fig2.png)  
+![02_importing-images_fig2](https://github.com/user-attachments/assets/1d40a61e-bbb7-4bd6-91b2-ba91955bdda7)  
 **Figure 2.** Pasting IIIF Manifest URL to Import
 
 The imported IIIF folders or canvases will have a IIIF icon displayed on their thumbnails (outlined in blue in **Figure 3**). 
 
-![02-fig3](update-images/02_importing-images_fig3.png)
+![02_importing-images_fig3](https://github.com/user-attachments/assets/5f7eb2ca-dcf3-43b9-b236-45f1292b239b)  
 **Figure 3.** IIIF Icons Shown on the Thumbnails of Imported Folders and Canvases
 
 You can work with IIIF canvases in the same way as with local images.
@@ -61,12 +61,10 @@ In IMMARKUS it is possible to upload one folder with several subfolders and appl
 
 Folders can have several levels of subfolders, as shown in **Figure 4**, the top folder is named after the theme of the main project (i.e. cartographic ethnography) and contains the data model .JSON file (_immarkus.model.json) that applies to all image files in this folder. The subfolders at the next level are named after sub-themes (i.e. maritime frontier, northern frontier, and southwestern frontier). You can store different metadata information at each level of the subfolder structure if needed. At the next level subfolders are divided by the source title (i.e. sanzhen tushuo_painted_atlas_juan 2) and contain images intended for annotation. At this level you could, for example, store the bibliographic information for the source, which could be applied to all the images in this subfolder (**Figure 4**).
 
-![SUBFOLDERS image 2](update-images/02_importing-images_fig5.png)
-**Figure 5.** Subfolder Organization in IMMARKUS
-   
-</br>
+![02_importing-images_fig5](https://github.com/user-attachments/assets/4b8539f2-17b6-40e7-997f-7feb2fda8921)  
+**Figure 5.** Subfolder Organization in IMMARKUS  
 
-![SUBFOLDERS image 3](update-images/02_importing-images_fig6.png)
+![02_importing-images_fig6](https://github.com/user-attachments/assets/001334f5-7851-4ea6-9668-3a1cfe30a9f1)  
 **Figure 6.** Subfolder Metadata
 
 ## Folder Size
