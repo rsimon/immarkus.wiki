@@ -126,7 +126,7 @@ After defining your metadata schemas, you can enter metadata for folders and ima
 
 ## Recording Metadata in the Knowledge Graph
 
-In [Knowledge Graph Mode](07-Exploring-Data-in-Knowledge-Graph.md), you can modify metadata for folders and individual images for both local images and IIIF imports in your workspace. 
+In [Knowledge Graph Mode](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph), you can modify metadata for folders and individual images for both local images and IIIF imports in your workspace. 
 
 In this mode, **subfolders** and **individual images** are represented as nodes, each distinguished by different colors.
 
