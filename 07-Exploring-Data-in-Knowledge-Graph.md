@@ -33,7 +33,7 @@ Hovering over a node highlights its related nodes and edges. When hovering over 
     ![07_exploring-data-in-knowledge-graph_fig5](https://github.com/user-attachments/assets/817acbc8-d850-4b6c-84a4-040a4791f0c7)  
     **Figure 5.** Viewing the Knowledge Graph in Full-screen Mode  
 
-* **Graph Searcher**: Click the **magnify glass** (outlined in blue in **Figure 6**) icon to open the graph search dialog box and enter search conditions. See [Knowledge Graph Search](07-Exploring-Data-in-Knowledge-Graph#knowledge-graph-search) for more more details on graph search and export.
+* **Graph Search**: Click the **magnify glass** (outlined in blue in **Figure 6**) icon to open the graph search dialog box and enter search conditions. See [Knowledge Graph Search](07-Exploring-Data-in-Knowledge-Graph#knowledge-graph-search) for more more details on graph search and export.
 
     ![07_exploring-data-in-knowledge-graph_fig6](https://github.com/user-attachments/assets/4c773fc6-c0ea-46d2-9773-7c7400632a5e)  
     **Figure 6** Opening the Graph Search Dialog Box
