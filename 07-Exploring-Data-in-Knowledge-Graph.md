@@ -10,42 +10,40 @@ To add subfolders as nodes to the default view, see [Show Subfolders as Nodes](h
 
 Use the scroll wheel on your mouse to **zoom** in and out of the knowledge graph. To **pan** the graph across the screen, click on an empty space on the graph and drag your cursor across the screen. 
 
-![07_exploring-data-in-knowledge-graph_fig1](https://github.com/user-attachments/assets/37cb98d5-7aa5-4a2f-8227-f62f5997d0c6)  
+![KG1](update-images/07_exploring-data-in-knowledge-graph_fig1.png)
 **Figure 1.** Default View of Knowledge Graph 
 
 Hovering over a node highlights its related nodes and edges. When hovering over an annotation edge, a tooltip displays the number of annotations connected to the corresponding image.
 
-![07_exploring-data-in-knowledge-graph_fig2](https://github.com/user-attachments/assets/5a20be71-cff6-48e6-96b1-fd01b88e246c)  
+![KG2](update-images/07_exploring-data-in-knowledge-graph_fig2.png)
 **Figure 2.** Highlighting Connections by Hovering Over the Node "platform"
 
-![07_exploring-data-in-knowledge-graph_fig3](https://github.com/user-attachments/assets/eb3c5c91-036e-47cb-bfc8-ad2faad4cd64)  
+![KG3](update-images/07_exploring-data-in-knowledge-graph_fig3.png)
 **Figure 3.** Tooltip Displaying the Number of Annotations Linked to an Image
 
 ## View Options and Controls
 
 * **Legend Panel**:  Displays a guide to what each node and edge represents in the graph.  
-
-    ![07_exploring-data-in-knowledge-graph_fig4](https://github.com/user-attachments/assets/40458d7c-dce9-4a29-b229-a90ad0df176b)  
+    ![KG4](update-images/07_exploring-data-in-knowledge-graph_fig4.png)
     **Figure 4.** Legend Panel in the Knowledge Graph
 
 * **Full Screen Expander**: Click the **expand** button (outlined in blue in **Figure 5**) to view the graph in full-screen mode.  
-
-    ![07_exploring-data-in-knowledge-graph_fig5](https://github.com/user-attachments/assets/b09fa260-6101-476c-bbb7-4f84fa100ca6)  
+    ![KG5](update-images/07_exploring-data-in-knowledge-graph_fig5.png)
     **Figure 5.** Viewing the Knowledge Graph in Full-screen Mode  
 
 * **Graph Searcher**: Click the **magnify glass** (outlined in blue in **Figure 6**) icon to open the graph search dialog box and enter search conditions. See [Knowledge Graph Search](07-Exploring-Data-in-Knowledge-Graph#knowledge-graph-search) for more more details on graph search and export.
 
-    ![07_exploring-data-in-knowledge-graph_fig6](https://github.com/user-attachments/assets/b5879730-9155-44b6-8e51-300fb82b1cde)  
+    ![KG6](update-images/07_exploring-data-in-knowledge-graph_fig6.png)
     **Figure 6** Opening the Graph Search Dialog Box
 
 * **Settings**: Click the **Settings** button to customize the knowledge graph view (see [Settings](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#settings)). 
     
-    ![07_exploring-data-in-knowledge-graph_fig7](https://github.com/user-attachments/assets/9513794f-1a96-422b-8daa-09f6d9508176)
+    ![KG7](update-images/07_exploring-data-in-knowledge-graph_fig7.png)
     **Figure 7** Adjusting the Knowledge Graph View in the Settings Panel 
 
 * **Details Panel**: Clicking on a node expands a panel on the right, allowing you to explore related annotations, images, relations, and metadata. You can also navigate to the image **Annotation Mode** from here.
 
-    ![07_exploring-data-in-knowledge-graph_fig8](https://github.com/user-attachments/assets/d23ead1d-40de-4be0-ba08-40c29238a3fd)
+    ![KG8](update-images/07_exploring-data-in-knowledge-graph_fig8.png)
     **Figure 8** Navigating Details Panel for the Seleted Entity Class "city_wall"
 
 
@@ -57,35 +55,33 @@ From Settings you can change the way the data is displayed. Clicking on the **Se
 
 You can choose to visualize your data in **Hierarchy & Annotations** mode, which shows the data model structure and entity annotations, or in **Relationships** mode, which shows the relationship annotations you created between entity classes. 
 
-![KG6](update-images/07_exploring-data-in-knowledge-graph_fig6.png)
-**Figure 6.** Choosing **Hierarchy & Annotations** Mode for the Knowledge Graph
+![KG9](update-images/07_exploring-data-in-knowledge-graph_fig9.png)
+**Figure 9.** Choosing **Hierarchy & Annotations** Mode for the Knowledge Graph
 
 
 ## Hide Labels 
 
-**Hide labels** hides text labels from the graph. You can further choose to only hide **Image** labels or **Entity Class** lables. You can view the labels by hovering over nodes (**Figure 7**). 
+**Hide labels** hides text labels from the graph. You can further choose to only hide **Image** labels or **Entity Class** lables. You can view the labels by hovering over nodes (**Figure 10**). 
 
-![KG7](update-images/07_exploring-data-in-knowledge-graph_fig7.png)
-**Figure 7.** Hiding Image Labels in Knowledge Graph with the Label 光緒_代州志_36.jpg Made Visible by Hovering over the Node 
+![KG10](update-images/07_exploring-data-in-knowledge-graph_fig10.png)
+**Figure 10.** Hiding Image Labels in the Knowledge Graph with the Label *康熙_隰州志_30.png* Made Visible by Hovering over the Node 
 
 ## Show Subfolders as Nodes  
 
-**Show subfolders as nodes** allows you to see the distribution of your images and entities across subfolders on the graph (crimson nodes on **Figure 8**)
+**Show subfolders as nodes** allows you to see the distribution of your images and entities across subfolders on the graph (crimson nodes on **Figure 11**)
  
-![KG8](update-images/07_exploring-data-in-knowledge-graph_fig8.png)
-**Figure 8.** Showing Subfolders as Nodes  
-
-By clicking a subfolder node, you can view the total number of images in the folder and access its metadata. To navigate to the subfolder, click the **Open** button (outlined in blue). When you return to the Knowledge Graph page, the browser memory will retain the selected node. 
- 
-![KG9](update-images/07_exploring-data-in-knowledge-graph_fig9.png)
-**Figure 9.** Selecting a Subfolder Node to View Its Metadata 
+![KG11](update-images/07_exploring-data-in-knowledge-graph_fig11.png)
+**Figure 11.** Showing Subfolders as Nodes  
 
 ## Hide Unconnected Nodes  
 
 **Hide unconnected nodes** hides unused entity classes and images without entity annotations and makes the graph less cluttered and focused on annotated content. 
 
-![KG10](update-images/07_exploring-data-in-knowledge-graph_fig10.png)
-**Figure 10.** Hiding Unconnected Nodes
+![KG12a](update-images/07_exploring-data-in-knowledge-graph_fig12a.png)
+**Figure 12a.** Before Selecting "Hide unconnected nodes": Image Nodes without Annotations Displayed as Unconnected Nodes in the Graph
+
+![KG12b](update-images/07_exploring-data-in-knowledge-graph_fig12b.png)
+**Figure 12b.** After Selecting "Hide unconnected nodes": Image Nodes without Annotations are Hidden from the Graph
 
 # Nodes
 You can inspect individual nodes, move them, and pin them on the knowledge graph (**Figure 2**).  Click and drag a node to pin it on the knowledge graph. To unpin a node, click on the pin icon at the bottom of the screen (circled in blue). 
@@ -94,7 +90,7 @@ You can inspect individual nodes, move them, and pin them on the knowledge graph
 **Figure 2.** Pinning a Node (Tower) on the Knowledge Graph 
 
 
-### Entity Class Nodes 
+## Entity Class Nodes 
 
 To see all annotations of a specific entity class click on an entity class node (in this case _stair_) (**Figure 3**). You can see an overview of the related annotations and relationships for this entity class. You can access the individual annotations by clicking on the **open image icon** (circled in **Figure 3**). IMMARKUS will then take you to the individual image in the [Image Gallery](https://github.com/rsimon/immarkus/wiki/03-The-Interface). When you return to the Knowledge Graph, the browser memory will have retained the selected view and node.
 
@@ -102,7 +98,7 @@ To see all annotations of a specific entity class click on an entity class node 
 **Figure 3.** Clicking on an Individual Entity Class to Select it
 
 
-### Image Nodes 
+## Image Nodes 
 
 If you want to see all entity classes and relationships annotated on an individual image, click on an image node (**Figure 4**). You can access the image by clicking on the **open image icon** (circled in **Figure 4**). IMMARKUS will then take you to the individual image in the [Image Gallery](https://github.com/rsimon/immarkus/wiki/03-The-Interface). When you return to the Knowledge Graph, the browser memory will have retained the selected view and node. 
 
@@ -116,6 +112,12 @@ To view and modify image metadata in the **Knowledge Graph** view, select an ima
 
 To deselect a node in order to explore other nodes, click any where outside the selection or close the right panel.
 
+## Subfolder Nodes 
+
+By clicking a subfolder node, you can view the total number of images in the folder and access its metadata. To navigate to the subfolder, click the **Open** button (outlined in blue). When you return to the Knowledge Graph page, the browser memory will retain the selected node. 
+ 
+![KG9](update-images/07_exploring-data-in-knowledge-graph_fig9.png)
+**Figure 9.** Selecting a Subfolder Node to View Its Metadata 
 
 
 
