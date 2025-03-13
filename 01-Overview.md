@@ -79,4 +79,4 @@ IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relat
 ![01_overview_fig7](https://github.com/user-attachments/assets/a64d87a5-0608-4d59-b22a-8af39e25074d)  
 **Figure 7.** Navigating Annotations in Knowledge Graph Mode in IMMARKUS
 
-* Read more about [Exploring Data in Knowledge Graph](07-Exploring-Data-in-Knowledge-Graph.md)
+* Read more about [Exploring Data in Knowledge Graph](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph)
