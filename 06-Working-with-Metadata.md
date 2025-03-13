@@ -8,8 +8,7 @@ You can create a metadata schema in the **Data Model** view. You can record meta
 
 1. In the **Data Model** view, go to the **Folder Metadata** tab and click **New Folder Schema**. 
 
-    <img width="1189" alt="Screenshot for folder metadata setting" src="update-images/06_working-with-Metadata_fig1.png">
-
+    ![06_working-with-Metadata_fig1](https://github.com/user-attachments/assets/5e145140-f4de-4e07-9834-e16e8d133003)  
     **Figure 1**. Examples of Folder Metadata Schemas
 
 2.  Metadata categories are added in the same way as properties for entity classes with similar [property options](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options).  
@@ -36,13 +35,12 @@ A metadata schema for individual images can be added in the same way as metadata
 
 1. Go to **Image Metadata** and click **New Image Schema**. 
 
-   <img width="917" alt="Screenshot 2024-03-03 at 01 21 41" src="update-images/06_working-with-Metadata_fig5.png">
-
+   ![06_working-with-Metadata_fig5](https://github.com/user-attachments/assets/5f392dd9-442a-4e90-95e8-50e221d651f4)  
     **Figure 5.**  Creating a Metadata Schema for Individual Images
 
 2. Define **Property Name** and select **Data Type**. Click **Save Property**. 
 
-   ![06-fig6](update-images/06_working-with-Metadata_fig6.PNG)  
+   ![06_working-with-Metadata_fig6](https://github.com/user-attachments/assets/0d4f507d-67bd-4a05-ac6c-8727267d82d7)  
     **Figure 6.** Setting a Data Type in a Metadata Schema for Individual Images
 
 # Importing Data Models for Metadata
@@ -51,7 +49,7 @@ A metadata schema for individual images can be added in the same way as metadata
 ## Importing an Image Metadata Model 
 To import an image metadata model click **Import Model** under **Image Metadata** (**Figure 7**).
 
-![import image metadata 1](update-images/06_working-with-Metadata_fig7.png)
+![06_working-with-Metadata_fig7](https://github.com/user-attachments/assets/c7ef8cd6-901b-48c3-84ed-dcac38bcd764)
 **Figure 7**. Importing a Model for Image Metadata
 
 From the pop-up window you can upload an image metadata model (**Figure 8**) or replace the current schema. You can also indicate how duplicates should be handled (**Figure 9**).
@@ -76,8 +74,7 @@ When importing an image metadata model, you can choose to import from preset ima
 
 To import a folder metadata model, click the **Import Model** button under **Folder Metadata** (in blue on **Figure 11**).
 
-
-![06-fig11](update-images/06_working-with-Metadata_fig11.png)
+![06_working-with-Metadata_fig11](https://github.com/user-attachments/assets/75013adf-44de-40db-921c-b37adb3d826f)  
 **Figure 11.** Importing a Model for Folder Metadata
 
 The pop-up is identical to the one in **Image Metadata** (**Figures 8** and **9**) and you can select from the same options. The preset options include ‘artwork’, ‘historical printed text’, ‘journal article’, and ‘modern monograph’  (**Figure 12**).
@@ -97,17 +94,17 @@ After defining your metadata schemas, you can enter metadata for folders and ima
 
 2. Select a schema for your metadata on the right panel and enter the metadata for the selected folder. After you are done, be sure to click **Save Metadata**. 
 
-    ![Screenshot (191)](https://github.com/rsimon/immarkus/assets/128056738/4042f4ab-917c-468d-bb93-a9b71fff9840)
+    ![Screenshot (191)](https://github.com/rsimon/immarkus/assets/128056738/4042f4ab-917c-468d-bb93-a9b71fff9840)  
     **Figure 13**. Recording Folder Metadata in the Image Gallery
 
 3. For IIIF imports, the embedded metadata will be retrieved automatically. You can view the folder manifest metadata in the right panel (**Figure 14**).
    
-   ![06_Fig-14](update-images/06_working-with-Metadata_fig14.png)
+   ![06_working-with-Metadata_fig14](https://github.com/user-attachments/assets/5606a981-999e-4aa8-b460-2cfed6e09a4b)  
    **Figure 14**. Viewing the Embedded Manifest Metadata of an Imported IIIF Folder
    
    You can also edit and save metadata using your own schema (**Figure 15**).  
 
-   ![06_Fig-15](update-images/06_working-with-Metadata_fig15.png)
+   ![06_working-with-Metadata_fig15](https://github.com/user-attachments/assets/84d3145b-bbd5-46cf-bbbc-b4cf528da8cd)  
    **Figure 15**. Editing the Folder Metadata of an IIIF Import with a Preset Schema
 
 ## Recording Individual Image Metadata in the Image Gallery 
@@ -118,11 +115,13 @@ After defining your metadata schemas, you can enter metadata for folders and ima
     **Figure 16.** Recording Image Metadata in the Image Gallery   
 
 3. For IIIF imports, the resource may be structured as a manifest per canvas. Embedded metadata is automatically retrieved and can be viewed in the right panel (**Figure 17**).
-   ![06_Fig-17](update-images/06_working-with-Metadata_fig17.png)
+
+   ![06_working-with-Metadata_fig17](https://github.com/user-attachments/assets/0c18e2b2-a7be-4597-9e75-69e22d7fe467)  
    **Figure 17**. Viewing the Embedded Manifest Metadata of an Imported IIIF Image
    
    You can also edit and save metadata using your own schema (**Figure 18**).  
-   ![06_Fig-18](update-images/06_working-with-Metadata_fig18.png)
+   
+   ![06_working-with-Metadata_fig18](https://github.com/user-attachments/assets/0f8e144c-1505-49ae-8007-b07e0ae1fda0)  
    **Figure 18**. Editing the Image Metadata of an IIIF Import with a Preset Schema
 
 ## Recording Metadata in the Knowledge Graph
@@ -133,24 +132,24 @@ In this mode, **subfolders** and **individual images** are represented as nodes,
 
 Clicking a **subfolder** node displays its metadata in the right panel. You can modify the information directly within the panel.
 
-![06_Fig-19](update-images/06_working-with-Metadata_fig19.png)
+![06_working-with-Metadata_fig19](https://github.com/user-attachments/assets/3b11311a-c693-40e2-8a9a-d65557ca7f5d)  
    **Figure 19**. Editing the Metadata of an Image Folder with a Preset Schema
 
 Clicking an **image** node reveals its annotations, relations, and metadata in the right panel. You can modify the metadata information by selecting the **Metadata** tab.
 
-![06_Fig-20](update-images/06_working-with-Metadata_fig20.png)
+![06_working-with-Metadata_fig20](https://github.com/user-attachments/assets/1473e68d-b7de-4578-87f9-a54f0a1b324d)  
    **Figure 20**. Editing the Metadata of a Individual Image with a Preset Schema
 
 The process is the same for IIIF imports.
 
 Clicking a **subfolder** node retrieves and displays the IIIF embedded metadata. You can switch to the **My** tab to modify the metadata using your preferred schema. 
 
-![06_Fig-21](update-images/06_working-with-Metadata_fig21.png)
+![06_working-with-Metadata_fig21](https://github.com/user-attachments/assets/3f472849-7227-4586-9279-a991160fb0d8)  
    **Figure 21**. Editing the Metadata of a IIIF Image Folder with a Preset Schema
 
 Clicking an **image** node, it reveals annotations, relations, and metadata in the right panel. You can modify the metadata by selecting the **Metadata** tab and switching to the **My** tab to apply your preferred schema. 
 
-![06_Fig-22](update-images/06_working-with-Metadata_fig22.png)
+![06_working-with-Metadata_fig22](https://github.com/user-attachments/assets/05c66955-b30c-47fd-be5f-43280d7f19ca)  
    **Figure 22**. Editing the Metadata of an IIIF Individual Image with a Preset Schema
 
 ## Recording Metadata in Annotation Mode
@@ -159,5 +158,5 @@ You can also enter metadata for individual images in the annotation mode. Click 
 
 For IIIF imports, as with the [Folder Metadata](#Recording-Folder-Metadata-in-the-Image-Gallery) and [Individual Image Metadata](#Recording-Individual-Image-Metadata-in-the-Image-Gallery), you can view the embedded metadata or edit it using your own schema.
 
-![06_Fig-23](update-images/06_working-with-Metadata_fig23.png)
+![06_working-with-Metadata_fig23](https://github.com/user-attachments/assets/3225f27e-3dc9-4aa3-9ff3-8800ab0a5358)  
 **Figure 23.** Recording Image Metadata in the Annotation Mode
