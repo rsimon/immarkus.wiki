@@ -10,40 +10,42 @@ To add subfolders as nodes to the default view, see [Show Subfolders as Nodes](h
 
 Use the scroll wheel on your mouse to **zoom** in and out of the knowledge graph. To **pan** the graph across the screen, click on an empty space on the graph and drag your cursor across the screen. 
 
-![KG1](update-images/07_exploring-data-in-knowledge-graph_fig1.png)
+![07_exploring-data-in-knowledge-graph_fig1](https://github.com/user-attachments/assets/37cb98d5-7aa5-4a2f-8227-f62f5997d0c6)  
 **Figure 1.** Default View of Knowledge Graph 
 
 Hovering over a node highlights its related nodes and edges. When hovering over an annotation edge, a tooltip displays the number of annotations connected to the corresponding image.
 
-![KG2](update-images/07_exploring-data-in-knowledge-graph_fig2.png)
+![07_exploring-data-in-knowledge-graph_fig2](https://github.com/user-attachments/assets/5a20be71-cff6-48e6-96b1-fd01b88e246c)  
 **Figure 2.** Highlighting Connections by Hovering Over the Node "platform"
 
-![KG3](update-images/07_exploring-data-in-knowledge-graph_fig3.png)
+![07_exploring-data-in-knowledge-graph_fig3](https://github.com/user-attachments/assets/eb3c5c91-036e-47cb-bfc8-ad2faad4cd64)  
 **Figure 3.** Tooltip Displaying the Number of Annotations Linked to an Image
 
 ## View Options and Controls
 
 * **Legend Panel**:  Displays a guide to what each node and edge represents in the graph.  
-    ![KG4](update-images/07_exploring-data-in-knowledge-graph_fig4.png)
+
+    ![07_exploring-data-in-knowledge-graph_fig4](https://github.com/user-attachments/assets/40458d7c-dce9-4a29-b229-a90ad0df176b)  
     **Figure 4.** Legend Panel in the Knowledge Graph
 
 * **Full Screen Expander**: Click the **expand** button (outlined in blue in **Figure 5**) to view the graph in full-screen mode.  
-    ![KG5](update-images/07_exploring-data-in-knowledge-graph_fig5.png)
+
+    ![07_exploring-data-in-knowledge-graph_fig5](https://github.com/user-attachments/assets/b09fa260-6101-476c-bbb7-4f84fa100ca6)  
     **Figure 5.** Viewing the Knowledge Graph in Full-screen Mode  
 
 * **Graph Searcher**: Click the **magnify glass** (outlined in blue in **Figure 6**) icon to open the graph search dialog box and enter search conditions. See [Knowledge Graph Search](07-Exploring-Data-in-Knowledge-Graph#knowledge-graph-search) for more more details on graph search and export.
 
-    ![KG6](update-images/07_exploring-data-in-knowledge-graph_fig6.png)
+    ![07_exploring-data-in-knowledge-graph_fig6](https://github.com/user-attachments/assets/b5879730-9155-44b6-8e51-300fb82b1cde)  
     **Figure 6** Opening the Graph Search Dialog Box
 
 * **Settings**: Click the **Settings** button to customize the knowledge graph view (see [Settings](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#settings)). 
     
-    ![KG7](update-images/07_exploring-data-in-knowledge-graph_fig7.png)
+    ![07_exploring-data-in-knowledge-graph_fig7](https://github.com/user-attachments/assets/9513794f-1a96-422b-8daa-09f6d9508176)
     **Figure 7** Adjusting the Knowledge Graph View in the Settings Panel 
 
 * **Details Panel**: Clicking on a node expands a panel on the right, allowing you to explore related annotations, images, relations, and metadata. You can also navigate to the image **Annotation Mode** from here.
 
-    ![KG8](update-images/07_exploring-data-in-knowledge-graph_fig8.png)
+    ![07_exploring-data-in-knowledge-graph_fig8](https://github.com/user-attachments/assets/d23ead1d-40de-4be0-ba08-40c29238a3fd)
     **Figure 8** Navigating Details Panel for the Seleted Entity Class "city_wall"
 
 
