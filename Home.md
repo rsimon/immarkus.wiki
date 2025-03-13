@@ -1,8 +1,7 @@
 IMMARKUS is a semantic image annotation tool that allows you to assemble and organize image collections and their metadata, create custom ontologies to annotate images, identify specific image regions using ontological concepts, and add relationships between elements in and across your images. It also includes a powerful knowledge graph to visualize and query images, annotations, relationships, and metadata.  
 
-<img width="1427" alt="IMMARKUS interface screenshot" src="update-images/00_home_fig1.png">
 
-
+![00_home_fig1](https://github.com/user-attachments/assets/91ac282a-ea94-4b9d-a120-9132696e288c)
 **Figure 1**. Annotating Shanxi City Walls and Military Forts in IMMARKUS
 
 
