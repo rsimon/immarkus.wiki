@@ -11,8 +11,8 @@ In an IMMARKUS hierarchical data model, you can define common properties that ar
 To create entities and properties in the data model mode, enter the data model mode by clicking **Data Model** on your left side bar.
 
 1. On the upper menu bar you will see that you are editing entity classes. Click **Create New Entity Class**.
-
-    ![Fig 1](update-images/04_designing-a-data-model_fig1.png)    
+ 
+    ![04_designing-a-data-model_fig1](https://github.com/user-attachments/assets/8b9bec2c-1aa6-4ce0-b5f2-202aad8a5474)  
     **Figure 1**. Creating Entities in the Data Model Mode
 
 2. Click **Entity Class** and name the entity class (e.g. "bridge”).
@@ -92,7 +92,7 @@ In **Figure 5 and 6**, the child class named "city_gate" inherits all the proper
 In the Properties editor, it looks like this entity does not have any properties. This means no particular property has been added to this child class. The child class city_gate inherited all the properties from its parent class (outlined in blue) as shown on the right panel in **Figure 6**.
 
 
-![04-fig6](update-images/04_designing-a-data-model_fig6.png)
+![04_designing-a-data-model_fig6](https://github.com/user-attachments/assets/d1f800d3-4291-42ab-86d3-7757412617b4)  
 **Figure 6.**  The Child Class "city_gate" Inherits Properties from its Parent Class "obj_part" 
 
 
@@ -110,8 +110,7 @@ The entity classes for which you have created child classes have a drop-down men
 
 Classes that do not have children do not have a drop-down menu (blue square in **Figure 7**).  
 
-
-![04-fig7](update-images/04_designing-a-data-model_fig7.png)
+![04_designing-a-data-model_fig7](https://github.com/user-attachments/assets/f6fd1113-1815-4c30-ab68-8bed0b800f72)  
 **Figure 7.** Entity Classes in the Data Model
 
 # Creating Relationships between Entities in the Data Model Mode
@@ -122,20 +121,18 @@ In **Data Model**, you can define connections between two entity classes through
 
 2. Click **Add Relationship Type** to define a new relationship.
 
-    ![Fig 8](update-images/04_designing-a-data-model_fig8.png)
+    ![04_designing-a-data-model_fig8](https://github.com/user-attachments/assets/86a4037e-afbb-4853-963f-28bbfb1048a4)  
     **Figure 8.** Creating Relationships in the Data Model Mode
 
 3. You can enter a name for the relationship and specify whether it is directional. In directional relationships, the source and target have defined roles. In non-directional ones, IMMARKUS still assigns a source and target, with the first selected entity as the source and the second as the target.
 
-    ![Fig 9](update-images/04_designing-a-data-model_fig9.png)
+    ![04_designing-a-data-model_fig9](https://github.com/user-attachments/assets/1ae006ac-5576-466b-b316-c97fcbc36920)  
     **Figure 9.** Defining the Relationship Name, Direction, and Description
 
 4. You can restrict the relationship to specific source and target entity classes.
 
-    ![Fig 10](update-images/04_designing-a-data-model_fig10.png)
+    ![04_designing-a-data-model_fig10](https://github.com/user-attachments/assets/4577a0bd-e524-4bcb-9890-68251ca94ab8)  
     **Figure 10.** Restricting Entity Classes for the Source and Target in the Example Relationship "spans"
-
-
 
 # Importing an Entity Class Model
 
@@ -143,7 +140,7 @@ If you want to reuse data models that you developed in other projects, you can i
 
 To import an entity class data model, click **Import Model** (blue square in **Figure 11**).  
 
-![import model image 1](update-images/04_designing-a-data-model_fig11.png)  
+![04_designing-a-data-model_fig11](https://github.com/user-attachments/assets/f6df94b0-c37b-44f6-9cfc-2ca87fb378b2)  
 **Figure 11.** Importing an Entity Class Data Model 
 
 From the pop-up window you can import a model or replace the current model. Keep in mind that replacing an existing schema will remove all its entity classes (**Figure 12**).
