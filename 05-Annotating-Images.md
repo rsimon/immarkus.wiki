@@ -3,7 +3,7 @@ To add annotations to your images, click the subfolder containing the images you
 # Overview
 
 The following functionalities are available in the annotation mode (numbers correspond to those in **Figure 1**) 
-1.	[Add an image](https://github.com/rsimon/immarkus/wiki/02-Uploading-Images)
+1.	[Add an image](https://github.com/rsimon/immarkus/wiki/02-Importing-Images)
 2.	Browse the images in the same subfolder / click arrows to display the previous or next image 
 3.	Rotate image 90° to the left or to the right 
 4.	Zoom in or zoom out of an image
