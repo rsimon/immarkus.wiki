@@ -10,7 +10,7 @@ To add subfolders as nodes to the default view, see [Show Subfolders as Nodes](h
 
 Use the scroll wheel on your mouse to **zoom** in and out of the knowledge graph. To **pan** the graph across the screen, click on an empty space on the graph and drag your cursor across the screen. 
 
-![KG1](update-images/07_exploring-data-in-knowledge-graph_fig1.png)
+![KG1](update-images/07_exploring-data-in-knowledge-graph_fig1.png)  
 **Figure 1.** Default View of Knowledge Graph 
 
 When hovering over a node, related nodes and edges will be highlighted. If you hover over an annotation edge, a tooltip will display the number of annotations connected to the image the edge represents.
@@ -23,13 +23,13 @@ When hovering over a node, related nodes and edges will be highlighted. If you h
 * **Full Screen Expander**: Click the **Expand** button to view the graph in full-screen mode.  
     **Figure 3.** Toggle  Fullscreen
 
-* **Graph Searcher**: Click the **magnify** icon to open the graph search dialog box and enter search conditions. See [Knowledge Graph Search](07-Exploring-Data-in-Knowledge-Graph#knowledge-graph-search) for more information about graph search and export.
+* **Graph Searcher**: Click the **magnify** icon to open the graph search dialog box and enter search conditions. See [Knowledge Graph Search](07-Exploring-Data-in-Knowledge-Graph#knowledge-graph-search) for more information about graph search and export.  
     **Figure 4** Graph Search
 
 * **Settings**: You can also make changes to the default view using the buttons at the bottom right of the screen (see [Settings](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#settings)). 
     **Figure 5** Settings
 
-* **Details Panel**: When clicking on a node, a panel will expand from the right, allowing you to navigate related annotations, images, relations, and metadata. You can also redirect to the image annotation mode from here.
+* **Details Panel**: When clicking on a node, a panel will expand from the right, allowing you to navigate related annotations, images, relations, and metadata. You can also redirect to the image annotation mode from here.  
     **Figure 6** Details Panel
 
 
