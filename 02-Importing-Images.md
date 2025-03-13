@@ -33,7 +33,7 @@ You can add and save annotations, relationships, and other content added to impo
 ➡️Explore [Navigating the IIIF Landscape: A Guide to Finding Images & Manifests](https://liiive.now/blog/2025-02-navigating-the-iiif-landscape/)
 
 **Need quick help working with IIIF resources in IMMARKUS?**  
-➡️Check out [Troubleshooting IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports.md)
+➡️Check out [Troubleshooting IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports)
 
 
 ### Importing IIIF Manifest
