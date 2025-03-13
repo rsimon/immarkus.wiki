@@ -16,7 +16,8 @@ The following functionalities are available in the annotation mode (numbers corr
 11. List your annotations
 12. Add or edit [individual image metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata)
 
-![05-fig1](update-images/05_annotating-images_fig1.png)  
+
+![05_annotating-images_fig1](https://github.com/user-attachments/assets/2cb8b60b-691f-4661-83ff-e10c466dba9a)  
 **Figure 1.** Annotation Mode
 
 
@@ -39,7 +40,7 @@ Additionally, we are developing advanced **Smart Selection Tools**, which will b
 * Box – Draw an approximate box around the object.
 * Magnetic Outline – Click to add points along the edge of an object. The outline snaps to the contour.
 
-    ![05-fig2](update-images/05_annotating-images_fig2.png)  
+    ![05_annotating-images_fig2](https://github.com/user-attachments/assets/2b2457b7-147d-4ae9-8e52-31fc94c30042)  
     **Figure 2.** Smart Selection Tools (Coming Soon)
 
 
@@ -120,14 +121,14 @@ You can add a note to a selected part of your image. This is useful if you want 
 Select a part of your image and [draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations). 
 You will see the **Add Tag** and **Add Note** buttons in the panel on the right. 
 
-![05-Fig 9](update-images/05_annotating-images_fig9.png)  
+![05_annotating-images_fig9](https://github.com/user-attachments/assets/875e931b-d071-458d-bbfc-2378c507e731)  
 **Figure 9.** Adding a Note to a Selected Image Part
 
 Click **Add Note**. Be sure to click **Save** after writing your note.
 
 You can also add a note to any image selection that you have already annotated. Select the annotation, and then scroll down to the bottom and click the **Add Note** button (in bue on **Figure 10**). This is useful if you want to add a note unrelated to existing properties or want to add extra information for future reference.
 
-![05-Fig 10](update-images/05_annotating-images_fig10.png)  
+![05_annotating-images_fig10](https://github.com/user-attachments/assets/85024ddb-a133-4dae-9c0c-736961ebd59b)  
 **Figure 10.** Adding a Note to a Selection of an Image with an Existing Tag
 
 # Adding Relationships between Entities
@@ -138,44 +139,48 @@ You can define connections between two annotations either in the same image or i
 
 2. Click **Relation** in the upper menu bar.
 
-    ![05-Fig 11](update-images/05_annotating-images_fig11.png)  
+    ![05_annotating-images_fig11](https://github.com/user-attachments/assets/ef0d6291-31eb-445b-a2f6-dc7e53f9ed0d)  
     **Figure 11.** Selecting the Source Annotation in a Relationship
 
 3. Select the target entity.
-    ![05-Fig 12](update-images/05_annotating-images_fig12.png)  
+
+    ![05_annotating-images_fig12](https://github.com/user-attachments/assets/be6ed08d-2daa-47f7-b8e7-7552e0a63231)  
     **Figure 12.** Selecting the Target Annotation in a Relationship
 
 4. Choose from existing relationships, or click **Create New Type** to define a new relationship.
-    ![05-Fig 13](update-images/05_annotating-images_fig13.png)  
+
+    ![05_annotating-images_fig13](https://github.com/user-attachments/assets/5da2a35b-1848-4a9e-a13f-c9fdafc52c71)  
     **Figure 13.** Defining the Relationship Type between the Selected Annotations
 
 5. To create a new relationship type, enter the relationship name, specify if it is directed, and set restrictions for source and/or target entity classes if desired.
 
-    ![05-Fig 14](update-images/05_annotating-images_fig14.png)  
+    ![05_annotating-images_fig14](https://github.com/user-attachments/assets/f09c400f-a7c7-4f70-b7cc-be7b3fc7d002)  
     **Figure 14.** Creating a New Relationship Type in **Annotation Mode**
 
 
 # Listing and Filtering Annotations and Relations
 In annotation mode, you can view all annotated entities and defined relationships in the **List** panel. You can filter the list view based on **Entity Classes** or **Relationship Types**.
 
-![05-Fig 15](update-images/05_annotating-images_fig15.png)  
+
+![05_annotating-images_fig15](https://github.com/user-attachments/assets/c17d4879-286b-4d77-8b62-04e759654009)  
 **Figure 15.** Navigating All Annotations and Relations in the **List** Panel
 
 You can click the source or target thumbnail in the **List** panel to locate the annotation in the image.
 
-![05-Fig 16](update-images/05_annotating-images_fig16.png)  
+![05_annotating-images_fig16](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
 **Figure 16.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
 
 In the **List** panel, you can click the pencil icon at the bottom right of the annotation card to modify the annotated entity class or delete the annotation.
 
-![05-Fig 17](update-images/05_annotating-images_fig17.png)  
+![05_annotating-images_fig17](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
 **Figure 17.** Modifying an Annotation in **Annotation Mode**
 
 For annotated entities connected by relationships, you can click the pencil icon to modify the relationship type or delete it.
 
-![05-Fig 18](update-images/05_annotating-images_fig18.png)  
+
+![05_annotating-images_fig18](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)  
 **Figure 18.** Modifying Relation in **Annotation Mode**
 
 # Annotating Multiple Images Simultaneously
