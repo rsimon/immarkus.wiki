@@ -44,7 +44,7 @@ Hovering over a node highlights its related nodes and edges. When hovering over 
     ![07-fig7](https://github.com/user-attachments/assets/706cfd1d-0e24-42b7-916d-3e96e02fad34)   
     **Figure 7** Adjusting the Knowledge Graph View in the Settings Panel 
 
-* **Details Panel**: Clicking on a node expands a panel on the right, showing its associated annotations, images, relationships, and metadata. You can also navigate to the image in [**Annotation Mode**](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images) from here.
+* **Details Panel**: Clicking on a node expands a panel on the right, showing its associated annotations, images, relationships, and metadata. You can also navigate to the image in the [**Annotation Mode**](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images) from here.
 
     ![07-fig8](https://github.com/user-attachments/assets/f8a820d4-1608-4338-bce9-54b626cbcacb)  
     **Figure 8** Navigating to the Details Panel for the Selected Entity Class "moat"
@@ -64,7 +64,7 @@ You can choose to visualize your data in **Hierarchy & Annotations** mode, which
 
 ## Hide Labels 
 
-**Hide labels** hides text labels from the graph. You can further choose to only hide **Image** labels or **Entity Class** lables. You can view the labels by hovering over nodes (**Figure 10**). 
+**Hide labels** hides text labels from the graph. You can further choose to only hide **Image** labels or **Entity Class** labels. If Subfolder nodes have been activated, their labels can also be hidden. When labels are hidden, you can still read individual labels by hovering over individual nodes (**Figure 10**). 
 
 ![07_exploring-data-in-knowledge-graph_fig10](https://github.com/user-attachments/assets/bd7f896b-6a12-4542-b238-de6bd42610cc)  
 **Figure 10.** Hiding Image Labels in the Knowledge Graph with the Label *康熙_隰州志_30.png* Made Visible by Hovering over the Node 
