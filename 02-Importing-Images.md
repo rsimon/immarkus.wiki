@@ -1,12 +1,12 @@
-IMMARKUS uses a novel browser feature which is currently unavailable on Firefox, Safari and mobile devices. Please use **Chrome** or **Edge** on the desktop to access IMMARKUS.
+IMMARKUS uses a novel browser feature which is currently unavailable on Firefox, Safari, and mobile devices. Please use **Chrome** or **Edge** on the desktop to access IMMARKUS.
 
-1. To start working with IMMARKUS, create or locate a folder with JPEG or PNG files on your computer. If you are working exclusively with IIIF sources, select or create an empty folder.
+1. To start working with images in IMMARKUS, create or locate a folder with JPEG or PNG files on your computer. If you prefer to work with IIIF images, select or create a folder within which to import IIIF Manifests.
 
     **NOTE:** IMMARKUS stores data directly on your computer. We recommend that you work with copies of your work folder, and make regular backups of your files in another folder to avoid the loss of data.
 
 2. Go to IMMARKUS [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
 
-3. Click **Open New Folder** and select the folder that contains your images or the empty folder designated for annotating IIIF sources.  
+3. Click **Open New Folder** and select the folder that contains your images or the folder designated for annotating IIIF sources.  
  
     <img width="578" alt="Screenshot 2024-03-04 at 14 17 54" src="https://github.com/rsimon/immarkus/assets/160752064/aa280af6-768d-40bf-accc-2f0739b7a3e8">
 
@@ -20,9 +20,9 @@ IMMARKUS uses a novel browser feature which is currently unavailable on Firefox,
 
 IMMARKUS supports imports from [IIIF (International Image Interoperability Framework)](https://iiif.io/get-started/how-iiif-works/) Presentation Manifests, allowing you to bring images (whether organized in a folder structure or as individual canvases) and their associated metadata from IIIF-compliant collections directly into your workspace. Working with IIIF resources provides several key advantages:
 
-* **efficient image access and handling**: Access high-resolution images and metadata remotely, reducing reliance on local storage. You can view scalable images at various zoom levels without downloading large files and manipulate them directly from the source.
+* **efficient image access and handling**: Access high-resolution images and their metadata remotely, reducing reliance on local storage. You can view scalable images at various zoom levels without downloading large files and manipulate them directly from the source.
 
-* **the integration of sources from multiple collections**: IIIF enables users to easily integrate image and metadata sources from different collections as they all adopt a shared, interoperable standard.
+* **the integration of sources from multiple collections**: IIIF enables users to integrate image and metadata sources from different collections as they all adopt a shared, interoperable standard.
 
 You can add and save annotations, relationships, and other content added to imported IIIF canvases to your local storage, keeping full control over your work. 
 
