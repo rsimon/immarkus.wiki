@@ -165,7 +165,7 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 ### Adding and Managing Conditions
 * Click **Add Condition** to add an and/or condition to your search (outlined in blue in **Figure 22**). 
 * Click **Sub-Condition** to further filter on properties of an entity class (outlined in green in **Figure 22**). 
-* Click **Dustbin** icon (outlined in red in **Figure 22**) to delete individual conditions or sub-conditions. 
+* Click **Dustbin** icon (outlined in red in **Figure 22**) to delete conditions or sub-conditions. 
 * Click **Clear All** button (outlined in yellow in **Figure 22**) to reset the search. 
 
 
