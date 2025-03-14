@@ -64,27 +64,27 @@ You can choose to visualize your data in **Hierarchy & Annotations** mode, which
 
 ## Hide Labels 
 
-**Hide labels** hides text labels from the graph. You can further choose to only hide **Image** labels or **Entity Class** labels. If Subfolder nodes have been activated, their labels can also be hidden. When labels are hidden, you can still read individual labels by hovering over individual nodes (**Figure 10**). 
+**Hide labels** hides text labels from the graph. You can further choose to only hide **Image** labels or **Entity Class** labels. If **Subfolder** nodes have been activated, their labels can also be hidden. When labels are hidden, you can still read individual labels by hovering over individual nodes (**Figure 10**). 
 
 ![07_exploring-data-in-knowledge-graph_fig10](https://github.com/user-attachments/assets/bd7f896b-6a12-4542-b238-de6bd42610cc)  
-**Figure 10.** Hiding Image Labels in the Knowledge Graph with the Label *康熙_隰州志_30.png* Made Visible by Hovering over the Node 
+**Figure 10.** Hiding Image Labels in the Knowledge Graph with the Label 康熙_隰州志_30.png Made Visible by Hovering over the Node 
 
 ## Show Subfolders as Nodes  
 
-**Show subfolders as nodes** allows you to see the distribution of your images and entities across subfolders on the graph (crimson nodes on **Figure 11**)
+**Show subfolders as nodes** allows you to see the distribution of your images and entities across subfolders (crimson nodes on **Figure 11**), and provides access to the metadata of the source of your images.
  
 ![07_exploring-data-in-knowledge-graph_fig11](https://github.com/user-attachments/assets/c368d922-585a-4047-90ca-85092783a54d)  
 **Figure 11.** Showing Subfolders as Nodes  
 
 ## Hide Unconnected Nodes  
 
-**Hide unconnected nodes** hides unused entity classes and images without entity annotations and makes the graph less cluttered and focused on annotated content. 
+**Hide unconnected nodes** hides unused entity classes and images without entity annotations, thus focusing the graph on annotated content. 
 
 ![07_exploring-data-in-knowledge-graph_fig12a](https://github.com/user-attachments/assets/d105d9d8-b2b2-469f-a892-c285df58a9a1)  
-**Figure 12a.** Before Selecting "Hide unconnected nodes": Image Nodes without Annotations Displayed as Unconnected Nodes in the Graph
+**Figure 12a.** Before Selecting "Hide unconnected nodes": Image Nodes without Annotations Displayed as Unconnected Nodes
 
 ![07_exploring-data-in-knowledge-graph_fig12b](https://github.com/user-attachments/assets/870ebd99-eb99-4dd7-a0d5-8cc48a1ab9bc)  
-**Figure 12b.** After Selecting "Hide unconnected nodes": Image Nodes without Annotations are Hidden from the Graph
+**Figure 12b.** After Selecting "Hide unconnected nodes": Image Nodes without Annotations are Hidden
 
 # Nodes
 You can inspect individual nodes, move them, and pin them on the knowledge graph (**Figure 13**).  Click and drag a node to pin it on the knowledge graph. To unpin a node, click on the pin icon at the bottom of the screen (outlined in blue). 
@@ -103,7 +103,7 @@ To see all annotations of a specific entity class click on an entity class node 
 
 ## Image Nodes 
 
-If you want to see all entity classes and relationships annotated on an individual image, click on an image node (**Figure 15**). You can access the image by clicking on the **open image icon** (outlined in **Figure 15**). IMMARKUS will then take you to the individual image in the [Image Gallery](https://github.com/rsimon/immarkus/wiki/03-The-Interface). When you return to the Knowledge Graph, the browser memory will have retained the selected view and node. 
+If you want to see all entity classes and relationships annotated on an individual image, click on an image node (**Figure 15**). You can access the image by clicking the **open image icon** (outlined in **Figure 15**). IMMARKUS will then take you to the individual image in the [Image Gallery](https://github.com/rsimon/immarkus/wiki/03-The-Interface). When you return to the Knowledge Graph, the browser memory will have retained the selected view and node. 
 
 ![07-fig15](https://github.com/user-attachments/assets/2bc5a070-32c7-4ef2-b3a8-d9e13dc4ab88)  
 **Figure 15.** Clicking on an Individual Image Node in the Knowledge Graph to Select it  
@@ -116,12 +116,12 @@ To view and modify image metadata in the **Knowledge Graph** view, select an ima
 
 ## Subfolder Nodes 
 
-By clicking a subfolder node, you can view the total number of images in the folder and access its metadata (underlined in **Figure 17**). To navigate to the subfolder, click the **Open** button (outlined in blue). When you return to the Knowledge Graph page, the browser memory will retain the selected node. 
+By clicking a subfolder node, you can view the total number of images in the folder and access its metadata (underlined in **Figure 17**). To navigate to the subfolder, click the **Open** button (outlined in blue). When you return to the Knowledge Graph, the browser memory will have retained the selected node. 
  
 ![07-fig17](https://github.com/user-attachments/assets/fad7ddac-091e-4f4d-9ee1-7d2c8ffb16af)  
 **Figure 17.** Selecting a Subfolder Node to View Its Metadata 
 
-To deselect a node in order to explore other nodes, click any where outside the selection or close the right panel.
+To deselect a node in order to explore other nodes, click anywhere outside the selection or close the right panel.
 
 # Knowledge Graph Search 
 
@@ -147,13 +147,13 @@ You can further explore the search results by selecting individual nodes to view
 In the **Graph Search** dialog box, you can define conditions or combinations of conditions to query metadata, annotations, and their relationships within the knowledge graph.
 
 ### Basic Search
-* Hireachy & Annotations Mode
+* Hierarchy & Annotations Mode
   - Search for **Subfolders** by metadata
   - Search for **Images** by metadata
   - Search for **Images** by annotated entity or note
 
   ![07-fig19](https://github.com/user-attachments/assets/c31d6f0d-b3bd-455a-9862-40f56b1d9850)  
-  **Figure 19** Searching for Subfolders with *place_covered* Metadata as *大同*  
+  **Figure 19** Searching for Subfolders with *place_covered* Metadata as 大同  
 
 * Relationships Mode
   - Search for **Entity Classes** by relationship
