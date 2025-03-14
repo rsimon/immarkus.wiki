@@ -151,18 +151,26 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
   - Search for **Subfolders** by metadata
   - Search for **Images** by metadata
   - Search for **Images** by annotated entity or note
-  ![07-fig19](https://github.com/user-attachments/assets/3e8b9994-c3f7-495c-a22c-60563d1d05d1)  
-  **Figure 19** Searching for Subfolders of *大同*  
+
+  ![07-fig19](https://github.com/user-attachments/assets/c31d6f0d-b3bd-455a-9862-40f56b1d9850)  
+  **Figure 19** Searching for Subfolders with *place_covered* Metadata as *大同*  
 
 * Relationships Mode
   - Search for **Entity Classes** by relationship
   - Search for **Images** by relationship
 
+  ![07-fig20](https://github.com/user-attachments/assets/df633e3c-4b27-4ec3-a968-a706dc642d1d)  
+  **Figure 20** Searching for Entity Classes with the *provides access to* Relation
+
 ### Adding and Managing Conditions
-* Click **Add Condition** to add an and/or condition to your search. 
-* Click **Sub-Condition** to further filter on properties of an entity class. 
-* Edit your search by either deleting individual conditions or sub-conditions. 
-* Reset the search by pressing the **Clear All button**. 
+* Click **Add Condition** to add an and/or condition to your search (outlined in blue in **Figure 22**). 
+* Click **Sub-Condition** to further filter on properties of an entity class (outlined in green in **Figure 22**). 
+* Click **Dustbin** icon (outlined in red in **Figure 22**) to delete individual conditions or sub-conditions. 
+* Click **Clear All** button (outlined in yellow in **Figure 22**) to reset the search. 
+
+
+![07-fig22](https://github.com/user-attachments/assets/35a87422-cfd7-4840-848f-3c24b55cbaf5)  
+**Figure 22** Searching for Images with Both Stripe-Patterned Gates and Stairs
 
 ## Export Graph Search Result
 
@@ -170,10 +178,10 @@ Click **Export Search Result** to export the results of your search to an .XLSX 
 
 
 ![07_exploring-data-in-knowledge-graph_fig19](https://github.com/user-attachments/assets/b57e3d9d-1cca-4284-a7ca-a8afe4a15dae)  
-**Figure 22** Exporting Query Results of Annotated Relationships from the Knowledge Graph
+**Figure 23** Exporting Query Results of Annotated Relationships from the Knowledge Graph
 
 ![07_exploring-data-in-knowledge-graph_fig20](https://github.com/user-attachments/assets/bf7c792c-f0e6-4431-ae8d-6ad392da59c2)  
-**Figure 23** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
+**Figure 24** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
 
 
 
