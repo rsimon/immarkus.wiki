@@ -89,7 +89,7 @@ You can choose to visualize your data in **Hierarchy & Annotations** mode, which
 # Nodes
 You can inspect individual nodes, move them, and pin them on the knowledge graph (**Figure 13**).  Click and drag a node to pin it on the knowledge graph. To unpin a node, click on the pin icon at the bottom of the screen (outlined in blue). 
 
-![07_exploring-data-in-knowledge-graph_fig13](https://github.com/user-attachments/assets/c3dfb36b-2845-4adc-a5ea-f7b3a0c5eef3)  
+![07-fig13](https://github.com/user-attachments/assets/9cd7a553-b943-4729-a0e8-fc29c15b94a1)  
 **Figure 13.** Pinning the Node "tower" on the Knowledge Graph 
 
 
@@ -97,7 +97,7 @@ You can inspect individual nodes, move them, and pin them on the knowledge graph
 
 To see all annotations of a specific entity class click on an entity class node (in this case _tower_) (**Figure 14**). You can see an overview of the related annotations and relationships for this entity class. You can access the individual annotations by clicking on the **open image icon** (outlined in **Figure 14**). IMMARKUS will then take you to the individual image in the [Image Gallery](https://github.com/rsimon/immarkus/wiki/03-The-Interface). When you return to the Knowledge Graph, the browser memory will have retained the selected view and node.
 
-![07_exploring-data-in-knowledge-graph_fig14](https://github.com/user-attachments/assets/b3d94dc3-8f58-4b6b-a706-1f32cddd8bc0)  
+![07-fig14](https://github.com/user-attachments/assets/becfdf65-16db-4c35-adf6-a6b66d704ce5)  
 **Figure 14.** Clicking on an Individual Entity Class to Select it
 
 
