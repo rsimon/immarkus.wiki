@@ -5,9 +5,7 @@ IMMARKUS is a semantic image annotation tool that allows you to assemble and org
 **Figure 1**. Annotating Shanxi City Walls and Military Forts in IMMARKUS
 
 
-Setting up IMMARKUS is straightforward and hassle-free. Open IMMARKUS in your browser, select a folder on your computer or import a IIIF Presentation Manifest, and begin annotating.
-
-If you are working exclusively with IIIF sources, select or create an empty folder.
+Setting up IMMARKUS is straightforward and hassle-free. Open IMMARKUS in your browser, select a folder on your computer with images, or select a folder within which to import IIIF images, and begin annotating.
 
 IMMARKUS operates fully locally without transmitting data to a server. All images, data models, and annotations are stored on your computer, ensuring complete privacy and control over your work.  
 
