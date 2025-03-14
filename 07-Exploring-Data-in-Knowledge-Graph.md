@@ -10,15 +10,15 @@ To add subfolders as nodes to the default view, see [Show Subfolders as Nodes](h
 
 Use the scroll wheel on your mouse to **zoom** in and out of the knowledge graph. To **pan** the graph across the screen, click on an empty space on the graph and drag your cursor across the screen. 
 
-![07-fig1](https://github.com/user-attachments/assets/cf7fd2af-af5e-46e5-a9d1-f465f08154b9)    
+![07-fig1](https://github.com/user-attachments/assets/00d26dba-98f2-4941-87e4-1b89ab306de2)     
 **Figure 1.** Default View of Knowledge Graph 
 
 Hovering over a node highlights its related nodes and edges. When hovering over an annotation edge, a tooltip displays the number of annotations connected to the corresponding image.
 
-![07-fig2](https://github.com/user-attachments/assets/83f0052b-67a6-40ee-ab6c-61db700a1605)  
+![07-fig2](https://github.com/user-attachments/assets/5803b7ed-c89a-4d2d-9173-9970ab36cfb7)  
 **Figure 2.** Highlighting Connections by Hovering Over the Node "platform"
 
-![07-fig3](https://github.com/user-attachments/assets/76aca472-fbed-4914-bacd-6a12ff2adb8f)  
+![07-fig3](https://github.com/user-attachments/assets/66afd2b0-2c1b-4ab4-a0d7-54bb0960372c)  
 **Figure 3.** Tooltip Displaying the Number of Annotations Linked to an Image
 
 
@@ -47,7 +47,7 @@ Hovering over a node highlights its related nodes and edges. When hovering over 
 * **Details Panel**: Clicking on a node expands a panel on the right, allowing you to explore related annotations, images, relations, and metadata. You can also navigate to the image **Annotation Mode** from here.
 
     ![07-fig8](https://github.com/user-attachments/assets/f8a820d4-1608-4338-bce9-54b626cbcacb)  
-    **Figure 8** Navigating Details Panel for the Seleted Entity Class "city_wall"
+    **Figure 8** Navigating Details Panel for the Seleted Entity Class "moat"
 
 
 # Settings 
