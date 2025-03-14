@@ -44,10 +44,10 @@ Hovering over a node highlights its related nodes and edges. When hovering over 
     ![07-fig7](https://github.com/user-attachments/assets/706cfd1d-0e24-42b7-916d-3e96e02fad34)   
     **Figure 7** Adjusting the Knowledge Graph View in the Settings Panel 
 
-* **Details Panel**: Clicking on a node expands a panel on the right, allowing you to explore related annotations, images, relations, and metadata. You can also navigate to the image [**Annotation Mode**](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images) from here.
+* **Details Panel**: Clicking on a node expands a panel on the right, showing its associated annotations, images, relationships, and metadata. You can also navigate to the image in [**Annotation Mode**](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images) from here.
 
     ![07-fig8](https://github.com/user-attachments/assets/f8a820d4-1608-4338-bce9-54b626cbcacb)  
-    **Figure 8** Navigating Details Panel for the Seleted Entity Class "moat"
+    **Figure 8** Navigating to the Details Panel for the Selected Entity Class "moat"
 
 
 # Settings 
