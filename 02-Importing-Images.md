@@ -36,7 +36,7 @@ You can add and save annotations, relationships, and other content added to impo
 ➡️Check out [Troubleshooting IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports)
 
 
-### Importing IIIF Manifest
+### Importing IIIF Manifests
 Click **Import IIIF** and paste the URL to a **IIIF Presentation Manifest** into the dialogue box.
 
 ![02_importing-images_fig2](https://github.com/user-attachments/assets/1d40a61e-bbb7-4bd6-91b2-ba91955bdda7)  
