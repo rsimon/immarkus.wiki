@@ -151,6 +151,8 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
   - Search for **Subfolders** by metadata
   - Search for **Images** by metadata
   - Search for **Images** by annotated entity or note
+  ![07-fig19](https://github.com/user-attachments/assets/3e8b9994-c3f7-495c-a22c-60563d1d05d1)  
+  **Figure 19** Searching for Subfolders of *大同*  
 
 * Relationships Mode
   - Search for **Entity Classes** by relationship
@@ -168,10 +170,10 @@ Click **Export Search Result** to export the results of your search to an .XLSX 
 
 
 ![07_exploring-data-in-knowledge-graph_fig19](https://github.com/user-attachments/assets/b57e3d9d-1cca-4284-a7ca-a8afe4a15dae)  
-**Figure 19** Exporting Query Results of Annotated Relationships from the Knowledge Graph
+**Figure 22** Exporting Query Results of Annotated Relationships from the Knowledge Graph
 
 ![07_exploring-data-in-knowledge-graph_fig20](https://github.com/user-attachments/assets/bf7c792c-f0e6-4431-ae8d-6ad392da59c2)  
-**Figure 20** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
+**Figure 23** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
 
 
 
