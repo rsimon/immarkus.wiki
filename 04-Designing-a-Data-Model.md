@@ -124,7 +124,7 @@ In **Data Model**, you can define connections between two entity classes through
     ![04_designing-a-data-model_fig8](https://github.com/user-attachments/assets/86a4037e-afbb-4853-963f-28bbfb1048a4)  
     **Figure 8.** Creating Relationships in the Data Model Mode
 
-3. You can enter a name for the relationship and specify whether it is directional. In directional relationships, the source and target have defined roles. In non-directional ones, IMMARKUS still assigns a source and target, with the first selected entity as the source and the second as the target.
+3. You can enter a name for the relationship and specify whether it is directional. In directional relationships, the source and target have relevant roles. In non-directional ones, IMMARKUS still assigns a source and target, with the first selected entity as the source and the second as the target.
 
     ![04_designing-a-data-model_fig9](https://github.com/user-attachments/assets/1ae006ac-5576-466b-b316-c97fcbc36920)  
     **Figure 9.** Defining the Relationship Name, Direction, and Description
