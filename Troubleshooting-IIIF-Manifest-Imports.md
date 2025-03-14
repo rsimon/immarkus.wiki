@@ -31,7 +31,17 @@ __What you can do:__
   - Incorrect: `example.com/manifest.json` or `http://example.com/manifest.json`
 - __Try opening the URL in browser:__ Paste the URL into your browser address bar. If it doesn’t load correctly, the link itself might be broken.
 
-### 3. Manifest Imports Correctly But Images Are Not Loading
+### 3. Error "Collection manifests are currently unsupported"
+
+This error occurs when the URL you've entered points to a __IIIF Collection__ rather than an individual manifest. Collections are containers that group multiple IIIF Presentation manifests together. Currently, IMMARKUS only supports importing individual presentation manifests.
+
+__What you can do:__
+
+- __Examine the collection in your browser:__ Open the collection manifest URL in your browser. It will typically display as a JSON file containing a list of manifests.
+- __Copy individual manifest URLs:__ Locate the items or manifests section within the JSON, where you'll find URLs for individual presentation manifests.
+- __Import manifests one by one:__ Copy the URL for each specific presentation manifest you wish to work with and import them individually into IMMARKUS.
+
+### 4. Manifest Imports Correctly But Images Are Not Loading
 
 Sometimes IMMARKUS imports the manifest successfully, but images appear broken in the overview, and the annotation view fails to load. (Note that some image servers respond slowly, and images from certain collections may take longer to display!)
 
@@ -43,7 +53,7 @@ __What you can do:__
 
 - __Contact the collection:__ If you appear to be blocked, reach out to the collection administrators with the exact URL you're trying to access.  To facilitate unblocking, provide your IP address (which you can find out with services like [whatismyipaddress.com](https://whatismyipaddress.com/)).
 
-### 4. Error: Server responded: HTTP XXX
+### 5. Error: "Server responded: HTTP XXX"
 
 This error means the collection server couldn't successfully deliver the manifest. The error code provides specific information about the problem:
 
