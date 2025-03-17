@@ -171,8 +171,8 @@ You can sort the annotation cards by modification time, alphabetical order of en
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will follow the same sequence.
 
-![05-fig16-new](https://github.com/user-attachments/assets/e4e7fc55-c2ea-4684-853b-e576b89a7d45)  
-**Figure 16** Dragging Annotation Cards in the List Panel to Change the Order
+![05-fig16-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)  
+**Figure 16** Dragging Annotation Cards in the **List** Panel to Change the Order
 
 You can click the source or target thumbnail in the **List** panel to locate the annotation in the image.
 
