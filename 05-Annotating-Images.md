@@ -169,7 +169,7 @@ You can filter the list view based on **Entity Classes** or **Relationship Types
 
 You can sort the annotation cards by modification time, alphabetical order of entity names, or customize the order by dragging the cards. 
 
-If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will follow the same sequence.
+If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
 ![05-fig16-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)  
 **Figure 16** Dragging Annotation Cards in the **List** Panel to Change the Order
