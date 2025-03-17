@@ -159,29 +159,37 @@ You can define connections between two annotations either in the same image or i
 
 
 # Listing and Filtering Annotations and Relations
-In annotation mode, you can view all annotated entities and defined relationships in the **List** panel. You can filter the list view based on **Entity Classes** or **Relationship Types**.
+In annotation mode, you can view all annotated entities and defined relationships in the **List** panel. 
 
+You can filter the list view based on **Entity Classes** or **Relationship Types**.
 
-![05_annotating-images_fig15](https://github.com/user-attachments/assets/c17d4879-286b-4d77-8b62-04e759654009)  
+![05-fig15-new](https://github.com/user-attachments/assets/764dfec7-2418-4205-a4d8-724ed16fac5c)   
 **Figure 15.** Navigating All Annotations and Relations in the **List** Panel
+
+You can sort the annotation cards by **modification time**, **alphabetical order of entity names**, or **customize the order** by dragging the cards. 
+
+Applying the custom order will update the exported JSON files automatically, ensuring that the order in the data files matches your adjustments.
+
+![05-fig16-new](https://github.com/user-attachments/assets/b785ab18-f5f1-48fd-b39b-eed248b929f1)  
+**Figure 16** Dragging Annotation Cards in the List Panel to Change the Order
 
 You can click the source or target thumbnail in the **List** panel to locate the annotation in the image.
 
 ![05_annotating-images_fig16](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
-**Figure 16.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
+**Figure 17.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
 
 In the **List** panel, you can click the pencil icon at the bottom right of the annotation card to modify the annotated entity class or delete the annotation.
 
 ![05_annotating-images_fig17](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
-**Figure 17.** Modifying an Annotation in **Annotation Mode**
+**Figure 18.** Modifying an Annotation in **Annotation Mode**
 
 For annotated entities connected by relationships, you can click the pencil icon to modify the relationship type or delete it.
 
 
 ![05_annotating-images_fig18](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)  
-**Figure 18.** Modifying Relation in **Annotation Mode**
+**Figure 19.** Modifying Relation in **Annotation Mode**
 
 # Annotating Multiple Images Simultaneously
 
@@ -192,6 +200,6 @@ You can annotate multiple images side by side.
 2. You can drag and drop windows to move them around and change their layout.
 
 ![Screenshot (525)](https://github.com/rsimon/immarkus/assets/128056738/37ef3e05-9873-4be7-b7a2-28a167275e6f)  
-**Figure 19.** Annotating Multiple Images Simultaneously Using Add Image (Red Square)
+**Figure 20.** Annotating Multiple Images Simultaneously Using Add Image (Red Square)
 
 
