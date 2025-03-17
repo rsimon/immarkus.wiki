@@ -163,14 +163,15 @@ In annotation mode, you can view all annotated entities and defined relationship
 
 You can filter the list view based on **Entity Classes** or **Relationship Types**.
 
-![05-fig15-new](https://github.com/user-attachments/assets/764dfec7-2418-4205-a4d8-724ed16fac5c)   
+
+![05-fig15-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
 **Figure 15.** Navigating All Annotations and Relations in the **List** Panel
 
 You can sort the annotation cards by modification time, alphabetical order of entity names, or customize the order by dragging the cards. 
 
-If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will follow that sequence.
+If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will follow the same sequence.
 
-![05-fig16-new](https://github.com/user-attachments/assets/b785ab18-f5f1-48fd-b39b-eed248b929f1)  
+![05-fig16-new](https://github.com/user-attachments/assets/e4e7fc55-c2ea-4684-853b-e576b89a7d45)  
 **Figure 16** Dragging Annotation Cards in the List Panel to Change the Order
 
 You can click the source or target thumbnail in the **List** panel to locate the annotation in the image.
