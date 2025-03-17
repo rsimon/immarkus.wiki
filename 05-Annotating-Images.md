@@ -196,7 +196,7 @@ For annotated entities connected by relationships, you can click the pencil icon
 
 You can annotate multiple images side by side. 
 
-1. Click **Add Image** (red square in **Figure 19**) and select the image(s) that you want to annotate together.
+1. Click **Add Image** (red square in **Figure 20**) and select the image(s) that you want to annotate together.
 
 2. You can drag and drop windows to move them around and change their layout.
 
