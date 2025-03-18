@@ -12,6 +12,7 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 * [Princeton East Asian Collection](https://dpul.princeton.edu/eastasian)
 * [Berkeley Digital Collections](https://www.lib.berkeley.edu/find/digital-collections)
 * [Digital East Asia Collections of the Bavarian State Library](https://ostasien.digitale-sammlungen.de/?locale=en)
+* [University of Cambridge Chinese Collections](https://cudl.lib.cam.ac.uk/collections/chinese/1)
 * [Yale University Library Digital Collections](https://collections.library.yale.edu/)
 
 ## Manuals and Guides
