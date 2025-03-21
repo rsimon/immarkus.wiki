@@ -67,7 +67,7 @@ This error occurs when you've entered a URL that points directly to an image fil
 
 __What you can do:__
 
-- __To import an image file to IMMARKUS:__ download the image to your computer and copy it into your work folder. IMMARKUS will then pick it up as a standard (non-IIIF) image.
+- __To import an image file to IMMARKUS:__ download the image to your computer and copy it into your work folder. IMMARKUS will then pick it up as a standard (non-IIIF) image next time you open the folder.
 
 ### 7. Error: "Server responded: HTTP XXX"
 
