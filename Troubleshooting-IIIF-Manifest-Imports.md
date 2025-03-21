@@ -63,7 +63,7 @@ __What you can do:__
 
 ### 6. Error: "Invalid URL: image file"
 
-This error occurs when you've entered a URL that points directly to an image file (like .jpg, .png, or .tif). IMMARKUS does not support importing image files from URLs directly. 
+This error occurs when you've entered a URL that points directly to an image file (.jpg or .png). IMMARKUS does not support importing image files from URLs directly. 
 
 __What you can do:__
 
