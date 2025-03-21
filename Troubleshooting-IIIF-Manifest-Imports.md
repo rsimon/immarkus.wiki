@@ -53,7 +53,23 @@ __What you can do:__
 
 - __Contact the collection:__ If you appear to be blocked, reach out to the collection administrators with the exact URL you're trying to access.  To facilitate unblocking, provide your IP address (which you can find out with services like [whatismyipaddress.com](https://whatismyipaddress.com/)).
 
-### 5. Error: "Server responded: HTTP XXX"
+### 5. Error: "Invalid URL: web page"
+
+This error appears when you've entered a URL that points to a regular web page rather than a IIIF manifest. (This often happens when you accidentally paste the URL of the page displaying the zoomable image rather than the manifest itself.)
+
+__What you can do:__
+
+- __Make sure to paste a link to a valid IIIF manifest.__ On the web page displaying the digital object, look for a IIIF icon or links labeled "IIIF manifest". (See [section 1](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports#1-error-failed-to-fetch-server-may-restrict-access) for examples.)
+
+### 6. Error: "Invalid URL: image file"
+
+This error occurs when you've entered a URL that points directly to an image file (like .jpg, .png, or .tif). IMMARKUS does not support importing image files from URLs directly. 
+
+__What you can do:__
+
+- __To import an image file to IMMARKUS:__ download the image to your computer and copy it into your work folder. IMMARKUS will then pick it up as a standard (non-IIIF) image.
+
+### 7. Error: "Server responded: HTTP XXX"
 
 This error means the collection server couldn't successfully deliver the manifest. The error code provides specific information about the problem:
 
