@@ -15,6 +15,7 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 * [Digital East Asia Collections of the Bavarian State Library](https://ostasien.digitale-sammlungen.de/?locale=en)
 * [University of Cambridge Chinese Collections](https://cudl.lib.cam.ac.uk/collections/chinese/1)
 * [Yale University Library Digital Collections](https://collections.library.yale.edu/)
+* [KU Leuven Digital Heritage Online](https://kuleuven.limo.libis.be/discovery/collectionDiscovery?vid=32KUL_KUL:KULeuven&collectionId=81386064490001488&lang=en&sortItemsBy=date_a)
 
 ## Manuals and Guides
 * Blogpost by IMMARKUS Developer [Rainer Simon](https://rainersimon.io/): [Navigating the IIIF Landscape: A Guide to Finding Images & Manifests](https://liiive.now/blog/2025-02-navigating-the-iiif-landscape/)
