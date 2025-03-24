@@ -20,7 +20,7 @@ __Examples:__ Make sure you import the IIIF manifest URL (green), not the web pa
 
 ![example-loc](https://github.com/user-attachments/assets/5ff2a429-585b-4947-bbf8-07c7d37af3ed)
 
-**Tip:** The IIIF manifest URL may not always be immediately visible in the digital collection viewer. It is always found in the *Download* or *Share* section, represented by a **IIIF icon**. Click the IIIF icon and copy the URL from the pop-up page.
+**Tip:** The IIIF manifest URL may not always be immediately visible in the digital collection viewer. Try checking the *Download* or *Share* section—look for the IIIF icon, click it, and copy the URL from the pop-up page.
 
 ![troubleshoot_tip1](https://github.com/user-attachments/assets/54e57ab7-e71f-465b-9267-fb7c0aa30dbb)  
 
