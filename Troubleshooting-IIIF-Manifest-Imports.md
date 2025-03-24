@@ -22,12 +22,11 @@ __Examples:__ Make sure you import the IIIF manifest URL (green), not the web pa
 
 **Tip:** The IIIF manifest URL may not always be immediately visible in the digital collection viewer. It is always found in the *Download* or *Share* section, represented by a **IIIF icon**. Click the IIIF icon and copy the URL from the pop-up page.
 
-
-![troubleshoot_tip1](https://github.com/user-attachments/assets/64abc7f0-43de-4bd0-81ba-6a641baf0fe5)  
+![troubleshoot_tip1](https://github.com/user-attachments/assets/54e57ab7-e71f-465b-9267-fb7c0aa30dbb)  
 
 <br><br>
 
-![troubleshoot_tip2](https://github.com/user-attachments/assets/b541b00a-c82f-4de2-9e5d-6ec215e1551d)  
+![troubleshoot_tip2](https://github.com/user-attachments/assets/1d3d9147-da44-4fdf-b701-763e4d58c685)  
 
 ### 2. Error: "The provided input is not a valid URL"
 
