@@ -22,6 +22,12 @@ __Examples:__ Make sure you import the IIIF manifest URL (green), not the web pa
 
 **Tip:** The IIIF manifest URL may not always be immediately visible in the digital collection viewer. Try checking the *Download* or *Share* section—look for the IIIF icon, click it, and copy the URL from the pop-up page.
 
+> If the copied URL fails to import, try removing the query string (everything from the `?` onward).  
+> For example, change:    
+> `https://lib.is/IE16730632/manifest?manifest=https://lib.is/IE16730632/manifest`   
+> to   
+> `https://lib.is/IE16730632/manifest`  
+
 ![troubleshoot_tip1](https://github.com/user-attachments/assets/54e57ab7-e71f-465b-9267-fb7c0aa30dbb)  
 
 <br><br>
