@@ -16,10 +16,12 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 * [University of Cambridge Chinese Collections](https://cudl.lib.cam.ac.uk/collections/chinese/1)
 * [Yale University Library Digital Collections](https://collections.library.yale.edu/)
 * [Internet Archive](https://archive.org/)
+
 Use the following instructions for Internet Archive sources:
 1. Search for the item and visit the record page, i.e., https://archive.org/details/b29000427_0001/page/n13/mode/2up.
 1. Copy the identifier for record. It’s always right after “details”. In the above example it’s b29000427_0001
 1. Place that identifier into the following URL structure: https://iiif.archive.org/iiif/id/manifest.json.
+
 Our example becomes: https://iiif.archive.org/iiif/b29000427_0001/manifest.json
 
 ## Manuals and Guides
