@@ -17,9 +17,9 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 * [Yale University Library Digital Collections](https://collections.library.yale.edu/)
 * [Internet Archive](https://archive.org/)
 Use the following instructions for Internet Archive sources:
-* a. Search for the item and visit the record page, i.e., https://archive.org/details/b29000427_0001/page/n13/mode/2up.
-* b. Copy the identifier for record. It’s always right after “details”. In the above example it’s b29000427_0001
-* c. Place that identifier into the following URL structure: https://iiif.archive.org/iiif/id/manifest.json.
+1. a. Search for the item and visit the record page, i.e., https://archive.org/details/b29000427_0001/page/n13/mode/2up.
+1. b. Copy the identifier for record. It’s always right after “details”. In the above example it’s b29000427_0001
+1. c. Place that identifier into the following URL structure: https://iiif.archive.org/iiif/id/manifest.json.
 * Our example becomes: https://iiif.archive.org/iiif/b29000427_0001/manifest.json
 
 ## Manuals and Guides
