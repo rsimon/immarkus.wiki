@@ -13,6 +13,7 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 * [Berkeley Digital Collections](https://www.lib.berkeley.edu/find/digital-collections)
 * [Digital Bodleian Chinese Collections](https://digital.bodleian.ox.ac.uk/collections/chinese/)
 * [Digital East Asia Collections of the Bavarian State Library](https://ostasien.digitale-sammlungen.de/?locale=en)
+* [Digital Momijiyama Bunko](https://db2.sido.keio.ac.jp/momijiyama/)
 * [University of Cambridge Chinese Collections](https://cudl.lib.cam.ac.uk/collections/chinese/1)
 * [Yale University Library Digital Collections](https://collections.library.yale.edu/)
 * [Internet Archive](https://archive.org/) 
