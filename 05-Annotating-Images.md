@@ -10,7 +10,7 @@ The following functionalities are available in the annotation mode (numbers corr
 5.	Undo/redo 
 6.	Move (pan) across the image
 7.	[Draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations) (select rectangle, polygon, or ellipse)
-8. Magic wand tool for selecting irregular shapes (coming soon) 
+8. Magic wand tool for selecting irregular shapes
 9. Add relation between two entities
 10.	See details of the currently selected annotation 
 11. List your annotations
@@ -25,24 +25,46 @@ The following functionalities are available in the annotation mode (numbers corr
 
 Decide which part of the image you would like to tag and draw a shape.
 
-1. Click the draw button (#7 in **Figure 1**) and select one of the three options for drawing shapes (rectangle, polygon, or ellipse).
+1. Click the draw button (#7 in **Figure 1**) and select one of the three options for drawing shapes (box, polygon, or ellipse).
 2. Click once - without keeping the mouse button pressed - to start drawing.
-    * When drawing a rectangle or ellipse, move the mouse and click again once to complete the shape.
+    * When drawing a box or ellipse, move the mouse and click again once to complete the shape.
     * When drawing a polygon, each further click adds another point. If you double click, or click once on the first point of the polygon, you will close the shape and complete the drawing.
     * If you need to move the image while you are drawing, click and keep the mouse button pressed to drag the image.
 3. When you have finished drawing, you will be asked to add a tag. Click **Add Tag** to [add entities and properties](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections).
 
 ## 🛠️ Smart Selection Tools
 
-Additionally, we are developing advanced **Smart Selection Tools**, which will be available soon. These include:
+Additionally, we are developing advanced **Smart Selection Tools** to make the annotation more intuitive. These include:
+
+**Available Now:**
 
 * Click and Refine – Automatically selects objects with the option for manual refinement.
+
+**Coming Soon:**
+
 * Box – Draw an approximate box around the object.
 * Magnetic Outline – Click to add points along the edge of an object. The outline snaps to the contour.
 
     ![05_annotating-images_fig2](https://github.com/user-attachments/assets/2b2457b7-147d-4ae9-8e52-31fc94c30042)  
-    **Figure 2.** Smart Selection Tools (Coming Soon)
+    **Figure 2.** Smart Selection Tools 
 
+## 🧩 Merge or Subtract Shapes
+
+You can merge multiple shapes into one or subtract one shape from another to draw more complex regions.
+
+**To merge shapes:**
+1. Click the move button (#6 in **Figure 1**) to exit the drawing mode.
+2. Select the first shape you want to merge.
+3. Hold `ctrl`（`cmd` on Mac）and select the additional shape(s) to merge.
+4. Click **Merge selected shapes** in the right panel. Only the annotation data from the <u>first</u> selected shape will be preserved after the merge.
+5. You can fine-tune the merged area by dragging points on the new polygon.
+6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert the merge.
+
+**To subtract one shape from another:**
+1. Select the base shape (usually the larger area you want to keep).
+2. Hold `ctrl`（`cmd` on Mac）and select the shape you want to subtract.
+3. Click **Subtract** in the right panel. Make sure to select the shapes in the correct order - only the data from the <u>first</u> selected shape will be preserved.
+4. This feature works not only for creating donut-shaped areas but also for trimming unwanted parts from existing shapes.
 
 # Adding Entities and Properties to Image Selections
 
@@ -94,6 +116,16 @@ You can add or create entities and properties by following the steps below:
 13.	After you have added each property, click **Save Property**. 
 
 14.	When you are done adding properties, click **Save Entity Class**.
+
+## Batch-tagging Entities of the Same Class
+
+If you have multiple shapes belonging to the same entity class, you can now batch-tag them in IMMARKUS.
+
+1. Multi-select the shapes by holding `ctrl`(`cmd` on Mac) on your keyboard.
+2. Click **Add Tag** in the right panel. 
+3. Select or create the entity class for the selected shapes.
+4. The same entity class will be assigned to all selected shapes.
+5. You can then edit the properties of each entity as needed.
 
 ## Using External Authorities in Annotations
 
@@ -159,35 +191,42 @@ You can define connections between two annotations either in the same image or i
 
 
 # Listing and Filtering Annotations and Relations
-In annotation mode, you can view all annotated entities and defined relationships in the **List** panel. 
 
-You can filter the list view based on **Entity Classes** or **Relationship Types**.
+In annotation mode, you can view all annotated entities and defined relationships in the **List** view of the right panel. 
 
+You can filter the list based on **Entity Classes** or **Relationship Types**.  
 
 ![05-fig15-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
-**Figure 15.** Navigating All Annotations and Relations in the **List** Panel
+**Figure 15.** Navigating All Annotations and Relations in the **List** View
 
 You can sort the annotation cards by modification time, alphabetical order of entity names, or customize the order by dragging the cards. 
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
 ![05-fig16-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)  
-**Figure 16** Dragging Annotation Cards in the **List** Panel to Change the Order
+**Figure 16** Dragging Annotation Cards in the **List** View to Change the Order
 
-You can click the source or target thumbnail in the **List** panel to locate the annotation in the image.
+You can click the source or target thumbnail in the **List** view to locate the annotation in the image.
 
 ![05_annotating-images_fig16](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
 **Figure 17.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
 
-In the **List** panel, you can click the pencil icon at the bottom right of the annotation card to modify the annotated entity class or delete the annotation.
+## Editing in Selection View
+
+You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
+
+To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the gear icon at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Adding-Entities-and-Properties-to-Image-Selections) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+
+## Editing in List View
+
+In the **List** view of the right panel, you can click the pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
 ![05_annotating-images_fig17](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
 **Figure 18.** Modifying an Annotation in **Annotation Mode**
 
 For annotated entities connected by relationships, you can click the pencil icon to modify the relationship type or delete it.
-
 
 ![05_annotating-images_fig18](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)  
 **Figure 19.** Modifying Relation in **Annotation Mode**
