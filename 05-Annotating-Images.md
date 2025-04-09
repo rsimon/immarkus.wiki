@@ -18,7 +18,7 @@ The following functionalities are available in the annotation mode (numbers corr
 
 
 ![05_annotating-images_fig1](https://github.com/user-attachments/assets/2cb8b60b-691f-4661-83ff-e10c466dba9a)  
-**Figure 1.** Annotation Mode
+**Figure 1.** Workspace in Annotation Mode
 
 
 # Drawing Annotations
@@ -30,7 +30,12 @@ Decide which part of the image you would like to tag and draw a shape.
     * When drawing a box or ellipse, move the mouse and click again once to complete the shape.
     * When drawing a polygon, each further click adds another point. If you double click, or click once on the first point of the polygon, you will close the shape and complete the drawing.
     * If you need to move the image while you are drawing, click and keep the mouse button pressed to drag the image.
-3. When you have finished drawing, you will be asked to add a tag. Click **Add Tag** to [add entities and properties](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections).
+3. Once the shape is complete, options for **Add Tag** and **Add Note** will appear in the right panel.
+    * Click **Add Tag** to [add entities and properties](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections).  
+    * Click **Add Note** to [make a note about the image](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-notes).  
+
+![05_annotating-images_fig2](https://github.com/user-attachments/assets/fd39ae8c-59aa-4018-989d-615453df3668)  
+**Figure 2.** Adding Annotation to the Drawn Shape
 
 ## Smart Selection Tools
 
@@ -86,39 +91,13 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 
 # Adding Entities and Properties to Image Selections
 
-After the step of [draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations), you will see the **Add Tag** and **Add Note** buttons in the right panel. Select **Add Tag** to tag the entity class (either select from the existing list or create a new one ) of your selection. You can then fill in the values in property fields to complete the annotation.
+After [drawing a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations), you can click the **Add Tag** button to tag the entity class for your selection. You can either select an existing class or create a new one. Then, fill in the property fields to complete the annotation.
 
-If you have not yet defined a data model or if you would like to create a new entity class for your selection, click **Create New Entity Class**. The workflow for creating entities and properties is identical to the one in [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#Creating-Entities-and-Properties-in-the-Data-Model-Mode). The new class will be automatically added to the data model.
+![05_annotating-images_fig7](https://github.com/user-attachments/assets/1f6692a8-5407-4edc-9030-ef89fd91ffb3)  
+**Figure 7.** Tagging an Entity Class for the Image Selection  
 
-You can add or create entities and properties in **Annotation Mode** by the following the steps:
-
-1. You can define a different **Display Name**. (e.g. "gate tower").
-2. You can choose to add your new entity class as a child class of one of your existing entities. In the **Parent Class** field, type the name of the entity class that you want to make the parent of your new entity class (e.g. "obj_part").
-3. Once you have defined your new entity class as a child class, the properties of its parent class will be displayed in the entity preview. (see the right side of the panel in **Figure 4**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
-4. Add an **Entity Class Description** that explains the use of this entity class. This field is optional.  
-5. Add/edit the properties. Click the drop down menu next to **No Properties** (circled in blue in **Figure 4**)
-
-    <img width="987" alt="Screenshot 2024-03-04 at 18 45 39" src="https://github.com/rsimon/immarkus/assets/160752064/46bf3d50-b73e-41aa-84d9-73ea81a3c7e9">
-
-    **Figure 6.** Creating Entities and Properties
-6. Click **Add Property**. This opens the property editor as shown in **Figure 5**.
-
-    ![Screenshot (489)](https://github.com/rsimon/immarkus/assets/128056738/915a5228-ae1e-4067-8c40-787f4c81e797)  
-    **Figure 7.** Adding Properties
-
-7. Define the **Property Name**.
-
-8. Select a data type by clicking the drop-down menu under **Data Type**. Click here for [Property Options](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options).
-
-9. In this case, the data type of "number of floors" is **Number**. You can also add a description of the property in **Property Description**.
-
-    <img width="996" alt="Screenshot 2024-03-04 at 18 57 19" src="https://github.com/rsimon/immarkus/assets/160752064/ab407e36-688d-4636-afa3-1362a034bdc6">
-
-    **Figure 8.** Selecting a Data Type
-
-10. After you have added each property, click **Save Property**. 
-
-11. When you are done adding properties, click **Save Entity Class**.
+![05_annotating-images_fig8](https://github.com/user-attachments/assets/d2184921-5798-4688-9949-ddca13463126)  
+**Figure 8.** Filling in Property Values for the Selection
 
 ## Batch-tagging Entities of the Same Class
 
@@ -132,6 +111,62 @@ If you have multiple shapes belonging to the same entity class, you can now batc
   
   ![05_annotating-images_fig9](https://github.com/user-attachments/assets/b8bb3ad4-8831-4ad9-8798-ba26ac997540)  
   **Figure 9.** Batch-Tagging Farmhouse Entities in an Old Map
+
+## Creating New Entities and Properties in Annotation Mode
+
+If you have not yet defined a data model or if you would like to create a new entity class for your selection, click **Create New Entity Class** (outlined in **Figure 9**). The new class will be automatically added to the data model.
+
+![05_annotating-images_fig9](https://github.com/user-attachments/assets/3c7b5c3e-dab3-46dd-8c1d-cb370e94468a)  
+**Figure 9.** Creating an New Entity Class in Annotation Mode
+
+The workflow for creating entities and properties follows the same steps as in [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#Creating-Entities-and-Properties-in-the-Data-Model-Mode):
+
+1. **Define the Entity Class**: Name the entity and set a Display Name (e.g., "gate tower").
+2. **Create Parent-Child Entity Classes**: To make your entity class a child of an existing class, type the parent class name in the in the **Parent Class** field (e.g. "obj_part").
+3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview. (see the right side of the panel in **Figure 10**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
+4. Optionally, add an **Entity Class Description** to explain its use.  
+5. **Add/edit the properties**: Click the drop down menu next to **No Properties** (circled in blue in **Figure 10**)
+
+    <img width="987" alt="Screenshot 2024-03-04 at 18 45 39" src="https://github.com/rsimon/immarkus/assets/160752064/46bf3d50-b73e-41aa-84d9-73ea81a3c7e9">
+
+    **Figure 10.** Creating Entities and Properties
+
+6. Click **Add Property** to open the property editor (**Figure 11**).
+
+    ![Screenshot (489)](https://github.com/rsimon/immarkus/assets/128056738/915a5228-ae1e-4067-8c40-787f4c81e797)  
+    **Figure 11.** Adding Properties
+
+7. Define the **Property Name**.
+
+8. Select a data type from the drop-down menu. Click here for [Property Options](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options). You can also add a description of the property in **Property Description**.
+
+    <img width="996" alt="Screenshot 2024-03-04 at 18 57 19" src="https://github.com/rsimon/immarkus/assets/160752064/ab407e36-688d-4636-afa3-1362a034bdc6">
+
+    **Figure 8.** Selecting a Data Type
+
+10. After adding each property, click **Save Property**. 
+
+11. When all properties are added, click **Save Entity Class**.
+
+
+## Using External Authorities in Annotations
+
+Using the External Authority property type allows you to associate an entity class with one or more external authority services. You can add multiple authorities per field, and multiple fields per entity class. 
+
+1. In the property editor, type a name for your property ("place ID" in **Figure 7**) and select the External Authority field type.
+
+    ![Screenshot (491)](https://github.com/rsimon/immarkus/assets/128056738/8b581e78-bb41-42d5-9664-ebae050103b4)  
+    **Figure 10.** Available Options for External Authorities
+
+2. As you fill in properties for the annotated entity, the external authority popup displays a search field and the authority service result page below it.  
+
+3. Click the ↗ icon on the right side of the search field to open the current authority search in a new browser tab. 
+
+4. To add an id paste the relevant information from the external authority in the corresponding field of the schema.
+
+    <img width="723" alt="Screenshot 2024-03-03 at 00 09 36" src="https://github.com/rsimon/immarkus/assets/160752064/517a056d-fef7-42be-813d-7c56c9d0c458">
+
+    **Figure 11.** TGAZ Result of "Guangchang County" 
 
 # Adding a Note
 
