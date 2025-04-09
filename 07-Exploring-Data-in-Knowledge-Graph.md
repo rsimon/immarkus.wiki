@@ -129,7 +129,7 @@ In **Graph Search** you can search and filter images in the current project acco
 
 Start searching by clicking the magnifying glass icon (outlined in blue on **Figure 18**). 
 
-In **Hierarchy & Annotations** you can search either subfolders by metadata, or images by (image or subfolder) metadata, entity classes, or notes. 
+In **Hierarchy & Annotations** you can search either subfolders by metadata, or images by (image or subfolder) metadata, entity classes, or notes. For IIIF resources, you can also search subfolders and images using the fetched IIIF metadata.
 
 In **Relationships mode**, you can search entity classes or images by the relationships that were added in annotation. 
 
