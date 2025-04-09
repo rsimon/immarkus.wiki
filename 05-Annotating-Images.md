@@ -72,7 +72,7 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 5. You can fine-tune the merged area by dragging points on the new polygon.
 6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert the merge.
 
-![05_annotating-images_fig3](https://github.com/user-attachments/assets/2af281f0-c574-4c53-9b74-73a8bdddca54)
+![05_annotating-images_fig3](https://github.com/user-attachments/assets/2af281f0-c574-4c53-9b74-73a8bdddca54)  
 **Figure 3.** Selecting Two Shapes to Merge into One
 
 **To subtract one shape from another:**
@@ -81,7 +81,7 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 3. Click **Subtract** in the right panel. Make sure to select the shapes in the correct order - only the data from the <u>first</u> selected shape will be preserved.
 4. This feature works not only for creating donut-shaped areas but also for trimming unwanted parts from existing shapes.
 
-![05_annotating-images_fig4](https://github.com/user-attachments/assets/45d6eeb1-3991-40a8-82af-b4f3f4dc69b4)
+![05_annotating-images_fig4](https://github.com/user-attachments/assets/45d6eeb1-3991-40a8-82af-b4f3f4dc69b4)  
 **Figure 4.** Drawing a City Wall Shape by Subtracting an Area from the Base Area Using the Subtract Feature
 
 # Adding Entities and Properties to Image Selections
