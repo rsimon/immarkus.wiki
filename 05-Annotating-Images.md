@@ -10,7 +10,7 @@ The following functionalities are available in the annotation mode (numbers corr
 5.	Undo/redo 
 6.	Move (pan) across the image
 7.	[Draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations) (select rectangle, polygon, or ellipse)
-8. Magic wand tool for selecting irregular shapes
+8. Smart selection tool for selecting irregular shapes
 9. Add relation between two entities
 10.	See details of the currently selected annotation 
 11. List your annotations
@@ -32,23 +32,35 @@ Decide which part of the image you would like to tag and draw a shape.
     * If you need to move the image while you are drawing, click and keep the mouse button pressed to drag the image.
 3. When you have finished drawing, you will be asked to add a tag. Click **Add Tag** to [add entities and properties](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections).
 
-## 🛠️ Smart Selection Tools
+## Smart Selection Tools
 
 Additionally, we are developing advanced **Smart Selection Tools** to make the annotation more intuitive. These include:
 
-**Available Now:**
+🛠️**Available Now:**
 
-* Click and Refine – Automatically selects objects with the option for manual refinement.
+* **Click and Refine** – Automatically selects objects with the option for manual refinement.  
+  
+1. Click the **magic wand icon** (#8 in **Figure 1**) to enable the smart selection tool in your annotation workspace.
+2. Click **Click and Refine** from the dropdown menu.
+3. Click **Select object** and wait while the smart object detection model loads in your browser.
+4. Hover over the image to preview the detected object (highlighted visually). 
 
-**Coming Soon:**
+   ![05_annotating-images_fig2](https://github.com/user-attachments/assets/07b9f270-78f7-4662-b3ba-abd5b32b005b)
+   **Figure 2.** Using the Smart Selection Tool to Select a Church in an Old Map
+
+5. Click on the highlighted area to confirm selection.
+6. To refine the selection, click nearby points to **add** areas, or click **Remove area** and then click on the areas you want to exclude. These actions adjust the object detection result. You can still manually edit the generated polygon afterward.
+7. Click **Done** to finalize and generate a new polygon.
+8. Click the close icon to exit the smart selection tool
+
+
+🚀**Coming Soon:**
 
 * Box – Draw an approximate box around the object.
 * Magnetic Outline – Click to add points along the edge of an object. The outline snaps to the contour.
 
-    ![05_annotating-images_fig2](https://github.com/user-attachments/assets/2b2457b7-147d-4ae9-8e52-31fc94c30042)  
-    **Figure 2.** Smart Selection Tools 
 
-## 🧩 Merge or Subtract Shapes
+## Merge or Subtract Shapes
 
 You can merge multiple shapes into one or subtract one shape from another to draw more complex regions.
 
