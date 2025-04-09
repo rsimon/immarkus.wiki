@@ -239,7 +239,11 @@ You can click the source or target thumbnail in the **List** view to locate the 
 
 You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
 
-To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the gear icon at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Adding-Entities-and-Properties-to-Image-Selections) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the gear icon (circled in Figure 21) at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Adding-Entities-and-Properties-to-Image-Selections) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+
+
+![05_annotating-images_fig21](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
+**Figure 21** Navigating an Annotation in Selection View
 
 ## Editing in List View
 
