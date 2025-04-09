@@ -146,7 +146,7 @@ If you have multiple shapes belonging to the same entity class, you can now batc
 5. You can then edit the properties of each entity as needed.  
 
   
-  ![05_annotating-images_fig9](https://github.com/user-attachments/assets/b8bb3ad4-8831-4ad9-8798-ba26ac997540)
+  ![05_annotating-images_fig9](https://github.com/user-attachments/assets/b8bb3ad4-8831-4ad9-8798-ba26ac997540)  
   **Figure 9.** Batch-Tagging Farmhouse Entities in an Old Map
 
 ## Using External Authorities in Annotations
