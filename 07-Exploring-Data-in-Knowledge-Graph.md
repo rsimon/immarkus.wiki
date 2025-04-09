@@ -148,8 +148,8 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 
 ### Basic Search
 * Hierarchy & Annotations Mode
-  - Search for **Subfolders** by metadata
-  - Search for **Images** by metadata
+  - Search for **Subfolders** by metadata or IIIF metadata (if applicable)
+  - Search for **Images** by metadata or IIIF metadata (if applicable)
   - Search for **Images** by annotated entity or note
 
   ![07-fig19](https://github.com/user-attachments/assets/c31d6f0d-b3bd-455a-9862-40f56b1d9850)  
