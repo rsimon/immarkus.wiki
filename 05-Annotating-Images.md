@@ -103,7 +103,7 @@ After [drawing a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Im
 
 ## Batch-tagging Entities of the Same Class
 
-If you have multiple shapes belonging to the same entity class, you can now batch-tag them in IMMARKUS.
+If you have multiple shapes belonging to the same entity class, you can batch-tag them.
 
 1. Multi-select the shapes by holding `ctrl` (`cmd` on Mac) on your keyboard.
 2. Click **Add Tag** in the right panel. 
