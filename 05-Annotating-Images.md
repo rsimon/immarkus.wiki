@@ -81,6 +81,7 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 **Figure 4.** Selecting Two Shapes to Merge into One
 
 **To subtract one shape from another:**
+
 This feature works not only for creating donut-shaped areas but also for trimming unwanted parts from existing shapes.
 1. Select the base shape (usually the larger area you want to keep).
 2. Hold `ctrl`（`cmd` on Mac）and select the shape you want to subtract.
