@@ -45,7 +45,7 @@ Additionally, we are developing advanced **Smart Selection Tools** to make the a
 
 * **Click and Refine** – Automatically selects objects with the option for manual refinement.  
   
-1. Click the **magic wand icon** (#8 in **Figure 1**) to enable the smart selection tool in your annotation workspace.
+1. Click the **🪄** magic wand icon to enable the smart selection tool in your annotation workspace.
 2. Click **Click and Refine** from the dropdown menu.
 3. Click **Select object** and wait while the smart object detection model loads in your browser.
 4. Hover over the image to preview the detected object (highlighted visually). 
@@ -56,7 +56,7 @@ Additionally, we are developing advanced **Smart Selection Tools** to make the a
 5. Click on the highlighted area to confirm selection.
 6. To refine the selection, click nearby points to **add** areas, or click **Remove area** and then click on the areas you want to exclude. These actions adjust the object detection result. You can still manually edit the generated polygon afterward.
 7. Click **Done** to finalize and generate a new polygon.
-8. Click the close icon to exit the smart selection tool.
+8. Click the ✖ close icon to exit the smart selection tool.
 
 
 🚀**Coming Soon:**
@@ -160,7 +160,7 @@ Using the External Authority property type allows you to associate an entity cla
 
 2. As you fill in properties for the annotated entity, the external authority popup displays a search field and the authority service result page below it.  
 
-3. Click the ↗ icon on the right side of the search field to open the current authority search in a new browser tab. 
+3. Click the **↗** expand icon on the right side of the search field to open the current authority search in a new browser tab. 
 
 4. To add an id paste the relevant information from the external authority in the corresponding field of the schema.
 
@@ -239,7 +239,7 @@ You can click the source or target thumbnail in the **List** view to locate the 
 
 You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
 
-To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the gear icon (circled in Figure 21) at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the **⚙** gear icon (circled in **Figure 21**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
 
 
 ![05_annotating-images_fig21](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
@@ -247,12 +247,12 @@ To edit the properties of the entity class for the selected annotation (which ap
 
 ## Editing in List View
 
-In the **List** view of the right panel, you can click the pencil icon at the bottom right of an annotation card to modify its property values or delete it.
+In the **List** view of the right panel, you can click the **🖉** pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
 ![05_annotating-images_fig17](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
 **Figure 25.** Modifying an Annotation in **Annotation Mode**
 
-For annotated entities connected by relationships, you can click the pencil icon to modify the relationship type or delete it.
+For annotated entities connected by relationships, you can click the **🖉** pencil icon to modify the relationship type or delete it.
 
 ![05_annotating-images_fig18](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)  
 **Figure 26.** Modifying Relation in **Annotation Mode**
