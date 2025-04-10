@@ -73,7 +73,7 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 1. Click the move button (#6 in **Figure 1**) to exit the drawing mode.
 2. Select the first shape you want to merge.
 3. Hold `ctrl` or `shift`（`cmd` on Mac）and select the additional shape(s) to merge.
-4. Click **Merge selected shapes** in the right panel. Only the annotation data from the <u>first</u> selected shape will be preserved after the merge.
+4. Click **Merge selected shapes** in the right panel. It is recommended to add an entity class and properties after merging. In case you added these prior to merging, only the annotation data from the <u>first</u> selected shape will be preserved after the merge.
 5. You can fine-tune the merged area by dragging points on the new polygon.
 6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert the merge.
 
