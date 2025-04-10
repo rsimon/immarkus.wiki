@@ -9,7 +9,7 @@ The following functionalities are available in the annotation mode (numbers corr
 4.	Zoom in or zoom out of an image
 5.	Undo/redo 
 6.	Move (pan) across the image
-7.	[Draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations) (select rectangle, polygon, or ellipse)
+7.	[Draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations) (select box, polygon, or ellipse)
 8. Smart selection tool for selecting irregular shapes
 9. Add relation between two entities
 10.	See details of the currently selected annotation 
@@ -33,8 +33,8 @@ Decide which part of the image you would like to tag and draw a shape.
 3. Once the shape is complete, options for **Add Tag** and **Add Note** will appear in the right panel.
     * Click **Add Tag** to [add entities and properties](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections).  
     * Click **Add Note** to [make a note about the image](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-notes).  
-
-![05_annotating-images_fig2](https://github.com/user-attachments/assets/fd39ae8c-59aa-4018-989d-615453df3668)  
+ 
+![05_annotating-images_fig2](https://github.com/user-attachments/assets/03e8c538-907a-437d-aefb-7a8eb06d40ad)  
 **Figure 2.** Adding Annotation to the Drawn Shape
 
 ## Smart Selection Tools
@@ -45,18 +45,18 @@ Additionally, we are developing advanced **Smart Selection Tools** to make the a
 
 * **Click and Refine** – Automatically selects objects with the option for manual refinement.  
   
-1. Click the **🪄** magic wand icon to enable the smart selection tool in your annotation workspace.
+1. Click the `🪄` magic wand icon to enable the smart selection tool in your annotation workspace.
 2. Click **Click and Refine** from the dropdown menu.
 3. Click **Select object** and wait while the smart object detection model loads in your browser.
 4. Hover over the image to preview the detected object (highlighted visually). 
 
-   ![05_annotating-images_fig2](https://github.com/user-attachments/assets/07b9f270-78f7-4662-b3ba-abd5b32b005b)
+   ![05_annotating-images_fig3](https://github.com/user-attachments/assets/07b9f270-78f7-4662-b3ba-abd5b32b005b)
    **Figure 3.** Using the Smart Selection Tool to Select a Church in an Old Map
 
 5. Click on the highlighted area to confirm selection.
 6. To refine the selection, click nearby points to **add** areas, or click **Remove area** and then click on the areas you want to exclude. These actions adjust the object detection result. You can still manually edit the generated polygon afterward.
 7. Click **Done** to finalize and generate a new polygon.
-8. Click the ✖ close icon to exit the smart selection tool.
+8. Click the `⨉` close icon to exit the smart selection tool.
 
 
 🚀**Coming Soon:**
@@ -77,7 +77,7 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 5. You can fine-tune the merged area by dragging points on the new polygon.
 6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert the merge.
 
-![05_annotating-images_fig3](https://github.com/user-attachments/assets/2af281f0-c574-4c53-9b74-73a8bdddca54)  
+![05_annotating-images_fig4](https://github.com/user-attachments/assets/2af281f0-c574-4c53-9b74-73a8bdddca54)  
 **Figure 4.** Selecting Two Shapes to Merge into One
 
 **To subtract one shape from another:**
@@ -86,7 +86,7 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 3. Click **Subtract** in the right panel. Make sure to select the shapes in the correct order - only the data from the <u>first</u> selected shape will be preserved.
 4. This feature works not only for creating donut-shaped areas but also for trimming unwanted parts from existing shapes.
 
-![05_annotating-images_fig4](https://github.com/user-attachments/assets/45d6eeb1-3991-40a8-82af-b4f3f4dc69b4)  
+![05_annotating-images_fig5](https://github.com/user-attachments/assets/45d6eeb1-3991-40a8-82af-b4f3f4dc69b4)  
 **Figure 5.** Drawing a City Wall Shape by Subtracting an Area from the Base Area Using the Subtract Feature
 
 # Adding Entities and Properties to Image Selections
@@ -126,15 +126,14 @@ The workflow for creating entities and properties follows the same steps as in [
 
 1. **Define the Entity Class**: Name the entity and set a Display Name (e.g., "gate tower").
 2. **Create Parent-Child Hierarchy**: To make your entity class a child of an existing class, type the parent class name in the in the **Parent Class** field (e.g. "obj_part").
-3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview. (see the right side of the panel in **Figure 10**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
+3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview (outlined in **Figure 10**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
 4. Optionally, add an **Entity Class Description** to explain its use.  
-5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (outlined in **Figure 10**) to open the property editor (**Figure 11**).
+5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 10**) to open the property editor (**Figure 11**).
 
-    <img width="987" alt="Screenshot 2024-03-04 at 18 45 39" src="https://github.com/rsimon/immarkus/assets/160752064/46bf3d50-b73e-41aa-84d9-73ea81a3c7e9">
-
+    ![05_annotating-images_fig10](https://github.com/user-attachments/assets/279737ff-2683-49ec-9131-befb110933c2)  
     **Figure 10.** Creating Entities and Properties
 
-    ![Screenshot (489)](https://github.com/rsimon/immarkus/assets/128056738/915a5228-ae1e-4067-8c40-787f4c81e797)  
+    ![05_annotating-images_fig11](https://github.com/user-attachments/assets/92287ca1-02dd-4dad-9c8b-f6d7e3a07720)  
     **Figure 11.** Adding Properties
 
    1. Define the **Property Name**.
@@ -160,7 +159,7 @@ Using the External Authority property type allows you to associate an entity cla
 
 2. As you fill in properties for the annotated entity, the external authority popup displays a search field and the authority service result page below it.  
 
-3. Click the **↗** expand icon on the right side of the search field to open the current authority search in a new browser tab. 
+3. Click the `↗` expand icon on the right side of the search field to open the current authority search in a new browser tab. 
 
 4. To add an id paste the relevant information from the external authority in the corresponding field of the schema.
 
@@ -175,14 +174,14 @@ You can add a note to a selected part of your image. This is useful if you want 
 1. Select a part of your image and [draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations). 
 You will see the **Add Tag** and **Add Note** buttons in the panel on the right. 
 
-    ![05_annotating-images_fig9](https://github.com/user-attachments/assets/875e931b-d071-458d-bbfc-2378c507e731)  
+    ![05_annotating-images_fig15](https://github.com/user-attachments/assets/d1f426ed-56e7-465f-892a-15e9e8b2ebee)  
     **Figure 15.** Adding a Note to a Selected Image Part
 
 2. Click **Add Note**. Be sure to click **Save** after writing your note.
 
 3. You can also add a note to any image selection that you have already annotated. Select the annotation, and then scroll down the right panel to the bottom and click the **Add Note** button (outlined in **Figure 16**). This is useful if you want to add a note unrelated to existing properties or want to add extra information for future reference.
 
-    ![05_annotating-images_fig10](https://github.com/user-attachments/assets/85024ddb-a133-4dae-9c0c-736961ebd59b)  
+    ![05_annotating-images_fig16](https://github.com/user-attachments/assets/85024ddb-a133-4dae-9c0c-736961ebd59b)  
     **Figure 16.** Adding a Note to a Selection of an Image with an Existing Tag
 
 # Adding Relationships between Entities
@@ -193,22 +192,22 @@ You can define connections between two annotations either in the same image or i
 
 2. Click **Relation** in the upper menu bar.
 
-    ![05_annotating-images_fig11](https://github.com/user-attachments/assets/ef0d6291-31eb-445b-a2f6-dc7e53f9ed0d)  
+    ![05_annotating-images_fig17](https://github.com/user-attachments/assets/ef0d6291-31eb-445b-a2f6-dc7e53f9ed0d)  
     **Figure 17.** Selecting the Source Annotation in a Relationship
 
 3. Select the target entity.
 
-    ![05_annotating-images_fig12](https://github.com/user-attachments/assets/be6ed08d-2daa-47f7-b8e7-7552e0a63231)  
+    ![05_annotating-images_fig18](https://github.com/user-attachments/assets/be6ed08d-2daa-47f7-b8e7-7552e0a63231)  
     **Figure 18.** Selecting the Target Annotation in a Relationship
 
 4. Choose from existing relationships, or click **Create New Type** to define a new relationship.
 
-    ![05_annotating-images_fig13](https://github.com/user-attachments/assets/5da2a35b-1848-4a9e-a13f-c9fdafc52c71)  
+    ![05_annotating-images_fig19](https://github.com/user-attachments/assets/5da2a35b-1848-4a9e-a13f-c9fdafc52c71)  
     **Figure 19.** Defining the Relationship Type between the Selected Annotations
 
 5. To create a new relationship type, enter the relationship name, specify if it is directed, and set restrictions for source and/or target entity classes if desired.
 
-    ![05_annotating-images_fig14](https://github.com/user-attachments/assets/f09c400f-a7c7-4f70-b7cc-be7b3fc7d002)  
+    ![05_annotating-images_fig20](https://github.com/user-attachments/assets/f09c400f-a7c7-4f70-b7cc-be7b3fc7d002)  
     **Figure 20.** Creating a New Relationship Type in **Annotation Mode**
 
 
@@ -218,19 +217,19 @@ In annotation mode, you can view all annotated entities and defined relationship
 
 You can filter the list based on **Entity Classes** or **Relationship Types**.  
 
-![05-fig15-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
+![05-fig21-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
 **Figure 21.** Navigating All Annotations and Relations in the **List** View
 
 You can sort the annotation cards by modification time, alphabetical order of entity names, or customize the order by dragging the cards. 
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
-![05-fig16-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)  
+![05-fig22-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)  
 **Figure 22.** Dragging Annotation Cards in the **List** View to Change the Order
 
 You can click the source or target thumbnail in the **List** view to locate the annotation in the image.
 
-![05_annotating-images_fig16](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
+![05_annotating-images_fig23](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
 **Figure 23.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
@@ -239,22 +238,22 @@ You can click the source or target thumbnail in the **List** view to locate the 
 
 You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
 
-To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the **⚙** gear icon (circled in **Figure 21**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 21**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
 
 
-![05_annotating-images_fig21](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
+![05_annotating-images_fig24](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
 **Figure 24.** Navigating an Annotation in Selection View
 
 ## Editing in List View
 
-In the **List** view of the right panel, you can click the **🖉** pencil icon at the bottom right of an annotation card to modify its property values or delete it.
+In the **List** view of the right panel, you can click the `🖉` pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
-![05_annotating-images_fig17](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
+![05_annotating-images_fig25](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
 **Figure 25.** Modifying an Annotation in **Annotation Mode**
 
-For annotated entities connected by relationships, you can click the **🖉** pencil icon to modify the relationship type or delete it.
+For annotated entities connected by relationships, you can click the `🖉` pencil icon to modify the relationship type or delete it.
 
-![05_annotating-images_fig18](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)  
+![05_annotating-images_fig26](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)  
 **Figure 26.** Modifying Relation in **Annotation Mode**
 
 # Annotating Multiple Images Simultaneously
