@@ -19,6 +19,7 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 * [Digital Momijiyama Bunko](https://db2.sido.keio.ac.jp/momijiyama/)
 * [University of Cambridge Chinese Collections](https://cudl.lib.cam.ac.uk/collections/chinese/1)
 * [Yale University Library Digital Collections](https://collections.library.yale.edu/)
+* [Duke Digital Collections](https://repository.duke.edu/dc)
 * [National Archives of Japan Digital Archives](https://www.digital.archives.go.jp/) 
 > Use the following instructions for this archive: (https://www.digital.archives.go.jp/howto/eng/helpKbun_03_01.html)
 > Note that IIIF images can be searched in the advanced search (Japanese site only)
