@@ -1,5 +1,8 @@
 Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%20set%20of%20open%20standards%20for,backed%20by%20a%20consortium%20of%20leading%20cultural%20institutions) offers a lightweight and interoperable solution for accessing high-quality images. Thanks to its shared framework for sourcing and sharing, you can bring together and explore images of maps, drawings, archival documents, printed books, manuscripts, and more from collections everywhere together.
 
+## Manuals and Guides
+* Blogpost by IMMARKUS Developer [Rainer Simon](https://rainersimon.io/): [Navigating the IIIF Landscape: A Guide to Finding Images & Manifests](https://liiive.now/blog/2025-02-navigating-the-iiif-landscape/)
+
 ## Recommended IIIF Resources for East Asian Studies 
 **(In progress -- send us your recommendations at infrastructurelives@kuleuven.be!)**
 
@@ -26,5 +29,4 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 > 1. Place that identifier into the following URL structure: `https://iiif.archive.org/iiif/id/manifest.json`. \
 > Our example becomes: `https://iiif.archive.org/iiif/b29000427_0001/manifest.json`.
 
-## Manuals and Guides
-* Blogpost by IMMARKUS Developer [Rainer Simon](https://rainersimon.io/): [Navigating the IIIF Landscape: A Guide to Finding Images & Manifests](https://liiive.now/blog/2025-02-navigating-the-iiif-landscape/)
+
