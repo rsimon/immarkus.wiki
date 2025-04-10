@@ -60,9 +60,9 @@ Additionally, we are developing advanced **Smart Selection Tools** to make the a
 
 
 🚀**Coming Soon:**
-
-* **Box** – Draw an approximate box around the object.  
+ 
 * **Magnetic Outline** – Click to add points along the edge of an object. The outline snaps to the contour.  
+* **Box** – Draw an approximate box around the object. 
 
 
 ## Merge or Subtract Shapes
@@ -81,10 +81,10 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 **Figure 4.** Selecting Two Shapes to Merge into One
 
 **To subtract one shape from another:**
+This feature works not only for creating donut-shaped areas but also for trimming unwanted parts from existing shapes.
 1. Select the base shape (usually the larger area you want to keep).
 2. Hold `ctrl`（`cmd` on Mac）and select the shape you want to subtract.
 3. Click **Subtract** in the right panel. Make sure to select the shapes in the correct order - only the data from the <u>first</u> selected shape will be preserved.
-4. This feature works not only for creating donut-shaped areas but also for trimming unwanted parts from existing shapes.
 
 ![05_annotating-images_fig5](https://github.com/user-attachments/assets/45d6eeb1-3991-40a8-82af-b4f3f4dc69b4)  
 **Figure 5.** Drawing a City Wall Shape by Subtracting an Area from the Base Area Using the Subtract Feature
