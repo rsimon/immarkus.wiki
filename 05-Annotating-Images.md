@@ -35,7 +35,7 @@ Decide which part of the image you would like to tag and draw a shape.
     * Click **Add Note** to [make a note about the image](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-notes).  
  
 ![05_annotating-images_fig2](https://github.com/user-attachments/assets/03e8c538-907a-437d-aefb-7a8eb06d40ad)  
-**Figure 2.** Adding Annotation to the Drawn Shape
+**Figure 2.** Adding an Annotation to the Drawn Shape
 
 ## Smart Selection Tools
 
