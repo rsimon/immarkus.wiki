@@ -11,7 +11,7 @@ IMMARKUS operates fully locally without transmitting data to a server. All image
 
 # **Agile Development**
 
-We develop continually so that instructions are sometimes a bit behind. Check back from time to time; instructions are also regularly updated. 
+We develop continually so that instructions are sometimes a bit behind. <mark>Check back from time to time; instructions are also regularly updated.</mark> 
 
 # **Funding Support**
 
