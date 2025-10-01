@@ -45,12 +45,16 @@ To create entities and properties in the data model mode, enter the data model m
     * **Number** - a numeric field
 
     * **Options** - a list of values to choose from
+    
+    * **Number Range** - a pair of numeric fields for capturing a “from–to” range (e.g., years or measurements); both fields are optional, allowing open-ended ranges
 
     * **URI** - a text field which validates whether the content is a URI, and which will be clickable in the interface
 
     * **Geo-Coordinates** - a latitude/longitude coordinate pair
 
     * **Measurement** – a number combined with a measurement word
+
+    * **Color** - a color picker field for selecting and storing colors in hex code; values can also be entered manually
 
     * **[External Authority](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#using-external-authorities-in-annotations)** - external authority services such as [TGAZ (Temporal Gazetteer)](https://maps.cga.harvard.edu/tgaz/), [CBDB (China Biographical Database)](https://projects.iq.harvard.edu/cbdb/home), and Wikipedia.
 
