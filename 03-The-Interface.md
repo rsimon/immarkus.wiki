@@ -8,8 +8,7 @@ After [uploading an image folder](https://github.com/rsimon/immarkus/wiki/02-Imp
 6. **About** is where you can find information on funding for the project and how to cite us.
 7. **Help** leads you back to this wiki page.
 
-![03_the-interface_fig1](https://github.com/user-attachments/assets/09281b4f-8a58-4b6d-a8d0-43605236cb29)
-
+![03_the-interface_fig1](https://github.com/user-attachments/assets/9c80d2aa-5e6e-4cea-a72e-3bf71e60662b)
 **Figure 1.** The IMMARKUS Interface Showing the Image Gallery
 
 ## Grid and Table View
@@ -22,7 +21,7 @@ In the Image Gallery, you can choose how to display your images and subfolders:
 
 You can switch between Grid and Table view using the **Grid/Table** menu in the toolbar (outlined in blue in **Figure 2**).
 
-![03_the-interface_fig2](https://github.com/user-attachments/assets/eda0ab12-1fc2-49f4-a089-941c7539a434)
+![03_the-interface_fig2](https://github.com/user-attachments/assets/82fcc85f-ae57-4806-b265-d759528447c8)
 **Figure 2.** Switching to Table View in the Image Gallery to show images and subfolders in a list with details 
 
 ## Hide or Show Unannotated Images and Subfolders
