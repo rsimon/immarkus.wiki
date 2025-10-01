@@ -11,7 +11,7 @@ IMMARKUS supports importing IIIF manifests, enabling users to access, manage, an
 
 ## Multi-Window Zoomable Image Annotation
 
-IMMARKUS provides a zoomable view to support annotating large images, and tools for creating __rectangle__, __polygon__ and __circle/ellipse__ selections. Similar to multi-image viewers like [Mirador](https://projectmirador.org/), IMMARKUS provides a multi-window environment for annotating multiple images side by side.
+IMMARKUS provides a zoomable view to support annotating large images, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. Similar to multi-image viewers like [Mirador](https://projectmirador.org/), IMMARKUS provides a multi-window environment for annotating multiple images side by side.
 
 
 ![01_overview_fig2](https://github.com/user-attachments/assets/3f5fbd7e-a250-46c3-8f3e-0650dcdc4466)  
@@ -19,7 +19,7 @@ IMMARKUS provides a zoomable view to support annotating large images, and tools 
 
 * Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously)
 
-## AI-Powered Smart Selection Tool (Coming Soon)
+## AI-Powered Smart Selection Tool
 
 IMMARKUS allows you to work with AI-powered smart object selection for automatic shape detection which you can manually refine and modify. Upcoming features will include irregular shape drawing, along with merge and subtract options!
 
