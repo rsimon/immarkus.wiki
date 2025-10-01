@@ -22,7 +22,7 @@ In the Image Gallery, you can choose how to display your images and subfolders:
 
 You can switch between Grid and Table view using the **Grid/Table** menu in the toolbar (outlined in blue in **Figure 2**).
 
-![03_the-interface_fig2](https://github.com/user-attachments/assets/6686eed9-6811-4316-a896-d4fdb105a44b)
+![03_the-interface_fig2](https://github.com/user-attachments/assets/eda0ab12-1fc2-49f4-a089-941c7539a434)
 **Figure 2.** Switching to Table View in the Image Gallery to show images and subfolders in a list with details 
 
 ## Hide or Show Unannotated Images and Subfolders
