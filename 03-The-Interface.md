@@ -8,7 +8,8 @@ After [uploading an image folder](https://github.com/rsimon/immarkus/wiki/02-Imp
 6. **About** is where you can find information on funding for the project and how to cite us.
 7. **Help** leads you back to this wiki page.
 
-![03_the-interface_fig1](update-images/03_the-interface_fig1.png)  
+![03_the-interface_fig1](https://github.com/user-attachments/assets/09281b4f-8a58-4b6d-a8d0-43605236cb29)
+
 **Figure 1.** The IMMARKUS Interface Showing the Image Gallery
 
 ## Grid and Table View
@@ -21,7 +22,7 @@ In the Image Gallery, you can choose how to display your images and subfolders:
 
 You can switch between Grid and Table view using the **Grid/Table** menu in the toolbar (outlined in blue in **Figure 2**).
 
-![03_the-interface_fig2](update-images/03_the-interface_fig2.png)
+![03_the-interface_fig2](https://github.com/user-attachments/assets/6686eed9-6811-4316-a896-d4fdb105a44b)
 **Figure 2.** Switching to Table View in the Image Gallery to show images and subfolders in a list with details 
 
 ## Hide or Show Unannotated Images and Subfolders
@@ -36,5 +37,5 @@ When working with IIIF subfolders, for additional flexibility, the **Other IIIF 
 
 You can also copy the manifest URL using the **Copy Manifest URL option** at the bottom of the menu for use in other tools.
 
-![03_the-interface_fig4](update-images/03_the-interface_fig4.png)  
+![03_the-interface_fig4](https://github.com/user-attachments/assets/7ef9f0fd-7802-4e95-b576-96d5348cdea0)  
 **Figure 4.** Opening a IIIF manifest in external viewers using the **Other IIIF Viewers** menu
