@@ -19,7 +19,7 @@ The following functionalities are available in the annotation mode (numbers corr
 14. Add or edit [individual image metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata)
 
 
-![05_annotating-images_fig1](update-images/05_annotating-images_fig1.png)  
+![05_annotating-images_fig1](https://github.com/user-attachments/assets/b8a0c581-4955-447f-8d67-c77f82115c0f)  
 **Figure 1.** Workspace in Annotation Mode
 
 
