@@ -9,15 +9,17 @@ The following functionalities are available in the annotation mode (numbers corr
 4.	Zoom in or zoom out of an image
 5.	Undo/redo 
 6.	Move (pan) across the image
-7.	[Draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations) (select box, polygon, or ellipse)
-8. Smart selection tool for selecting irregular shapes
-9. Add relation between two entities
-10.	See details of the currently selected annotation 
-11. List your annotations
-12. Add or edit [individual image metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata)
+7.	[Draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations) (select box, polygon, ellipse, or path)
+8. Copy image snippet (exact shape or bounding box) to clipboard
+9. Hide annotations
+10. Add relation between two entities
+11. Smart tools for selecting irregular shapes or automatically transcribing an image (or parts of it) with AI models
+12.	See details of the currently selected annotation 
+13. List your annotations
+14. Add or edit [individual image metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata)
 
 
-![05_annotating-images_fig1](https://github.com/user-attachments/assets/2cb8b60b-691f-4661-83ff-e10c466dba9a)  
+![05_annotating-images_fig1](update-images/05_annotating-images_fig1.png)  
 **Figure 1.** Workspace in Annotation Mode
 
 
