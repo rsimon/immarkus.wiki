@@ -49,6 +49,16 @@ The imported IIIF folders or canvases will have a IIIF icon displayed on their t
 
 You can work with IIIF canvases in the same way as with local images.
 
+### IIIF Import Supports
+* **Multiple imports of the same manifest:** The same IIIF manifest can be imported multiple times if it is placed in different subfolders.
+
+* **Table of contents:** If a manifest includes subfolders in its table of contents, they are shown as subfolders in the annotation interface, as nodes in the knowledge graph, and their paths are preserved in the image metadata export.
+
+* **Annotation handling:**  When a IIIF manifest includes annotations, IMMARKUS can import:
+    - Annotations embedded directly in a manifest
+    - Annotations referenced through [external annotation pages](https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/)
+    - Annotations referenced from an external Annotation Collection
+
 ## Image Size
 Limit your local image size to 10 MB to ensure IMMARKUS can open them. If you are working with images above 10 MB, we recommend converting them to lower quality images for your work in IMMARKUS. 
 
