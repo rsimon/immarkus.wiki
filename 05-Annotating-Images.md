@@ -63,8 +63,9 @@ Trace complex or curved shapes by automatically following the edge of an object 
 3. Click to add anchor points if needed.
 4. Double-click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon. 
-   ![05_annotating-images_fig3](update-images/05_annotatingimages_fig3_gif.gif)
-   **Figure 3.** Using the Smart Scissors to Select a Building in an Old Map
+   ![05_annotatingimages_fig3_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)
+   
+    **Figure 3.** Using the Smart Scissors to Select a Building in an Old Map
 
 
 ### Edge Snap 
@@ -75,8 +76,9 @@ Trace straight-edged objects precisely by snapping points to contours.
 3. Continue clicking along the object’s edges to add points, each point automatically snaps to the nearest contour.
 4. Double click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon. 
-    ![05_annotating-images_fig4](update-images/05_annotatingimages_fig4_gif.gif)
-   **Figure 4.** Using the Edge Snap to Select a Building in an Old Map
+    ![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)
+    
+    **Figure 4.** Using the Edge Snap to Select a Building in an Old Map
 
 ### Auto Select 
 Automatically detect and select objects, with the option for manual refinement.   
@@ -88,8 +90,10 @@ Automatically detect and select objects, with the option for manual refinement.
 6. To refine the selection, click nearby points to **add** areas, or click **Remove area** and then click the regions you want to exclude. These adjustments update the object detection result. You can still manually edit the polygon afterward.
 7. Click **Done** to finalize and create a new polygon.
 8. You can add or remove points as with a regular polygon.
-    ![05_annotating-images_fig5](update-images/05_annotatingimages_fig5_gif.gif)
-   **Figure 5.** Using the Edge Snap to Select a Building in an Old Map
+    
+    ![05_annotatingimages_fig5_gif](https://github.com/user-attachments/assets/44a9a034-31a8-4f94-8727-414adab67d6b)
+    
+    **Figure 5.** Using the Auto Select to Select a Building in an Old Map
 
 ### Auto Transcribe
 
