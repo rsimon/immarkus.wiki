@@ -37,7 +37,7 @@ Decide which part of the image you would like to tag and draw a shape.
     * **Ellipse:** Drag a point to resize the ellipse. 
     * **Polygon or Path:** 
         - **Add a point:** Hover over a line between two existing points; a “ghost” point will appear. Click it to add the point.
-        - **Remove a point:** Click a point and press `DEL`. To delete multiple points, hold `SHIFT`, `CTRL`, or `CMD` (Mac) while selecting additional points, then press `DEL`.
+        - **Remove a point:** Click a point and press `del`. To delete multiple points, hold `shift`, `ctrl`, or `cmd` (Mac) while selecting additional points, then press `del`.
     * **Path only:** Click a point to display adjustment handles. Drag them to fine-tune the angle and curve.
 
 * If you need to move the image while you are drawing, click and keep the mouse button pressed to drag the image.
@@ -120,13 +120,15 @@ You can choose between two copy modes on the toolbar:
 
 - **Copy Exact Shape:** Copies only the visible area within the shape boundary.
 
-    ![05_annotating-images_fig6](update-images/05_annotating-images_fig6_new.png)  
-**Figure 6.** Pasting from “Copy Exact Shape” to a Word document
+    ![05_annotating-images_fig6_new_jpg](https://github.com/user-attachments/assets/f340ef18-7f76-4cbc-bc31-a6b24525072c)
+
+    **Figure 6.** Pasting from “Copy Exact Shape” to a Word document
 
 - **Copy Bounding Box:** Copies the full rectangular region enclosing the shape.
 
-    ![05_annotating-images_fig7](update-images/05_annotating-images_fig7_new.png)  
-**Figure 7.** Pasting from “Copy Bounding Box” to a Word document
+    ![05_annotating-images_fig7_new_jpg](https://github.com/user-attachments/assets/e609ebf6-a786-485e-b901-dee4b17d4fa7)
+
+    **Figure 7.** Pasting from “Copy Bounding Box” to a Word document
 
 # Adding Entities and Properties to Image Selections
 
