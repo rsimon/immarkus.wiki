@@ -135,7 +135,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
     * Click on the 🗑️ icon to discard the transcription and try another service.
     * Click on **Import to IMMARKUS** to import the transcription as a note for review or further editing.
 
-    ![05_annotating-images_fig8_transcribe](https://github.com/user-attachments/assets/a83fea98-66ec-4aba-9770-871d39649de4)
+    ![05_annotating-images_fig8_transcribe](https://github.com/user-attachments/assets/c1fefe14-e28b-4dbe-a070-7978297935a6)
     **Figure 8.** Hovering Over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
 
 7. After importing, the transcribed regions appear as bounding box annotations on the image.
