@@ -101,15 +101,19 @@ Automatically detect and select objects, with the option for manual refinement.
 Automatically transcribe text from an image or a selected region. The transcribed text can be imported as an annotation note for review and further editing.
 
 1. Click **Auto Transcribe** from the dropdown menu.
-2. The Auto Transcribe interface appears, with a zoomable image on the left and a service settings panel on the right.
-3. Click **Select Service** to select the supported service. Some services require an API key or endpoint setup.
+2. Click **Select Service** to open the Auto Transcribe interface. The interface includes a zoomable image on the left and a service settings panel on the right.
+3. In the service settings panel, select a transcription service from the dropdown list (outlined in blue in **Figure 6**). Some services require an API key or endpoint setup.
+
+    ![05_annotatingimages_fig6](update-images/05_annotating-images_fig6_transcribe.png)    
+    **Figure 6.** Selecting the Google Gemini Transcription Service in the Auto Transcribe Interface
+
+    * For **vision-language models** (such as Anthropic Claude, Google Gemini, OpenAI GPT):
+        * Click the **Area Selection** button (circled in blue in **Figure 6**) and select the area you want to transcribe.
+        * Only the selected region will be processed.
     * For **OCR models** (such as Azure Computer Vision, Google vision, OCR.space): 
         * You can transcribe the **entire image** or a **selected area**. 
         * Selecting a smaller region generally improves accuracy.
-    * For **vision-language models** (such as Anthropic Claude, Google Gemini, OpenAI GPT):
-        * Click the **Area Selection** button (top left) and select the area you want to transcribe.
-        * Only the selected region will be processed.
-    * Currently supporting service list
+    * Currently supported services:
         * Anthropic Claude ([how to get API key](https://docs.claude.com/en/api/overview))
         * Azure Computer Vision ([how to get API key](https://learn.microsoft.com/en-us/rest/api/computer-vision/?utm_source=chatgpt.com))
         * Google Gemini ([how to get API key](https://ai.google.dev/gemini-api/docs/api-key?utm_source=chatgpt.com))
@@ -120,43 +124,45 @@ Automatically transcribe text from an image or a selected region. The transcribe
         * OpenAI GPT ([how to get API key](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key?utm_source=chatgpt.com))
         * Kim Sino NOM (Hán Nôm OCR model developed by project [Digitizing Việt Nam](https://www.digitizingvietnam.com/en))
         * Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556?utm_source=chatgpt.com))
-4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription**. For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
-5. Hover over a bounding box to preview the transcribed text.
-6. A result bar appears at the bottom left, showing the number of **transcribed units** (bounding boxes) and providing additional options:
+
+4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 7**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
+
+    ![05_annotatingimages_fig7](update-images/05_annotating-images_fig7_transcribe.png)    
+    **Figure 7.** Selecting a Region for Translation Using the Google Gemini Transcription Service in the Auto Transcribe Interface
+
+5. You can hover over a bounding box to preview the transcribed text.
+6. A result bar appears at the bottom left (outlined in **Figure 8**), showing the number of transcribed units (bounding boxes) with proceeding options:
     * Click on the 🗑️ icon to discard the transcription and try another service.
     * Click on **Import to IMMARKUS** to import the transcription as a note for review or further editing.
+
+    ![05_annotatingimages_fig8](update-images/05_annotating-images_fig8_transcribe.png)    
+    **Figure 8.** Hovering Over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
+
 7. After importing, the transcribed regions appear as bounding box annotations on the image.
-8. Click a bounding box of the transcribed area to view the text in the left panel as an editable note.
-    * The top-right corner displays the model used for transcription.
+8. Click a bounding box of the transcribed area to view the text in the right panel as an editable note.
+     * The top-right corner displays the model used for transcription (underlined in **Figure 9**).
     * The bottom-right corner includes tools to:
-        * **Adjust font size:** Click the font size icon to switch between three font sizes.
-        * **Show Translation:** Click the language icon to select a translation service and target language. The translated text can be copied to your clipboard.
-            * Translation service model supporting list:
+        * **Adjust font size:** Click the font size icon (outlined in blue in **Figure 9**) to switch between three font sizes.
+        * **Show Translation:** Click the language icon (outlined in yellow in **Figure 9**) to select a translation service and target language. The translated text can be copied to your clipboard.
+            * Supported translation service models:
                 * Google Gemini
                 * HuggingFace (Qwen 7B)
                 * HuggingFace (Qwen 32B)
                 * HuggingFace (Llama Maverick)
                 * HuggingFace (Google Gemma)
-                * Volcano Engiine
-            * Translation target language supporting list:
-                * Chinese (Simplified)
-                * Chinese (Traditional)
-                * Dutch
-                * English
-                * French
-                * German
-                * Greek
-                * Italian
-                * Japanese
-                * Korean
-                * Latin
-                * Portugese
-                * Spanish
-                * Vietnamese
+                * Volcano Engine
+            * Supported target languages: Chinese (Simplified/Traditional); Dutch; English; French; German; Greek; Italian; Japanese; Korean; Latin; Portugese; Spanish; Vietnamese
         * **Clea note:** Remove the text content if needed.
     * The transcription is imported as a note, where you can still **add tags** to the boundging box area. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
-8. Click **Save** to apply your edits.
-9. Click **Delete Annotation** to remove the transcription and its bounding box completely.
+        
+    ![05_annotatingimages_fig9](update-images/05_annotating-images_fig9_transcribe.png)    
+    **Figure 9.** Viewing the Auto Transcribed Text of the Selected Image Region in Annotation Mode 
+
+    ![05_annotatingimages_fig10](update-images/05_annotating-images_fig10_transcribe.png)    
+    **Figure 10.** Viewing the Auto Translated English Text (Outlined in Blue) of the Transcribed Image Region in Annotation Mode
+
+9. Click **Save** to apply your edits.
+10. Click **Delete Annotation** to remove the transcription and its bounding box completely.
  
 
 ## Merge or Subtract Shapes
