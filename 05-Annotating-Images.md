@@ -63,9 +63,9 @@ Trace complex or curved shapes by automatically following the edge of an object 
 3. Click to add anchor points if needed.
 4. Double-click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon. 
-   ![05_annotatingimages_fig3_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)
-   
-    **Figure 3.** Using the Smart Scissors to Select a Building in an Old Map
+
+![05_annotatingimages_fig3_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)
+**Figure 3.** Using the Smart Scissors to Select a Building in an Old Map
 
 
 ### Edge Snap 
@@ -76,9 +76,9 @@ Trace straight-edged objects precisely by snapping points to contours.
 3. Continue clicking along the object’s edges to add points, each point automatically snaps to the nearest contour.
 4. Double click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon. 
-    ![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)
-    
-    **Figure 4.** Using the Edge Snap to Select a Building in an Old Map
+
+![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)
+**Figure 4.** Using the Edge Snap to Select a Building in an Old Map
 
 ### Auto Select 
 Automatically detect and select objects, with the option for manual refinement.   
@@ -91,14 +91,70 @@ Automatically detect and select objects, with the option for manual refinement.
 7. Click **Done** to finalize and create a new polygon.
 8. You can add or remove points as with a regular polygon.
     
-    ![05_annotatingimages_fig5_gif](https://github.com/user-attachments/assets/44a9a034-31a8-4f94-8727-414adab67d6b)
-    
-    **Figure 5.** Using the Auto Select to Select a Building in an Old Map
+![05_annotatingimages_fig5_gif](https://github.com/user-attachments/assets/44a9a034-31a8-4f94-8727-414adab67d6b)
+**Figure 5.** Using the Auto Select to Select a Building in an Old Map
 
 ### Auto Transcribe
+Automatically transcribe text from an image or a selected region. The transcribed text can be imported as an annotation note for review and further editing.
 
-* To be updated 
-
+1. Click **Auto Transcribe** from the dropdown menu.
+2. The Auto Transcribe interface appears, with a zoomable image on the left and a service settings panel on the right.
+3. Click **Select Service** to select the supported service. Some services require an API key or endpoint setup.
+    * For **OCR models** (such as Azure Computer Vision, Google vision, OCR.space): 
+        * You can transcribe the **entire image** or a **selected area**. 
+        * Selecting a smaller region generally improves accuracy.
+    * For **vision-language models** (such as Anthropic Claude, Google Gemini, OpenAI GPT):
+        * Click the **Area Selection** button (top left) and select the area you want to transcribe.
+        * Only the selected region will be processed.
+    * Currently supporting service list
+        * Anthropic Claude ([how to get API key](https://docs.claude.com/en/api/overview))
+        * Azure Computer Vision ([how to get API key](https://learn.microsoft.com/en-us/rest/api/computer-vision/?utm_source=chatgpt.com))
+        * Google Gemini ([how to get API key](https://ai.google.dev/gemini-api/docs/api-key?utm_source=chatgpt.com))
+        * Google Vision ([how to get API key](https://cloud.google.com/docs/authentication/api-keys?utm_source=chatgpt.com))
+        * HuggingFace Inference ([how to get API key](https://huggingface.co/docs/hub/en/security-tokens?utm_source=chatgpt.com))
+        * HuggingFace Spaces ([use your own model on HuggingFace Spaces](https://huggingface.co/docs/hub/en/spaces-overview?utm_source=chatgpt.com))
+        * OCR.space (no API Key required)
+        * OpenAI GPT ([how to get API key](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key?utm_source=chatgpt.com))
+        * Kim Sino NOM (Hán Nôm OCR model developed by project [Digitizing Việt Nam](https://www.digitizingvietnam.com/en))
+        * Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556?utm_source=chatgpt.com))
+4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription**. For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
+5. Hover over a bounding box to preview the transcribed text.
+6. A result bar appears at the bottom left, showing the number of **transcribed units** (bounding boxes) and providing additional options:
+        * Click on the 🗑️ icon to discard the transcription and try another service.
+        * Click on **Import to IMMARKUS** to import the transcription as a note for review or further editing.
+7. After importing, the transcribed regions appear as bounding box annotations on the image.
+8. Click a bounding box of the transcribed area to view the text in the left panel as an editable note.
+    * The top-right corner displays the model used for transcription.
+    * The bottom-right corner includes tools to:
+        * **Adjust font size:** Click the font size icon to switch between three font sizes.
+        * **Show Translation:** Click the language icon to select a translation service and target language. The translated text can be copied to your clipboard.
+            * Translation service model supporting list:
+                * Google Gemini
+                * HuggingFace (Qwen 7B)
+                * HuggingFace (Qwen 32B)
+                * HuggingFace (Llama Maverick)
+                * HuggingFace (Google Gemma)
+                * Volcano Engiine
+            * Translation target language supporting list:
+                * Chinese (Simplified)
+                * Chinese (Traditional)
+                * Dutch
+                * English
+                * French
+                * German
+                * Greek
+                * Italian
+                * Japanese
+                * Korean
+                * Latin
+                * Portugese
+                * Spanish
+                * Vietnamese
+        * **Clea note:** Remove the text content if needed.
+    * The transcription is imported as a note, where you can still **add tags** to the boundging box area. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
+8. Click **Save** to apply your edits.
+9. Click **Delete Annotation** to remove the transcription and its bounding box completely.
+ 
 
 ## Merge or Subtract Shapes
 
