@@ -152,13 +152,14 @@ Automatically transcribe text from an image or a selected region. The transcribe
                 * HuggingFace (Google Gemma)
                 * Volcano Engine
             * Supported target languages: Chinese (Simplified/Traditional); Dutch; English; French; German; Greek; Italian; Japanese; Korean; Latin; Portugese; Spanish; Vietnamese
-        * **Clea note:** Remove the text content if needed.
+        * **Clear note:** Remove the text content if needed.
     * The transcription is imported as a note, where you can still **add tags** to the boundging box area. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
         
-    ![05_annotating-images_fig9_transcribe](https://github.com/user-attachments/assets/b9f073d3-6901-41db-a892-d17f92cf3465)
+    
+    ![05_annotating-images_fig9_transcribe](https://github.com/user-attachments/assets/f0c99755-5ba3-470c-975e-9c3b6f3c05f4)
     **Figure 9.** Viewing the Auto Transcribed Text of the Selected Image Region in Annotation Mode 
-
-    ![05_annotating-images_fig10_transcribe](https://github.com/user-attachments/assets/026723f1-7613-4588-a83d-83fcf3682ee1)
+    
+    ![05_annotating-images_fig10_transcribe](https://github.com/user-attachments/assets/fd14a57e-5a4e-47ce-b347-bb6eb557cbdc)
     **Figure 10.** Viewing the Auto Translated English Text (Outlined in Blue) of the Transcribed Image Region in Annotation Mode
 
 9. Click **Save** to apply your edits.
