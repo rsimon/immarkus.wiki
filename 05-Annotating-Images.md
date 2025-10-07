@@ -103,8 +103,8 @@ Automatically transcribe text from an image or a selected region. The transcribe
 1. Click **Auto Transcribe** from the dropdown menu.
 2. Click **Select Service** to open the Auto Transcribe interface. The interface includes a zoomable image on the left and a service settings panel on the right.
 3. In the service settings panel, select a transcription service from the dropdown list (outlined in blue in **Figure 6**). Some services require an API key or endpoint setup.
-
-    ![05_annotatingimages_fig6](update-images/05_annotating-images_fig6_transcribe.png)    
+   
+    ![05_annotating-images_fig6_transcribe](https://github.com/user-attachments/assets/cf871c21-fc5c-4269-94b8-3374c0a89d2d)
     **Figure 6.** Selecting the Google Gemini Transcription Service in the Auto Transcribe Interface
 
     * For **vision-language models** (such as Anthropic Claude, Google Gemini, OpenAI GPT):
@@ -126,8 +126,8 @@ Automatically transcribe text from an image or a selected region. The transcribe
         * Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556?utm_source=chatgpt.com))
 
 4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 7**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
-
-    ![05_annotatingimages_fig7](update-images/05_annotating-images_fig7_transcribe.png)    
+    
+    ![05_annotating-images_fig7_transcribe](https://github.com/user-attachments/assets/fc9f4058-9db6-45a2-b563-4e1186556e30)
     **Figure 7.** Selecting a Region for Translation Using the Google Gemini Transcription Service in the Auto Transcribe Interface
 
 5. You can hover over a bounding box to preview the transcribed text.
@@ -135,7 +135,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
     * Click on the 🗑️ icon to discard the transcription and try another service.
     * Click on **Import to IMMARKUS** to import the transcription as a note for review or further editing.
 
-    ![05_annotatingimages_fig8](update-images/05_annotating-images_fig8_transcribe.png)    
+    ![05_annotating-images_fig8_transcribe](https://github.com/user-attachments/assets/a83fea98-66ec-4aba-9770-871d39649de4)
     **Figure 8.** Hovering Over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
 
 7. After importing, the transcribed regions appear as bounding box annotations on the image.
@@ -155,10 +155,10 @@ Automatically transcribe text from an image or a selected region. The transcribe
         * **Clea note:** Remove the text content if needed.
     * The transcription is imported as a note, where you can still **add tags** to the boundging box area. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
         
-    ![05_annotatingimages_fig9](update-images/05_annotating-images_fig9_transcribe.png)    
+    ![05_annotating-images_fig9_transcribe](https://github.com/user-attachments/assets/b9f073d3-6901-41db-a892-d17f92cf3465)
     **Figure 9.** Viewing the Auto Transcribed Text of the Selected Image Region in Annotation Mode 
 
-    ![05_annotatingimages_fig10](update-images/05_annotating-images_fig10_transcribe.png)    
+    ![05_annotating-images_fig10_transcribe](https://github.com/user-attachments/assets/026723f1-7613-4588-a83d-83fcf3682ee1)
     **Figure 10.** Viewing the Auto Translated English Text (Outlined in Blue) of the Transcribed Image Region in Annotation Mode
 
 9. Click **Save** to apply your edits.
