@@ -65,6 +65,7 @@ Trace complex or curved shapes by automatically following the edge of an object 
 5. You can add or remove points as with a regular polygon. 
 
 ![05_annotatingimages_fig3_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)
+
 **Figure 3.** Using the Smart Scissors to Select a Building in an Old Map
 
 
@@ -78,6 +79,7 @@ Trace straight-edged objects precisely by snapping points to contours.
 5. You can add or remove points as with a regular polygon. 
 
 ![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)
+
 **Figure 4.** Using the Edge Snap to Select a Building in an Old Map
 
 ### Auto Select 
@@ -92,6 +94,7 @@ Automatically detect and select objects, with the option for manual refinement.
 8. You can add or remove points as with a regular polygon.
     
 ![05_annotatingimages_fig5_gif](https://github.com/user-attachments/assets/44a9a034-31a8-4f94-8727-414adab67d6b)
+
 **Figure 5.** Using the Auto Select to Select a Building in an Old Map
 
 ### Auto Transcribe
@@ -120,8 +123,8 @@ Automatically transcribe text from an image or a selected region. The transcribe
 4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription**. For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
 5. Hover over a bounding box to preview the transcribed text.
 6. A result bar appears at the bottom left, showing the number of **transcribed units** (bounding boxes) and providing additional options:
-        * Click on the 🗑️ icon to discard the transcription and try another service.
-        * Click on **Import to IMMARKUS** to import the transcription as a note for review or further editing.
+    * Click on the 🗑️ icon to discard the transcription and try another service.
+    * Click on **Import to IMMARKUS** to import the transcription as a note for review or further editing.
 7. After importing, the transcribed regions appear as bounding box annotations on the image.
 8. Click a bounding box of the transcribed area to view the text in the left panel as an editable note.
     * The top-right corner displays the model used for transcription.
