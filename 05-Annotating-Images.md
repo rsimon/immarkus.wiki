@@ -218,10 +218,10 @@ You can choose between two copy modes on the toolbar:
 
 After [drawing a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations), you can click the **Add Tag** button to tag the entity class for your selection. You can either select an existing class or create a new one. Then, fill in the property fields to complete the annotation.
 
-![05_annotating-images_fig10](https://github.com/user-attachments/assets/1f6692a8-5407-4edc-9030-ef89fd91ffb3)  
+![05_annotating-images_fig15](https://github.com/user-attachments/assets/1f6692a8-5407-4edc-9030-ef89fd91ffb3)  
 **Figure 15.** Tagging an Entity Class for the Image Selection  
 
-<img width="800" alt="05_annotating-images_fig7" src="https://github.com/user-attachments/assets/d2184921-5798-4688-9949-ddca13463126">  
+![05_annotating-images_fig16](https://github.com/user-attachments/assets/d2184921-5798-4688-9949-ddca13463126)  
 **Figure 16.** Filling in Property Values for the Selection
 
 ## Batch-tagging Entities of the Same Class
@@ -241,7 +241,7 @@ If you have multiple shapes belonging to the same entity class, you can batch-ta
 
 If you have not yet defined a data model or if you would like to create a new entity class for your selection, click **Create New Entity Class** (outlined in **Figure 18**). The new class will be automatically added to the data model.
 
-  <img width="800" alt="05_annotating-images_fig9" src="https://github.com/user-attachments/assets/3c7b5c3e-dab3-46dd-8c1d-cb370e94468a">  
+  ![05_annotatingimages_fig18](https://github.com/user-attachments/assets/3c7b5c3e-dab3-46dd-8c1d-cb370e94468a)  
   **Figure 18.** Creating an New Entity Class in Annotation Mode
 
 
@@ -262,7 +262,7 @@ The workflow for creating entities and properties follows the same steps as in [
    1. Define the **Property Name**.
    2. Select a data type from the drop-down menu. Click here for [Property Options](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options). You can also add a description of the property in **Property Description**.
 
-      <img width="996" alt="Screenshot 2024-03-04 at 18 57 19" src="https://github.com/rsimon/immarkus/assets/160752064/ab407e36-688d-4636-afa3-1362a034bdc6">  
+      ![05_annotating-images_fig23](https://github.com/rsimon/immarkus/assets/160752064/ab407e36-688d-4636-afa3-1362a034bdc6)  
       **Figure 21.** Selecting a Data Type
 
     3. After adding each property, click **Save Property**. 
@@ -285,7 +285,7 @@ Using the External Authority property type allows you to associate an entity cla
 
 4. To add an id paste the relevant information from the external authority in the corresponding field of the schema.
 
-    <img width="723" alt="Screenshot 2024-03-03 at 00 09 36" src="https://github.com/rsimon/immarkus/assets/160752064/517a056d-fef7-42be-813d-7c56c9d0c458">  
+   ![05_annotating-images_fig23](https://github.com/rsimon/immarkus/assets/160752064/517a056d-fef7-42be-813d-7c56c9d0c458)  
     **Figure 23.** TGAZ Result of "Guangchang County" 
 
 # Adding a Note
