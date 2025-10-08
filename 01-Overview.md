@@ -25,12 +25,12 @@ IMMARKUS supports AI-powered object selection and text transcription to make ann
 
 The AI model automatically detects object in an image, allowing you to refine, merge, or subtract them to create complex shapes, and copy them to your clipboard.
 
-![01_overview_fig3](update-images/01_overview_fig3.png)  
+![01_overview_fig3](https://github.com/user-attachments/assets/c2c312fe-0d68-4924-b0ce-e55f1ba2527d) 
 **Figure 3.** Selecting a Globe with the Smart Selection Tool in IMMARKUS
 
 For text on images, you can choose from commercial or open AI models, or add your own, to transcribe and translate text in multiple languages with just a few clicks.
 
-![01_overview_fig4](update-images/01_overview_fig4.png)
+![01_overview_fig4](https://github.com/user-attachments/assets/4f50c164-e3ef-437c-9e13-97eeac1e9258)  
 **Figure 4.** Auto Transcribing Text on an Image Using an AI Model in IMMARKUS
 
 * Read more about [Smart Tools](05-Annotating-Images#smart-tools)
