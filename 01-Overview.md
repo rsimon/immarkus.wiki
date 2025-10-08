@@ -19,15 +19,21 @@ IMMARKUS provides a zoomable view to support annotating large images, and tools 
 
 * Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously)
 
-## AI-Powered Smart Selection Tool
+## AI-Powered Smart Selection and Auto Transcription Tool
 
-IMMARKUS allows you to work with AI-powered smart object selection for automatic shape detection which you can manually refine and modify. Upcoming features will include irregular shape drawing, along with merge and subtract options!
+IMMARKUS supports AI-powered object selection and text transcription to make annotation easier, faster, more flexible, and even more creative!
 
+The AI model automatically detects object in an image, allowing you to refine, merge, or subtract them to create complex shapes, and copy them to your clipboard.
 
-![01_overview_fig3](https://github.com/user-attachments/assets/357a145c-b8bd-45be-96b8-66619f8cee36)  
-**Figure 3.** Selecting a Human Figure with the Smart Selection Tool in IMMARKUS
+![01_overview_fig3](update-images/01_overview_fig3.png)  
+**Figure 3.** Selecting a Globe with the Smart Selection Tool in IMMARKUS
 
-* Read more about [Smart Selection Tools](05-Annotating-Images#🛠️-smart-selection-tools)
+For text on images, you can choose from commercial or open AI models, or add your own, to transcribe and translate text in multiple languages with just a few clicks.
+
+![01_overview_fig4](update-images/01_overview_fig4.png)
+**Figure 4.** Auto Transcribing Text on an Image Using an AI Model in IMMARKUS
+
+* Read more about [Smart Tools](05-Annotating-Images#smart-tools)
 
 
 ## Design Your Own Data Model
@@ -52,12 +58,14 @@ IMMARKUS offers a range of data types you can use to capture properties of diffe
 - Text 
 - Number
 - Options
+- Number Range
 - URI
 - Geo-coordinates
-- Measurement 
+- Measurement
+- Color 
 - External Authority - Connect an entity class to external authority services (e.g., [TGAZ (Temporal Gazetteer)](https://maps.cga.harvard.edu/tgaz/), [CBDB (China Biographical Database)](https://projects.iq.harvard.edu/cbdb/home), and Wikipedia) by linking their URIs.
 
-<img width="978" alt="Screenshot 2024-03-04 at 11 45 01" src="https://github.com/rsimon/immarkus/assets/160752064/996cd609-c1c3-4a96-b51c-f7ee376e3a7a">
+<img width="978" alt="Screenshot 2024-03-04 at 11 45 01" src="https://github.com/user-attachments/assets/1b5845c2-4221-438d-938e-b32c7ada79e0">
 
 **Figure 5.** Defining Properties in IMMARKUS
 
