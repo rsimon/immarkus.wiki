@@ -1,17 +1,17 @@
-IMMARKUS is a semantic image annotation tool that allows you to assemble and organize image collections and their metadata, create custom ontologies to annotate images, identify specific image regions using ontological concepts, and add relationships between elements in and across your images. You can use various commercial and open AI models, and add your own, to select image parts or transcribe and translate text in various languages.  It also includes a powerful knowledge graph to visualize and query images, annotations, relationships, and metadata.  
+IMMARKUS is a semantic image annotation service that allows you to assemble and organize image collections and their metadata, identify specific image regions, create custom data models to annotate images, and add relationships between elements in and across images. You can use various commercial and open AI models, and add your own, to select image parts or transcribe and translate text in various languages.  IMMARKUS also includes a powerful knowledge graph to visualize and query images, annotations, relationships, and metadata.  
 
 
 ![00_home_fig1](https://github.com/user-attachments/assets/91ac282a-ea94-4b9d-a120-9132696e288c)
 **Figure 1**. Annotating Shanxi City Walls and Military Forts in IMMARKUS
 
 
-Setting up IMMARKUS is straightforward and hassle-free. Open IMMARKUS in your browser, select a folder on your computer with images, or select a folder within which to import IIIF images, and begin annotating.
+Working with IMMARKUS is straightforward and hassle-free. Open IMMARKUS in your browser, select a folder on your device with images, or select a folder within which to import IIIF images, and begin annotating.
 
-IMMARKUS operates fully locally without transmitting data to a server. All images, data models, and annotations are stored on your computer, ensuring complete privacy and control over your work. 
+IMMARKUS operates fully locally without transmitting data to a server. All images, data models, and annotations are stored on your device, ensuring complete privacy and control over your work. 
 
 # **Agile Development**
 
-We develop continually so that instructions are sometimes a bit behind. <mark>Check back from time to time; instructions are also regularly updated.</mark> 
+We develop continually so that instructions are sometimes a bit behind. <mark>Check back from time to time; instructions are regularly updated.</mark> 
 
 # **Funding Support**
 
