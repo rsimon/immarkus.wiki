@@ -410,7 +410,7 @@ In the **List** view of the right panel, you can click the `🖉` pencil icon at
 For annotated entities connected by relationships, you can click the `🖉` pencil icon to modify the relationship type or delete it.
 
 ![05_annotating-images_fig38](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
-**Figure 38.** Modifying Relation in **Annotation Mode**
+**Figure 38.** Modifying a Relationship in **Annotation Mode**
 
 
 
