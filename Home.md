@@ -23,11 +23,11 @@ This research is part of a project that has received funding from the European R
 
 **Platform**:
 
-Hilde De Weerdt, Rainer Simon, Lee Sunkyu, Iva Stojević, Dawn Zhuang, Meret Meister, and Xi Wangzhi. IMMARKUS: Image Annotation in X-MARKUS. 2024-. [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
+Hilde De Weerdt, Rainer Simon, Dawn Zhuang, Lee Sunkyu, Iva Stojević, Meret Meister, and Xi Wangzhi. IMMARKUS: Image Annotation in X-MARKUS. 2024-. [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
 
 **Instructions (wiki)**:
 
-Hilde De Weerdt, Rainer Simon, Lee Sunkyu, Iva Stojević and Dawn Zhuang. Image Annotation in IMMARKUS Wiki. 2024-. [github.com/rsimon/immarkus/wiki](https://github.com/rsimon/immarkus/wiki)
+Hilde De Weerdt, Rainer Simon, Dawn Zhuang, Lee Sunkyu, and Iva Stojević. Image Annotation in IMMARKUS Wiki. 2024-. [github.com/rsimon/immarkus/wiki](https://github.com/rsimon/immarkus/wiki)
 
 **Code**:
 
