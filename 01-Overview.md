@@ -2,7 +2,7 @@ Here are some of the highlights of what IMMARKUS offers.
 
 ## Working with IIIF Manifests
 
-IMMARKUS supports importing IIIF manifests, enabling users to access, manage, and annotate images from diverse collections. By leveraging IIIF’s high-resolution image streaming, users can work with detailed zoomable images without the need for large local storage.
+IMMARKUS supports importing IIIF manifests, enabling users to access and annotate images from diverse collections. By leveraging IIIF’s high-resolution image streaming, users can work with detailed zoomable images without the need for large local storage. IMMARKUS can also import metadata and annotations through IIIF.
 
 ![01_overview_fig1](https://github.com/user-attachments/assets/156ecd43-c99b-463f-86d4-76f4e8ea4470)  
 **Figure 1.** Importing a IIIF Manifest in IMMARKUS
@@ -11,7 +11,7 @@ IMMARKUS supports importing IIIF manifests, enabling users to access, manage, an
 
 ## Multi-Window Zoomable Image Annotation
 
-IMMARKUS provides a zoomable view to support annotating large images, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. Similar to multi-image viewers like [Mirador](https://projectmirador.org/), IMMARKUS provides a multi-window environment for annotating multiple images side by side.
+IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. Similar to multi-image viewers like [Mirador](https://projectmirador.org/), IMMARKUS provides a multi-window environment for annotating multiple images side by side.
 
 
 ![01_overview_fig2](https://github.com/user-attachments/assets/3f5fbd7e-a250-46c3-8f3e-0650dcdc4466)  
