@@ -1,12 +1,12 @@
-IMMARKUS uses a novel browser feature which is currently unavailable on Firefox, Safari, and mobile devices. Please use **Chrome** or **Edge** on the desktop to access IMMARKUS.
+IMMARKUS uses a browser's cache and works best with **Chrome** or **Edge** on the desktop. You can also access and work with IMMARKUS on these browsers on newer mobile devices.
 
 1. To start working with images in IMMARKUS, create or locate a folder with JPEG or PNG files on your computer. If you prefer to work with IIIF images, select or create a folder within which to import IIIF Manifests.
 
-    **NOTE:** IMMARKUS stores data directly on your computer. We recommend that you work with copies of your work folder, and make regular backups of your files in another folder to avoid the loss of data.
+    **NOTE:** IMMARKUS stores data directly on your device. We recommend that you work with a copy of your work folder, and make regular backups of your files to avoid the loss of data.
 
 2. Go to IMMARKUS [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
 
-3. Click **Open New Folder** and select the folder that contains your images or the folder designated for annotating IIIF sources.  
+3. Click **Open New Folder** and select the folder that contains your images or the folder designated for annotating IIIF images.  
  
     <img width="578" alt="Screenshot 2024-03-04 at 14 17 54" src="https://github.com/rsimon/immarkus/assets/160752064/aa280af6-768d-40bf-accc-2f0739b7a3e8">
 
@@ -18,13 +18,13 @@ IMMARKUS uses a novel browser feature which is currently unavailable on Firefox,
 
 ## Working with IIIF Sources
 
-IMMARKUS supports imports from [IIIF (International Image Interoperability Framework)](https://iiif.io/get-started/how-iiif-works/) Presentation Manifests, allowing you to bring images (whether organized in a folder structure or as individual canvases) and their associated metadata from IIIF-compliant collections directly into your workspace. Working with IIIF resources provides several key advantages:
+IMMARKUS supports importing from [IIIF (International Image Interoperability Framework)](https://iiif.io/get-started/how-iiif-works/) Presentation Manifests, allowing you to bring images (whether organized in a folder structure or as individual canvases) and their associated metadata from IIIF-compliant collections directly into your workspace. Working with IIIF resources provides several key advantages:
 
-* **efficient image access and handling**: Access high-resolution images and their metadata remotely, reducing reliance on local storage. You can view scalable images at various zoom levels without downloading large files and manipulate them directly from the source.
+* **efficient image access and handling**: Access high-resolution images, their metadata, and prior annotations remotely, reducing reliance on local storage. You can view scalable images at various zoom levels without downloading large files and manipulate them directly from the source.
 
-* **the integration of sources from multiple collections**: IIIF enables users to integrate image and metadata sources from different collections as they all adopt a shared, interoperable standard.
+* **the integration of sources from multiple collections**: IIIF enables users to integrate images, metadata, and prior annotations from different collections globally as they all adopt a shared, interoperable standard.
 
-You can add and save annotations, relationships, and other content added to imported IIIF canvases to your local storage, keeping full control over your work. 
+You can create and save annotations, relationships, and other content added to imported IIIF canvases to your local storage, keeping full control over your work. 
 
 **Want to learn more about IIIF?**  
 ➡️Visit [Why IIIF?](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%20set%20of%20open%20standards%20for,backed%20by%20a%20consortium%20of%20leading%20cultural%20institutions)  
@@ -49,8 +49,8 @@ The imported IIIF folders or canvases will have a IIIF icon displayed on their t
 
 You can work with IIIF canvases in the same way as with local images.
 
-### IIIF Import Supports
-* **Multiple imports of the same manifest:** The same IIIF manifest can be imported multiple times if it is placed in different subfolders.
+### IIIF Import Support
+* **Importing the same manifest multiple times:** The same IIIF manifest can be imported multiple times if it is placed in different subfolders.
 
 * **Table of contents:** If a manifest includes subfolders in its table of contents, they are shown as subfolders in the annotation interface, as nodes in the knowledge graph, and their paths are preserved in the image metadata export.
 
@@ -60,10 +60,10 @@ You can work with IIIF canvases in the same way as with local images.
     - Annotations referenced from an external [Annotation Collection](https://iiif.io/api/cookbook/recipe/0309-annotation-collection/)
 
 ## Image Size
-Limit your local image size to 10 MB to ensure IMMARKUS can open them. If you are working with images above 10 MB, we recommend converting them to lower quality images for your work in IMMARKUS. 
+Limit your local image size to 10 MB to ensure IMMARKUS can open them. If you are working with images above 10 MB, we recommend converting them to lower-resolution images for your work in IMMARKUS. 
 
 ## Subfolder Organization 
-In IMMARKUS it is possible to upload one folder with several subfolders and apply the same data and metadata model to subfolders. We recommend organizing images into subfolders according to shared features (e.g. they belong to the same publication or collection). If you have images from different sources (**Figure 4**) consider storing those from the same source together. You can then fill in the shared bibliographic information for all images in the same subfolder in the [subfolder metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata). The subfolder structure will be visible in the .XLSX export of annotations.
+In IMMARKUS it is possible to upload one folder with several subfolders and apply the same data and metadata models to subfolders. We recommend organizing images into subfolders according to shared features (e.g. they belong to the same publication or collection). If you have images from different sources (**Figure 4**) consider storing those from the same source together. You can then fill in the shared bibliographic information for all images in the same subfolder in the [subfolder metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata). The subfolder structure will be visible in the .XLSX export of annotations.
 
 <img width="1100" alt="SUBFOLDERS" src="https://github.com/rsimon/immarkus/assets/128056738/a9fabd17-2042-48b7-ac57-7c9b2ddc1bab">
 
@@ -79,5 +79,5 @@ Folders can have several levels of subfolders, as shown in **Figure 4**, the top
 
 ## Folder Size
 
-To ensure optimal performance, keep your projects manageable. Limit the number of subfolders and limit the number of images in your subfolders to 100, with a recommended maximum size of 10 MB per image (see [Image Size](https://github.com/rsimon/immarkus/wiki/02-Importing-Images#image-size) above). Keep in mind that metadata models can be exported and reused in projects (see [Importing Metadata Models](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata#importing-data-models-for-metadata)).
+To ensure optimal performance, keep your projects manageable. Limit the number of subfolders and limit the number of images in your subfolders to roughly 100, with a recommended maximum size of 10 MB per image (see [Image Size](https://github.com/rsimon/immarkus/wiki/02-Importing-Images#image-size) above). Keep in mind that metadata models can be exported and reused (see [Importing Metadata Models](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata#importing-data-models-for-metadata)).
 
