@@ -17,7 +17,7 @@ In the Image Gallery, you can choose how to display your images and subfolders:
 
 **Grid view (default):** Displays images and subfolders as thumbnails for quick visual browsing.
 
-**Table view:** Displays images and subfolders in a list with details such as file names, last edited time, number of annotations，and associated metadata.
+**Table view:** Displays images and subfolders in a list with details such as file name, time of last modification, number of annotations, etc.
 
 You can switch between Grid and Table view using the **Grid/Table** menu in the toolbar (outlined in blue in **Figure 2**).
 
@@ -29,12 +29,12 @@ You can switch between Grid and Table view using the **Grid/Table** menu in the 
 In the Image Gallery, you can click **Hide Unannotated** to display only images and subfolders that contain annotations. To return to the full view, click **Show Unannotated** to display all images and subfolders again.
 
 ![03_the-interface_fig3](https://github.com/user-attachments/assets/a3c536f6-dad1-4cf8-8d36-81d85900e604)  
-**Figure 3.** Hiding an Image without Annotation in the Upper Part by Clicking **Hide Unannotated**; It Can Be Shown Again by Clicking **Show Unannotated** 
+**Figure 3.** Hiding Images without Annotations by Clicking **Hide Unannotated**; Hidden Images Can Be Shown Again by Clicking **Show Unannotated** 
 
 ## Viewing IIIF Folders in External Viewers
-When working with IIIF subfolders, for additional flexibility, the **Other IIIF Viewers** menu in the toolbar (outlined in blue in **Figure 4**) allows you to open the same manifest in external IIIF-compatible viewers such as [Clover](https://samvera-labs.github.io/clover-iiif/), [Glycerine](https://glycerine.io/), [liiive.now](https://liiive.now/), [Mirador](https://projectmirador.org/), [Theseus Viewer](https://theseusviewer.org/), or [Universal Viewer](https://universalviewer.io/).
+If you work with IIIF subfolders, IMMARKUS also gives you the flexibility to switch to other viewers. the **Other IIIF Viewers** menu in the toolbar (outlined in blue in **Figure 4**) allows you to open the same manifest in external IIIF-compatible viewers including [Clover](https://samvera-labs.github.io/clover-iiif/), [Glycerine](https://glycerine.io/), [liiive.now](https://liiive.now/), [Mirador](https://projectmirador.org/), [Theseus Viewer](https://theseusviewer.org/), or [Universal Viewer](https://universalviewer.io/).
 
-You can also copy the manifest URL using the **Copy Manifest URL option** at the bottom of the menu for use in other tools.
+You can also copy the manifest URL using the **Copy Manifest URL option** at the bottom of the menu for use in other services or to retrieve its location.
 
 ![03_the-interface_fig4](https://github.com/user-attachments/assets/7ef9f0fd-7802-4e95-b576-96d5348cdea0)  
 **Figure 4.** Opening a IIIF manifest in external viewers using the **Other IIIF Viewers** menu
