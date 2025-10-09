@@ -73,12 +73,12 @@ Trace straight-edged objects precisely by snapping points to contours.
 
 1. Click **Edge Snap** from the dropdown menu.
 2. Click on the starting point.
-3. Continue clicking along the object’s edges to add points, each point automatically snaps to the nearest contour.
+3. Continue clicking along the object’s edges to add points, each point automatically snaps to the nearest edge.
 4. Double click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon. 
 
 ![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)  
-**Figure 4.** Using the Edge Snap to Select a Building in an Old Map
+**Figure 4.** Using Edge Snap to Select a Building in an Old Map
 
 ### Auto Select 
 Automatically detect and select objects, with the option for manual refinement.   
