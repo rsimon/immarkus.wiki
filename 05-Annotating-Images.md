@@ -27,7 +27,7 @@ The following functionalities are available in the annotation mode (numbers corr
 
 Decide which part of the image you would like to tag and draw a shape.
 
-1. Click the **Draw** button (#7 in **Figure 1**) and select one of the three options for drawing shapes (box, polygon, ellipse, or path).
+1. Click the **Draw** button (#7 in **Figure 1**) and select one of the options for drawing shapes (box, polygon, ellipse, or path).
 2. **Start drawing** by clicking once (do not hold down the mouse button).
 3. **Completing shapes:**
     * **Box or Ellipse:** Move the mouse, then click once more to finish the shape.
