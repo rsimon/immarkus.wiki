@@ -15,9 +15,9 @@ After [uploading an image folder](https://github.com/rsimon/immarkus/wiki/02-Imp
 
 In the Image Gallery, you can choose how to display your images and subfolders:
 
-**Grid view (default):** Displays images and subfolders as thumbnails for quick visual browsing. Number of annotations, IIIF provenance, and a link to a menu with further options are also shown on each thumbnail. 
+**Grid view (default):** Displays images and subfolders as thumbnails for quick visual browsing. Number of annotations, IIIF provenance, and a link to a menu with further options are shown on each thumbnail. 
 
-**Table view:** Displays images and subfolders in a list with furhter information including full file name, time of last modification, number of annotations, and dimensions. The dots at the end link to further options for each image.
+**Table view:** Displays images and subfolders in a list with further information including full file name, time of last modification, number of annotations, and dimensions. The dots at the end link to further options for each image.
 
 You can switch between Grid and Table view using the **Grid/Table** menu in the toolbar (outlined in blue in **Figure 2**).
 
