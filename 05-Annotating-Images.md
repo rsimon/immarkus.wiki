@@ -51,7 +51,7 @@ Decide which part of the image you would like to tag and draw a shape.
 
 ## Smart Tools
 
-The Smart Tools provide advanced features that make object selection and text transcription faster, more accurate, and easier to refine. These include **Smart Scissors**, **Edge Snap**, **Auto Select** and **Auto Transcribe**.
+The Smart Tools provide advanced features that make object selection and text transcription faster, more accurate, and easier to refine. These include **Smart Scissors**, **Edge Snap**, **Auto Select**, and **Auto Transcribe**.
 
 To open the Smart Tools menu, click the `🪄` magic wand icon in the toolbar, then choose one of the following options:
 
@@ -59,7 +59,7 @@ To open the Smart Tools menu, click the `🪄` magic wand icon in the toolbar, t
 Trace complex or curved shapes by automatically following the edge of an object as you move the cursor.
 
 1. Click **Smart Scissors** from the dropdown menu.
-2. Click a starting point and move the cursor along the contour, the drawing line automatically follows the detected edge.
+2. Click a starting point and move the cursor along the contour, the drawing line automatically follows detected edges.
 3. Click to add anchor points if needed.
 4. Double-click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon. 
