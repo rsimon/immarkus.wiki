@@ -65,7 +65,7 @@ Trace complex or curved shapes by automatically following the edge of an object 
 5. You can add or remove points as with a regular polygon. 
 
 ![05_annotatingimages_fig3_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)  
-**Figure 3.** Using the Smart Scissors to Select a Building in an Old Map
+**Figure 3.** Using Smart Scissors to Select a Building on a Map
 
 
 ### Edge Snap 
@@ -78,7 +78,7 @@ Trace straight-edged objects precisely by snapping points to contours.
 5. You can add or remove points as with a regular polygon. 
 
 ![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)  
-**Figure 4.** Using Edge Snap to Select a Building in an Old Map
+**Figure 4.** Using Edge Snap to Select a Building on a Map
 
 ### Auto Select 
 Automatically detect and select objects, with the option for manual refinement.   
@@ -87,15 +87,15 @@ Automatically detect and select objects, with the option for manual refinement.
 3. Click **Select object** and wait for the detection model to load in your browser.
 4. Hover over the image to preview the detected object (highlighted visually). 
 5. Click on the highlighted area to confirm selection.
-6. To refine the selection, click nearby points to **add** areas, or click **Remove area** and then click the regions you want to exclude. These adjustments update the object detection result. You can still manually edit the polygon afterward.
+6. To refine the selection, click nearby points to **add** areas, or click **Remove area** and then click the regions you want to exclude. These adjustments update the object detection result. You can still manually edit the polygon afterwards.
 7. Click **Done** to finalize and create a new polygon.
 8. You can add or remove points as with a regular polygon.
     
 ![05_annotatingimages_fig5_gif](https://github.com/user-attachments/assets/44a9a034-31a8-4f94-8727-414adab67d6b)  
-**Figure 5.** Using the Auto Select to Select a Building in an Old Map
+**Figure 5.** Using Auto Select to Select a Building on a Map
 
 ### Auto Transcribe
-Automatically transcribe text from an image or a selected region. The transcribed text can be imported as an annotation note for review and further editing.
+Automatically transcribe text from an image or a selected region. The transcribed text can be imported as an annotation note for review, comparison, revision, and translation.
 
 1. Click **Auto Transcribe** from the dropdown menu.
 2. Click **Select Service** to open the Auto Transcribe interface. The interface includes a zoomable image on the left and a service settings panel on the right.
@@ -110,7 +110,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
     * For **OCR models** (such as Azure Computer Vision, Google vision, OCR.space): 
         * You can transcribe the **entire image** or a **selected area**. 
         * Selecting a smaller region generally improves accuracy.
-    * Currently supported services:
+    * Currently supported services include:
         * Anthropic Claude ([how to get API key](https://docs.claude.com/en/api/overview))
         * Azure Computer Vision ([how to get API key](https://learn.microsoft.com/en-us/rest/api/computer-vision/?utm_source=chatgpt.com))
         * Google Gemini ([how to get API key](https://ai.google.dev/gemini-api/docs/api-key?utm_source=chatgpt.com))
@@ -128,9 +128,9 @@ Automatically transcribe text from an image or a selected region. The transcribe
     **Figure 7.** Selecting a Region for Translation Using the Google Gemini Transcription Service in the Auto Transcribe Interface
 
 5. You can hover over a bounding box to preview the transcribed text.
-6. A result bar appears at the bottom left (outlined in **Figure 8**), showing the number of transcribed units (bounding boxes) with proceeding options:
+6. A result bar appears at the bottom left (outlined in **Figure 8**), showing the number of transcribed units (bounding boxes) and further options:
     * Click on the 🗑️ icon to discard the transcription and try another service.
-    * Click on **Import to IMMARKUS** to import the transcription as a note for review or further editing.
+    * Click on **Import to IMMARKUS** to import the transcription as a note.
 
     ![05_annotating-images_fig8_transcribe](https://github.com/user-attachments/assets/c1fefe14-e28b-4dbe-a070-7978297935a6)  
     **Figure 8.** Hovering Over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
@@ -138,9 +138,9 @@ Automatically transcribe text from an image or a selected region. The transcribe
 7. After importing, the transcribed regions appear as bounding box annotations on the image.
 8. Click a bounding box of the transcribed area to view the text in the right panel as an editable note.
      * The top-right corner displays the model used for transcription (underlined in **Figure 9**).
-    * The bottom-right corner includes tools to:
+    * The bottom-right corner gives you further options to:
         * **Adjust font size:** Click the font size icon (outlined in blue in **Figure 9**) to switch between three font sizes.
-        * **Show Translation:** Click the language icon (outlined in yellow in **Figure 9**) to select a translation service and target language. The translated text can be copied to your clipboard.
+        * **Show Translation:** Click the language icon (outlined in yellow in **Figure 9**) to select a translation service and target language. The translated text can be copied to your clipboard giving you the option to copy it into another note. You can create multiple notes for original and edited transcriptions with various models and for original and edited translations with various models.
             * Supported translation service models:
                 * Google Gemini
                 * HuggingFace (Qwen 7B)
@@ -150,7 +150,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
                 * Volcano Engine
             * Supported target languages: Chinese (Simplified/Traditional); Dutch; English; French; German; Greek; Italian; Japanese; Korean; Latin; Portugese; Spanish; Vietnamese
         * **Clear note:** Remove the text content if needed.
-    * The transcription is imported as a note, where you can still **add tags** to the boundging box area. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
+    * The transcription is imported as a note, but, as with all such notes, you can also **add a tag** to it. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
         
     
     ![05_annotating-images_fig9_transcribe](https://github.com/user-attachments/assets/f0c99755-5ba3-470c-975e-9c3b6f3c05f4)  
@@ -160,7 +160,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
     **Figure 10.** Viewing the Auto Translated English Text (Outlined in Blue) of the Transcribed Image Region in Annotation Mode
 
 9. Click **Save** to apply your edits.
-10. Click **Delete Annotation** to remove the transcription and its bounding box completely.
+10. Click **Delete Annotation** to remove the transcription and its bounding box.
  
 
 ## Merge or Subtract Shapes
@@ -171,9 +171,9 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 1. Click the move button (#6 in **Figure 1**) to exit the drawing mode.
 2. Select the first shape you want to merge.
 3. Hold `ctrl` or `shift`（`cmd` on Mac）and select the additional shape(s) to merge.
-4. Click **Merge** in the right panel. The tags and notes from all selected shapes are combined, with tags preserved and notes concatenated in the order of selection.
+4. Click **Merge** in the right panel. The tags and notes from all selected shapes will be combined, with tags preserved and notes concatenated in the order of selection.
 5. You can fine-tune the merged area by dragging points on the new polygon.
-6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert the merge.
+6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert to the original individual annotations.
 
 ![05_annotatingimages_fig11_merge-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1881af0e-38a2-4a19-8a3e-f0e478da3de4)  
 **Figure 11.** Selecting Two Shapes to Merge into One
