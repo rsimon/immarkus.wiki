@@ -36,7 +36,7 @@ To create entities and properties in the data model mode, enter the data model m
 
 7.	Define the **Property Name**.
 
-8.	Select a data type by clicking the drop-down menu under **Data Type**. You can select as many properties as you need to create a schema for your entity class. The following seven data types are currently available:
+8.	Select a data type by clicking the drop-down menu under **Data Type**. You can select as many properties as you need to create a schema for your entity class. The following data types are currently available:
 
     ### Property Options
 
@@ -128,7 +128,7 @@ In **Data Model**, you can define connections between two entity classes through
     ![04_designing-a-data-model_fig8](https://github.com/user-attachments/assets/86a4037e-afbb-4853-963f-28bbfb1048a4)  
     **Figure 8.** Creating Relationships in the Data Model Mode
 
-3. You can enter a name for the relationship and specify whether it is directional. In directional relationships, the source and target have relevant roles. In non-directional ones, IMMARKUS still assigns a source and target, with the first selected entity as the source and the second as the target.
+3. You can enter a name for the relationship and specify whether it is directional. In directional relationships, the source and target have relevant roles. In non-directional relationships, IMMARKUS still assigns a source and target, with the first selected entity as the source and the second as the target.
 
     ![04_designing-a-data-model_fig9](https://github.com/user-attachments/assets/1ae006ac-5576-466b-b316-c97fcbc36920)  
     **Figure 9.** Defining the Relationship Name, Direction, and Description
@@ -140,7 +140,7 @@ In **Data Model**, you can define connections between two entity classes through
 
 # Importing an Entity Class Model
 
-If you want to reuse data models that you developed in other projects, you can import data models for **Entity Classes**, **[Image Metadata, and Folder Metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata#importing-data-models-for-metadata)**. You can also make use of preset  data models.
+If you want to reuse data models that you developed in other projects, you can import data models for **Entity Classes**, **[Image Metadata, and Folder Metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata#importing-data-models-for-metadata)**. You can also make use of preset data models.
 
 To import an entity class data model, click **Import Model** (blue square in **Figure 11**).  
 
@@ -152,13 +152,13 @@ From the pop-up window you can import a model or replace the current model. Keep
 ![import model image 2](https://github.com/rsimon/immarkus/assets/128056738/1bad27ed-40a6-40f4-80b0-3805449499fe)  
 **Figure 12.** Replacing the Current Data Model 
 
-You can decide how you want to handle duplicate classes (**Figure 13**). You can either keep the existing classes that you had in your model before importing the data model (**Keep Existing** button), or you can have the existing classes  replaced by the ones in the imported model (**Keep Imported** button).  
+You can decide how you want to handle duplicate classes (**Figure 13**). You can either keep the existing classes that you had in your model before importing the data model (**Keep Existing** button), or you can have the existing classes replaced by the ones in the imported model (**Keep Imported** button).  
 
 
 ![import model image 3](https://github.com/rsimon/immarkus/assets/128056738/b811bb2b-a4e0-4310-8304-d5870b18f69e)  
 **Figure 13.** Handling Duplicate Entity Classes 
 
-The imported model can still be modified using [entity classes and properties](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#creating-entities-and-properties-in-the-data-model-mode) described above.
+The imported model can still be modified using [entity classes and properties](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#creating-entities-and-properties-in-the-data-model-mode) as described above.
 
 
 
