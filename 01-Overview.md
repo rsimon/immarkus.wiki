@@ -1,8 +1,8 @@
 Here are some of the highlights of what IMMARKUS offers.
 
-## Work with IIIF Manifest Imports
+## Working with IIIF Manifests
 
-IMMARKUS supports importing IIIF manifests, enabling users to access, manage, and annotate image collections from diverse sources. By leveraging IIIF’s high-resolution image streaming, users can work with detailed zoomable images without the need for large local storage.
+IMMARKUS supports importing IIIF manifests, enabling users to access, manage, and annotate images from diverse collections. By leveraging IIIF’s high-resolution image streaming, users can work with detailed zoomable images without the need for large local storage.
 
 ![01_overview_fig1](https://github.com/user-attachments/assets/156ecd43-c99b-463f-86d4-76f4e8ea4470)  
 **Figure 1.** Importing a IIIF Manifest in IMMARKUS
@@ -19,30 +19,30 @@ IMMARKUS provides a zoomable view to support annotating large images, and tools 
 
 * Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously)
 
-## AI-Powered Smart Selection and Auto Transcription Tool
+## AI-Powered Smart Selection and Auto Transcription
 
-IMMARKUS supports AI-powered object selection and text transcription to make annotation easier, faster, more flexible, and even more creative!
+IMMARKUS supports AI-powered object selection and text transcription to make annotation easier, faster, more flexible, and perhaps more creative.
 
-The AI model automatically detects object in an image, allowing you to refine, merge, or subtract them to create complex shapes, and copy them to your clipboard.
+The AI model automatically detects objects in an image and allows you to refine, merge, or subtract from automatic selections to create complex shapes. You can also copy selected image regions to the clipboard.
 
 ![01_overview_fig3](https://github.com/user-attachments/assets/c2c312fe-0d68-4924-b0ce-e55f1ba2527d) 
-**Figure 3.** Selecting a Globe with the Smart Selection Tool in IMMARKUS
+**Figure 3.** Selecting a Globe with Smart Selection in IMMARKUS
 
-For text on images, you can choose from commercial or open AI models, or add your own, to transcribe and translate text in multiple languages with just a few clicks.
+For text in images, you can choose from commercial or open AI models, or add your own, to transcribe and translate text in multiple languages.
 
 ![01_overview_fig4](https://github.com/user-attachments/assets/4f50c164-e3ef-437c-9e13-97eeac1e9258)  
-**Figure 4.** Auto Transcribing Text on an Image Using an AI Model in IMMARKUS
+**Figure 4.** Auto-transcribing Text from an Image Using an AI Model in IMMARKUS
 
 * Read more about [Smart Tools](05-Annotating-Images#smart-tools)
 
 
-## Design Your Own Data Model
+## Designing Your Own Data Model
 
-IMMARKUS includes a form-based editor for creating and managing your personal data model. The data model is designed around the concepts of **Entity Classes** and **Properties**.
+IMMARKUS includes a form-based editor for creating and managing personal data models. The data model is designed around the concepts of **Entity Classes** and **Properties**.
 
 - Use __Entity Classes__ to annotate classes of concepts or things (e.g., a city wall, a bridge, a human figure, an animal, a plant).
-- Define __Properties__ for your Entity Classes, to record specific details about entity classes (e.g., name, dimension, location, identifier). 
-- Your data model can be __hierarchical__. Each entity class can have a parent class. Properties of the parent class are automatically inherited by the child class. This allows you to define common properties that are shared between parent and child entity classes, as well as properties that are particular to child classes.
+- Define __Properties__ for your Entity Classes, to record specific details about entity classes (e.g., name, dimensions, location, identifier). 
+- Your data model can be __hierarchical__. Each entity class can have a parent class. Properties of the parent class are automatically inherited by its child classes. This allows you to define properties shared between parent and child entity classes, as well as properties that are particular to child classes.
 
 <img width="958" alt="Screenshot 2024-03-04 at 13 11 01" src="https://github.com/rsimon/immarkus/assets/160752064/b8d54fa9-53dc-414e-b291-d62f46b76a9b">
 
@@ -53,7 +53,7 @@ IMMARKUS includes a form-based editor for creating and managing your personal da
 
 ## Property Type Options
 
-IMMARKUS offers a range of data types you can use to capture properties of different entity classes. Think of it as a personal "database builder" for your data model. The following seven data types are currently available:
+IMMARKUS offers a range of data types that you can use to capture properties of different entity classes. Think of it as a personal "database builder" for your data model. The following data types are currently available:
 
 - Text 
 - Number
@@ -81,7 +81,7 @@ With IMMARKUS you can add relationships between annotated entities. You have the
 * Read more about [Adding Relationships between Entities](05-Annotating-Images#adding-relationships-between-entities)
 
 ## Knowledge Graph Visualization
-IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relationships between corpus folders, images, entities, and annotations.
+IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relationships between image corpus folders, images, entities, and annotations.
 
 ![01_overview_fig7](https://github.com/user-attachments/assets/a64d87a5-0608-4d59-b22a-8af39e25074d)  
 **Figure 7.** Navigating Annotations in Knowledge Graph Mode in IMMARKUS
