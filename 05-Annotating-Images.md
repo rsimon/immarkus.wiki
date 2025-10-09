@@ -133,7 +133,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
     * Click on **Import to IMMARKUS** to import the transcription as a note.
 
     ![05_annotating-images_fig8_transcribe](https://github.com/user-attachments/assets/c1fefe14-e28b-4dbe-a070-7978297935a6)  
-    **Figure 8.** Hovering Over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
+    **Figure 8.** Hovering over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
 
 7. After importing, the transcribed regions appear as bounding box annotations on the image.
 8. Click a bounding box of the transcribed area to view the text in the right panel as an editable note.
@@ -163,7 +163,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
 10. Click **Delete Annotation** to remove the transcription and its bounding box.
  
 
-## Merge or Subtract Shapes
+## Merging or Subtracting Shapes
 
 You can merge multiple shapes into one or subtract one shape from another to draw more complex regions.
 
@@ -188,7 +188,7 @@ This feature works not only for creating donut-shaped areas but also for trimmin
 ![05_annotatingimages_fig12_subtract-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/b0c9e49a-5293-4c46-84a6-352e16691123)  
 **Figure 12.** Drawing a City Wall Shape by Subtracting an Area from the Base Area Using the Subtract Feature
 
-## Copy Shape as Image Snippet
+## Copying a Shape as an Image Snippet
 
 You can copy any drawn shape as an image snippet and paste it directly from your local clipboard into other applications.
 
@@ -207,19 +207,19 @@ You can choose between two copy modes on the toolbar:
 - **Copy Exact Shape:** Copies only the visible area within the shape boundary.
 
     ![05_annotating-images_fig13_new_jpg](https://github.com/user-attachments/assets/f340ef18-7f76-4cbc-bc31-a6b24525072c)  
-    **Figure 13.** Pasting from “Copy Exact Shape” to a Word document
+    **Figure 13.** Pasting from “Copy Exact Shape” to a Word Document
 
 - **Copy Bounding Box:** Copies the full rectangular region enclosing the shape.
 
     ![05_annotating-images_fig14_new_jpg](https://github.com/user-attachments/assets/e609ebf6-a786-485e-b901-dee4b17d4fa7)  
-    **Figure 14.** Pasting from “Copy Bounding Box” to a Word document
+    **Figure 14.** Pasting from “Copy Bounding Box” to a Word Document
 
 # Adding Entities and Properties to Image Selections
 
-After [drawing a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations), you can click the **Add Tag** button to tag the entity class for your selection. You can either select an existing class or create a new one. Then, fill in the property fields to complete the annotation.
+After [drawing a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations), click the **Add Tag** button to add an entity class to your selection. You can either select an existing class or create a new one. Then, fill in the property fields to complete the annotation.
 
 ![05_annotating-images_fig15](https://github.com/user-attachments/assets/1f6692a8-5407-4edc-9030-ef89fd91ffb3)  
-**Figure 15.** Tagging an Entity Class for the Image Selection  
+**Figure 15.** Adding an Entity Class to an Image Selection  
 
 <img src="https://github.com/user-attachments/assets/d2184921-5798-4688-9949-ddca13463126" alt="05_annotating-images_fig16" width="800">  
 
@@ -227,7 +227,7 @@ After [drawing a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Im
 
 ## Batch-tagging Entities of the Same Class
 
-If you have multiple shapes belonging to the same entity class, you can batch-tag them.
+If you have multiple shapes that you want to tag with the same entity class, you can batch-tag them.
 
 1. Multi-select the shapes by holding `ctrl` (`cmd` on Mac) on your keyboard.
 2. Click **Add Tag** in the right panel. 
@@ -236,7 +236,7 @@ If you have multiple shapes belonging to the same entity class, you can batch-ta
 5. You can then edit the properties of each entity as needed.  
   
   ![05_annotatingimages_fig17_batchtagging-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/85baeb2f-b565-4c40-95f1-0057298d964e)  
-  **Figure 17.** Batch-Tagging Farmhouse Entities in an Old Map
+  **Figure 17.** Batch-Tagging Farmhouse Entities on a Map
 
 ## Creating New Entities and Properties in Annotation Mode
 
@@ -244,13 +244,13 @@ If you have not yet defined a data model or if you would like to create a new en
   
   <img src="https://github.com/user-attachments/assets/3c7b5c3e-dab3-46dd-8c1d-cb370e94468a" alt="05_annotating-images_fig18" width="600">  
   
-  **Figure 18.** Creating an New Entity Class in Annotation Mode
+  **Figure 18.** Creating a New Entity Class in Annotation Mode
 
 
 The workflow for creating entities and properties follows the same steps as in [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#Creating-Entities-and-Properties-in-the-Data-Model-Mode):
 
 1. **Define the Entity Class**: Name the entity and set a Display Name (e.g., "gate tower").
-2. **Create Parent-Child Hierarchy**: To make your entity class a child of an existing class, type the parent class name in the in the **Parent Class** field (e.g. "obj_part").
+2. **Create Parent-Child Hierarchy**: To make your entity class a child of an existing class, type the parent class name in the **Parent Class** field (e.g. "obj_part").
 3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview (outlined in **Figure 19**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
 4. Optionally, add an **Entity Class Description** to explain its use.  
 5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 19**) to open the property editor (**Figure 20**).
@@ -293,7 +293,7 @@ Using the External Authority property type allows you to associate an entity cla
 
 # Adding a Note
 
-You can add a note to a selected part of your image. This is useful if you want to make a note about the image for future use, but do not want to include that information in the annotations.
+You can add a note to a selected part of your image. This is useful if you want to make a note about the image for future use, but do not want to include that information in the annotations. Notes can also be used to transcribe and translate text in images as described above. 
 
 1. Select a part of your image and [draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations). 
 You will see the **Add Tag** and **Add Note** buttons in the panel on the right. 
@@ -301,7 +301,7 @@ You will see the **Add Tag** and **Add Note** buttons in the panel on the right.
     ![05_annotating-images_fig24](https://github.com/user-attachments/assets/d1f426ed-56e7-465f-892a-15e9e8b2ebee)  
     **Figure 24.** Adding a Note to a Selected Image Part
 
-2. Click **Add Note**. Be sure to click **Save** after writing your note.
+2. Click **Add Note**. Be sure to click **Save** after typing your note.
 
 3. You can also add a note to any image selection that you have already annotated. Select the annotation, and then scroll down the right panel to the bottom and click the **Add Note** button (outlined in **Figure 25**). This is useful if you want to add a note unrelated to existing properties or want to add extra information for future reference.
 
@@ -310,11 +310,11 @@ You will see the **Add Tag** and **Add Note** buttons in the panel on the right.
 
 4. You can adjust the note font size by clicking the font size icon. Each click toggles between three available font sizes.
 
-5. You can translate the note by clicking the language icon. Select a translation service and target language. The translated text can be copied to your clipboard. For more information, see [Auto Transcribe](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#auto-transcribe).
+5. You can translate the note by clicking the language icon. Select a translation service and target language. The translated text can be copied to your clipboard and then added as a supplemental note. For more information, see [Auto Transcribe](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#auto-transcribe).
 
 # Adding Relationships between Entities
 
-You can define connections between two annotations either in the same image or in two distinct images through a **Relationship** in the annotation mode.
+You can define connections between two annotations either in the same image or in two distinct images by creating a **Relationship** in the annotation mode.
 
 1. Select the source entity you want to establish a relationship from.
 
@@ -377,7 +377,7 @@ You can filter the list based on **Entity Classes** or **Relationship Types**.
 ![05-fig34-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
 **Figure 34.** Navigating All Annotations and Relations in the **List** View
 
-You can sort the annotation cards by modification time, alphabetical order of entity names, or customize the order by dragging the cards. 
+You can sort the annotation cards by ascending and descending chronological order of their creation and the alphabetical order of entity names, or you can customize the order by dragging the cards. 
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
@@ -393,9 +393,9 @@ You can click the source or target thumbnail in the **List** view to locate the 
 
 ## Editing in Selection View
 
-You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
+You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class(es) and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
 
-To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 37**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as in [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 37**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as for [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
 
 ![05_annotating-images_fig37](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
 **Figure 37.** Navigating an Annotation in Selection View
