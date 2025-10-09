@@ -15,9 +15,9 @@ After [uploading an image folder](https://github.com/rsimon/immarkus/wiki/02-Imp
 
 In the Image Gallery, you can choose how to display your images and subfolders:
 
-**Grid view (default):** Displays images and subfolders as thumbnails for quick visual browsing.
+**Grid view (default):** Displays images and subfolders as thumbnails for quick visual browsing. Number of annotations, IIIF provenance, and a link to a menu with further options are also shown on each thumbnail. 
 
-**Table view:** Displays images and subfolders in a list with details such as file name, time of last modification, number of annotations, etc.
+**Table view:** Displays images and subfolders in a list with furhter information including full file name, time of last modification, number of annotations, and dimensions. The dots at the end link to further options for each image.
 
 You can switch between Grid and Table view using the **Grid/Table** menu in the toolbar (outlined in blue in **Figure 2**).
 
@@ -32,7 +32,7 @@ In the Image Gallery, you can click **Hide Unannotated** to display only images 
 **Figure 3.** Hiding Images without Annotations by Clicking **Hide Unannotated**; Hidden Images Can Be Shown Again by Clicking **Show Unannotated** 
 
 ## Viewing IIIF Folders in External Viewers
-If you work with IIIF subfolders, IMMARKUS also gives you the flexibility to switch to other viewers. the **Other IIIF Viewers** menu in the toolbar (outlined in blue in **Figure 4**) allows you to open the same manifest in external IIIF-compatible viewers including [Clover](https://samvera-labs.github.io/clover-iiif/), [Glycerine](https://glycerine.io/), [liiive.now](https://liiive.now/), [Mirador](https://projectmirador.org/), [Theseus Viewer](https://theseusviewer.org/), or [Universal Viewer](https://universalviewer.io/).
+If you work with IIIF images, IMMARKUS also gives you the flexibility to switch to other viewers. the **Other IIIF Viewers** menu in the toolbar (outlined in blue in **Figure 4**) allows you to open the same manifest in external IIIF-compatible viewers including [Clover](https://samvera-labs.github.io/clover-iiif/), [Glycerine](https://glycerine.io/), [liiive.now](https://liiive.now/), [Mirador](https://projectmirador.org/), [Theseus Viewer](https://theseusviewer.org/), or [Universal Viewer](https://universalviewer.io/).
 
 You can also copy the manifest URL using the **Copy Manifest URL option** at the bottom of the menu for use in other services or to retrieve its location.
 
