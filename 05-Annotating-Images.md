@@ -1,5 +1,6 @@
 To add annotations to your images, click the subfolder containing the images you want to work with in the image gallery. This will open the images in the folder, and you can start annotating. 
 
+<a id="top"></a>
 # Overview
 
 The following functionalities are available in the annotation mode (numbers correspond to those in **Figure 1**) 
@@ -35,6 +36,7 @@ Decide which part of the image you would like to tag and draw a shape.
 4. **Editing shapes:**
     * **Box:** Drag a point or line to resize the box.
     * **Ellipse:** Drag a point to resize the ellipse. 
+<a id="editpoint"></a>
     * **Polygon or Path:** 
         - **Add a point:** Hover over a line between two existing points; a “ghost” point will appear. Click it to add the point.
         - **Remove a point:** Click a point and press `del`. To delete multiple points, hold `shift`, `ctrl`, or `cmd` (Mac) while selecting additional points, then press `del`.
@@ -62,7 +64,7 @@ Trace complex or curved shapes by automatically following the edge of an object 
 2. Click a starting point and move the cursor along the contour, the drawing line automatically follows detected edges.
 3. Click to add anchor points if needed.
 4. Double-click to finalize and create a polygon.
-5. You can add or remove points as with a regular polygon. 
+5. You can add or remove points as with a regular polygon (see [4. Editing Shapes](#editpoint) in [Drawing Annotations](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations)). 
 
 ![05_annotatingimages_fig3_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)  
 **Figure 3.** Using Smart Scissors to Select a Building on a Map
@@ -75,7 +77,7 @@ Trace straight-edged objects precisely by snapping points to contours.
 2. Click on the starting point.
 3. Continue clicking along the object’s edges to add points, each point automatically snaps to the nearest edge.
 4. Double click to finalize and create a polygon.
-5. You can add or remove points as with a regular polygon. 
+5. You can add or remove points as with a regular polygon (see [4. Editing Shapes](#editpoint) in [Drawing Annotations](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations)). 
 
 ![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)  
 **Figure 4.** Using Edge Snap to Select a Building on a Map
@@ -293,7 +295,7 @@ Using the External Authority property type allows you to associate an entity cla
 
 # Adding a Note
 
-You can add a note to a selected part of your image. This is useful if you want to make a note about the image for future use, but do not want to include that information in the annotations. Notes can also be used to transcribe and translate text in images as described above. 
+You can add a note to a selected part of your image. This is useful if you want to make a note about the image for future use, but do not want to include that information in the annotations. Notes can also be used to transcribe and translate text in images as described in [Auto Transcribe](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#auto-transcribe). 
 
 1. Select a part of your image and [draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations). 
 You will see the **Add Tag** and **Add Note** buttons in the panel on the right. 
@@ -402,15 +404,17 @@ To edit the properties of the entity class for the selected annotation (which ap
 
 ## Editing in List View
 
-In the **List** view of the right panel, you can click the `🖉` pencil icon at the bottom right of an annotation card to modify its property values or delete it.
+In the **List** view of the right panel, you can click the `✏️` pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
 ![05_annotating-images_fig38](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
 **Figure 38.** Modifying an Annotation in **Annotation Mode**
 
-For annotated entities connected by relationships, you can click the `🖉` pencil icon to modify the relationship type or delete it.
+For annotated entities connected by relationships, you can click the `✏️` pencil icon to modify the relationship type or delete it.
 
 ![05_annotating-images_fig38](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
 **Figure 38.** Modifying a Relationship in **Annotation Mode**
+
+[⬆️ Back to Section Start](#top)
 
 
 
