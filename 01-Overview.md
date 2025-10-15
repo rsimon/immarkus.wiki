@@ -62,7 +62,7 @@ IMMARKUS offers a range of data types that you can use to capture properties of 
 - URI
 - Geo-coordinates
 - Measurement
-- Color 
+- Color - Select color directly from the image via the built-in picker and record it as a hex value.
 - External Authority - Connect an entity class to external authority services (e.g., [TGAZ (Temporal Gazetteer)](https://maps.cga.harvard.edu/tgaz/), [CBDB (China Biographical Database)](https://projects.iq.harvard.edu/cbdb/home), and Wikipedia) by linking their URIs.
 
 <img width="978" alt="Screenshot 2024-03-04 at 11 45 01" src="https://github.com/user-attachments/assets/1b5845c2-4221-438d-938e-b32c7ada79e0">
