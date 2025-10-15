@@ -25,15 +25,25 @@ IMMARKUS supports AI-powered object selection and text transcription to make ann
 
 The AI model automatically detects objects in an image and allows you to refine, merge, or subtract from automatic selections to create complex shapes. You can also copy selected image regions to the clipboard.
 
-![01_overview_fig3](https://github.com/user-attachments/assets/c2c312fe-0d68-4924-b0ce-e55f1ba2527d) 
-**Figure 3.** Selecting a Globe with Smart Selection in IMMARKUS
+![01_overview_fig3](update-images/01_overview_fig3.png) 
+**Figure 3.** Selecting a Official Figure with Smart Selection in IMMARKUS (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
 
 For text in images, you can choose from commercial or open AI models, or add your own, to transcribe and translate text in multiple languages.
 
-![01_overview_fig4](https://github.com/user-attachments/assets/4f50c164-e3ef-437c-9e13-97eeac1e9258)  
-**Figure 4.** Auto-transcribing Text from an Image Using an AI Model in IMMARKUS
+![01_overview_fig4](update-images/01_overview_fig4.png)  
+**Figure 4.** Auto-transcribing Text from an Image Using an AI Model in IMMARKUS (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
 
 * Read more about [Smart Tools](05-Annotating-Images#smart-tools)
+
+
+## Copying Snippets to Your Clipboard
+
+IMMARKUS features clipboard copying of annotation snippets for easy reuse, sharing, and collaboration. You can choose to copy either the bounding box or the exact shape of an annotation.
+
+![01_overview_fig5](update-images/01_overview_fig5.png)  
+**Figure 4.** Copying Exact Shape Snippet Drawn in IMMARKUS to Local Application (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
+
+* Read more about [Copying a Shape as an Image Snippet](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#copying-a-shape-as-an-image-snippet)
 
 
 ## Designing Your Own Data Model
@@ -46,7 +56,7 @@ IMMARKUS includes a form-based editor for creating and managing personal data mo
 
 <img width="958" alt="Screenshot 2024-03-04 at 13 11 01" src="https://github.com/rsimon/immarkus/assets/160752064/b8d54fa9-53dc-414e-b291-d62f46b76a9b">
 
-**Figure 4.** Defining Entities in IMMARKUS
+**Figure 5.** Defining Entities in IMMARKUS
 
 
 * Read more about [Designing a Data Model](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model)
@@ -62,12 +72,12 @@ IMMARKUS offers a range of data types that you can use to capture properties of 
 - URI
 - Geo-coordinates
 - Measurement
-- Color - Select color directly from the image via the built-in picker and record it as a hex value.
+- Color 
 - External Authority - Connect an entity class to external authority services (e.g., [TGAZ (Temporal Gazetteer)](https://maps.cga.harvard.edu/tgaz/), [CBDB (China Biographical Database)](https://projects.iq.harvard.edu/cbdb/home), and Wikipedia) by linking their URIs.
 
 <img width="978" alt="Screenshot 2024-03-04 at 11 45 01" src="https://github.com/user-attachments/assets/1b5845c2-4221-438d-938e-b32c7ada79e0">
 
-**Figure 5.** Defining Properties in IMMARKUS
+**Figure 6.** Defining Properties in IMMARKUS
 
 * Read more about [Property Options](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options)
 
@@ -75,15 +85,15 @@ IMMARKUS offers a range of data types that you can use to capture properties of 
 
 With IMMARKUS you can add relationships between annotated entities. You have the option to create directed or undirected relations and set constraints on the source and target entities.
 
-![01_overview_fig4](https://github.com/user-attachments/assets/23f543ec-f5ab-4a06-aace-78abfba620ec)  
-**Figure 6.** Creating a Relation between Two Entities in IMMARKUS
+![01_overview_fig7](https://github.com/user-attachments/assets/23f543ec-f5ab-4a06-aace-78abfba620ec)  
+**Figure 7.** Creating a Relation between Two Entities in IMMARKUS
 
 * Read more about [Adding Relationships between Entities](05-Annotating-Images#adding-relationships-between-entities)
 
 ## Knowledge Graph Visualization
 IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relationships between image corpus folders, images, entities, and annotations.
 
-![01_overview_fig7](https://github.com/user-attachments/assets/a64d87a5-0608-4d59-b22a-8af39e25074d)  
-**Figure 7.** Navigating Annotations in Knowledge Graph Mode in IMMARKUS
+![01_overview_fig8](https://github.com/user-attachments/assets/a64d87a5-0608-4d59-b22a-8af39e25074d)  
+**Figure 8.** Navigating Annotations in Knowledge Graph Mode in IMMARKUS
 
 * Read more about [Exploring Data in Knowledge Graph](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph)
