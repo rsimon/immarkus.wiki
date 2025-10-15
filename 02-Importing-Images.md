@@ -54,6 +54,9 @@ You can work with IIIF canvases in the same way as with local images.
 
 * **Table of contents:** If a manifest includes subfolders in its table of contents, they are shown as subfolders in the annotation interface, as nodes in the knowledge graph, and their paths are preserved in the image metadata export.
 
+![02-importing-images_fig4](update-images/02_importing-images_fig4.png)  
+**Figure 4.** IIIF Subfolder Structure Shown in IMMARKUS Table View (Right) Reflecting the Same Hierarchy as in the Source (Left)
+
 * **Annotation handling:**  When a IIIF manifest includes annotations, IMMARKUS can import:
     - Annotations embedded directly in a manifest
     - Annotations referenced through [external annotation pages](https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/)
@@ -67,17 +70,31 @@ In IMMARKUS it is possible to upload one folder with several subfolders and appl
 
 <img width="1100" alt="SUBFOLDERS" src="https://github.com/rsimon/immarkus/assets/128056738/a9fabd17-2042-48b7-ac57-7c9b2ddc1bab">
 
-**Figure 4.** Creating Multiple Subfolders by Topic (Left) and Subfolders for Each Source (Center)
+**Figure 5.** Creating Multiple Subfolders by Topic (Left) and Subfolders for Each Source (Center)
 
 Folders can have several levels of subfolders, as shown in **Figure 4**, the top folder is named after the theme of the main project (i.e. cartographic ethnography) and contains the data model .JSON file (_immarkus.model.json) that applies to all image files in this folder. The subfolders at the next level are named after sub-themes (i.e. maritime frontier, northern frontier, and southwestern frontier). You can store different metadata information at each level of the subfolder structure if needed. At the next level subfolders are divided by the source title (i.e. sanzhen tushuo_painted_atlas_juan 2) and contain images intended for annotation. At this level you could, for example, store the bibliographic information for the source, which could be applied to all the images in this subfolder (**Figure 4**).
 
-![02_importing-images_fig5](https://github.com/user-attachments/assets/4b8539f2-17b6-40e7-997f-7feb2fda8921)  
-**Figure 5.** Subfolder Organization in IMMARKUS  
+![02_importing-images_fig6](https://github.com/user-attachments/assets/4b8539f2-17b6-40e7-997f-7feb2fda8921)  
+**Figure 6.** Subfolder Organization in IMMARKUS  
 
-![02_importing-images_fig6](https://github.com/user-attachments/assets/001334f5-7851-4ea6-9668-3a1cfe30a9f1)  
-**Figure 6.** Subfolder Metadata
+![02_importing-images_fig7](update-images/02_importing-images_fig7.png)  
+**Figure 7.** Subfolder Metadata
 
 ## Folder Size
 
 To ensure optimal performance, keep your projects manageable. Limit the number of subfolders and limit the number of images in your subfolders to roughly 100, with a recommended maximum size of 10 MB per image (see [Image Size](https://github.com/rsimon/immarkus/wiki/02-Importing-Images#image-size) above). Keep in mind that metadata models can be exported and reused (see [Importing Metadata Models](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata#importing-data-models-for-metadata)).
 
+## Merging Folders into a Consolidated Project
+
+You can merge two or more folders into a single consolidated project. To do this, copy the subfolders you wish to combine into one main folder (the consolidated project folder) on your computer, and then open that folder in IMMARKUS.
+
+For IIIF manifests, which are stored locally as JSON files, simply copy the relevant files into one folder on your computer and open that folder in IMMARKUS.
+
+![02_importing-images_fig8](update-images/02_fig8-ezgif.com-video-to-gif-converter.gif)
+Figure 8. Merging Image Folders into One Consolidated Project Folder
+
+>**Note:** IMMARKUS does **not** automatically merge data models from different subfolders. When working with consolidated project folders, you need to manually merge and import the data model you intend to use for the project.
+
+>See [Importing an Entity Class Model](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#importing-an-entity-class-model) and [Importing Data Models for Metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata#importing-data-models-for-metadata) for detailed instructions.
+
+>For more information on combining data models, refer to [Merging Data Models]().
