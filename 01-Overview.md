@@ -25,12 +25,12 @@ IMMARKUS supports AI-powered object selection and text transcription to make ann
 
 The AI model automatically detects objects in an image and allows you to refine, merge, or subtract from automatic selections to create complex shapes. You can also copy selected image regions to the clipboard.
 
-![01_overview_fig3](update-images/01_overview_fig3.png) 
+![01_overview_fig3](https://github.com/user-attachments/assets/8b378380-7f5a-40f3-8665-0ef46324c5e4)  
 **Figure 3.** Selecting a Official Figure with Smart Selection in IMMARKUS (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
 
 For text in images, you can choose from commercial or open AI models, or add your own, to transcribe and translate text in multiple languages.
 
-![01_overview_fig4](update-images/01_overview_fig4.png)  
+![01_overview_fig4](https://github.com/user-attachments/assets/7d330f5f-4b5d-4322-94ba-0904b591d01d)  
 **Figure 4.** Auto-transcribing Text from an Image Using an AI Model in IMMARKUS (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
 
 * Read more about [Smart Tools](05-Annotating-Images#smart-tools)
@@ -40,8 +40,8 @@ For text in images, you can choose from commercial or open AI models, or add you
 
 IMMARKUS features clipboard copying of annotation snippets for easy reuse, sharing, and collaboration. You can choose to copy either the bounding box or the exact shape of an annotation.
 
-![01_overview_fig5](update-images/01_overview_fig5.png)  
-**Figure 4.** Copying Exact Shape Snippet Drawn in IMMARKUS to Local Application (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
+![01_overview_fig5](https://github.com/user-attachments/assets/3f6a266f-068d-4e9f-a1b5-f2d11d4322ca)
+**Figure 5.** Copying Exact Shape Snippet Drawn in IMMARKUS to Local Application (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
 
 * Read more about [Copying a Shape as an Image Snippet](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#copying-a-shape-as-an-image-snippet)
 
