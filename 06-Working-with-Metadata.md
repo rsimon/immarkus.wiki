@@ -154,9 +154,9 @@ Clicking an **image** node, it reveals annotations, relations, and metadata in t
 
 ## Recording Metadata in Annotation Mode
 
-You can also enter metadata for individual images in the annotation mode. Click the individual image to enter the annotation mode and select the metadata tab in the right panel (blue square in **Figure 19**). Select the schema for your metadata and fill in the properties you defined under **metadata** in the **Data Model** view. 
+You can also enter metadata for individual images in the annotation mode. Click the individual image to enter the annotation mode and select the metadata tab in the right panel (outlined in **Figure 23**). Select the schema for your metadata and fill in the properties you defined under **metadata** in the **Data Model** view. 
 
-For IIIF imports, as with the [Folder Metadata](#Recording-Folder-Metadata-in-the-Image-Gallery) and [Individual Image Metadata](#Recording-Individual-Image-Metadata-in-the-Image-Gallery), you can view the embedded metadata or edit it using your own schema.
+For IIIF imports, as with the [Folder Metadata](#Recording-Folder-Metadata-in-the-Image-Gallery) and [Individual Image Metadata](#Recording-Individual-Image-Metadata-in-the-Image-Gallery), you can view embedded metadata at the manifest and canvas levels, or edit it using your own schema.
 
-![06_working-with-Metadata_fig23](https://github.com/user-attachments/assets/3225f27e-3dc9-4aa3-9ff3-8800ab0a5358)  
+![06_working-with-Metadata_fig23](https://github.com/user-attachments/assets/7f1ba8fd-70b2-42a1-ab52-a304a911d3f7)  
 **Figure 23.** Recording Image Metadata in the Annotation Mode
