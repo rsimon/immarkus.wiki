@@ -11,10 +11,10 @@ The following functionalities are available in the annotation mode (numbers corr
 5.	Undo/redo 
 6.	Move (pan) across the image
 7.	[Draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations) (select box, polygon, ellipse, or path)
-8. Copy image snippet (exact shape or bounding box) to clipboard
+8. [Copy image snippet](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#copying-a-shape-as-an-image-snippet) (exact shape or bounding box) to clipboard
 9. Hide annotations
-10. Add relation between two entities
-11. Smart tools for selecting irregular shapes or automatically transcribing an image (or parts of it) with AI models
+10. [Add relation](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#copying-a-shape-as-an-image-snippet) between two entities
+11. [Smart tools](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#smart-tools) for selecting irregular shapes or automatically transcribing an image (or parts of it) with AI models
 12.	See details of the currently selected annotation 
 13. List your annotations
 14. Add or edit [individual image metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata)
@@ -40,16 +40,23 @@ Decide which part of the image you would like to tag and draw a shape.
     * **Polygon or Path:** 
         - **Add a point:** Hover over a line between two existing points; a “ghost” point will appear. Click it to add the point.
         - **Remove a point:** Click a point and press `del`. To delete multiple points, hold `shift`, `ctrl`, or `cmd` (Mac) while selecting additional points, then press `del`.
+        
+        ![05_annotating-images_fig2](https://github.com/user-attachments/assets/7962b1f6-6795-43ab-bff5-64de89d9dab3)  
+        **Figure 2.** Adding Points Along Polygon Edges to Refine the Shape 
+
     * **Path only:** Click a point to display adjustment handles. Drag them to fine-tune the angle and curve.
 
-* If you need to move the image while you are drawing, click and keep the mouse button pressed to drag the image.
+        ![05_annotating-images_fig3](https://github.com/user-attachments/assets/a49c9a70-2405-4fdd-907d-ab50ec7d958f)  
+        **Figure 3.** Fine-Tuning the Curve and Angle of a Path Shape
+
+> If you need to move the image while you are drawing, click and keep the mouse button pressed to drag the image.
      
 5. Once the shape is complete, options for **Add Tag** and **Add Note** will appear in the right panel.
     * Click **Add Tag** to [add entities and properties](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections).  
     * Click **Add Note** to [make a note about the image](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-notes).  
  
-![05_annotating-images_fig2](https://github.com/user-attachments/assets/03e8c538-907a-437d-aefb-7a8eb06d40ad)  
-**Figure 2.** Adding an Annotation to the Drawn Shape
+![05_annotating-images_fig4](https://github.com/user-attachments/assets/3f0d3c46-d519-406d-8610-661ceceba153)  
+**Figure 4.** Adding an Annotation to the Drawn Shape
 
 ## Smart Tools
 
@@ -66,8 +73,8 @@ Trace complex or curved shapes by automatically following the edge of an object 
 4. Double-click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon (see [4. Editing Shapes](#editpoint) in [Drawing Annotations](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations)). 
 
-![05_annotatingimages_fig3_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)  
-**Figure 3.** Using Smart Scissors to Select a Building on a Map
+![05_annotatingimages_fig5_gif](https://github.com/user-attachments/assets/feed69fd-b772-455b-ab9d-56621c9812bb)  
+**Figure 5.** Using Smart Scissors to Select a Building on a Map
 
 
 ### Edge Snap 
@@ -79,8 +86,8 @@ Trace straight-edged objects precisely by snapping points to contours.
 4. Double click to finalize and create a polygon.
 5. You can add or remove points as with a regular polygon (see [4. Editing Shapes](#editpoint) in [Drawing Annotations](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations)). 
 
-![05_annotatingimages_fig4_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)  
-**Figure 4.** Using Edge Snap to Select a Building on a Map
+![05_annotatingimages_fig6_gif](https://github.com/user-attachments/assets/7917cfd1-0040-46d8-8d42-4b1710b188c2)  
+**Figure 6.** Using Edge Snap to Select a Building on a Map
 
 ### Auto Select 
 Automatically detect and select objects, with the option for manual refinement.   
@@ -93,21 +100,21 @@ Automatically detect and select objects, with the option for manual refinement.
 7. Click **Done** to finalize and create a new polygon.
 8. You can add or remove points as with a regular polygon.
     
-![05_annotatingimages_fig5_gif](https://github.com/user-attachments/assets/44a9a034-31a8-4f94-8727-414adab67d6b)  
-**Figure 5.** Using Auto Select to Select a Building on a Map
+![05_annotatingimages_fig7_gif](https://github.com/user-attachments/assets/44a9a034-31a8-4f94-8727-414adab67d6b)  
+**Figure 7.** Using Auto Select to Select a Building on a Map
 
 ### Auto Transcribe
 Automatically transcribe text from an image or a selected region. The transcribed text can be imported as an annotation note for review, comparison, revision, and translation.
 
 1. Click **Auto Transcribe** from the dropdown menu.
 2. Click **Select Service** to open the Auto Transcribe interface. The interface includes a zoomable image on the left and a service settings panel on the right.
-3. In the service settings panel, select a transcription service from the dropdown list (outlined in blue in **Figure 6**). Some services require an API key or endpoint setup.
+3. In the service settings panel, select a transcription service from the dropdown list (outlined in blue in **Figure 8**). Some services require an API key or endpoint setup.
    
-    ![05_annotating-images_fig6_transcribe](https://github.com/user-attachments/assets/cf871c21-fc5c-4269-94b8-3374c0a89d2d)  
-    **Figure 6.** Selecting the Google Gemini Transcription Service in the Auto Transcribe Interface
+    ![05_annotating-images_fig8_transcribe](https://github.com/user-attachments/assets/cf871c21-fc5c-4269-94b8-3374c0a89d2d)  
+    **Figure 8.** Selecting the Google Gemini Transcription Service in the Auto Transcribe Interface
 
     * For **vision-language models** (such as Anthropic Claude, Google Gemini, OpenAI GPT):
-        * Click the **Area Selection** button (circled in blue in **Figure 6**) and select the area you want to transcribe.
+        * Click the **Area Selection** button (circled in blue in **Figure 8**) and select the area you want to transcribe.
         * Only the selected region will be processed.
     * For **OCR models** (such as Azure Computer Vision, Google vision, OCR.space): 
         * You can transcribe the **entire image** or a **selected area**. 
@@ -124,25 +131,25 @@ Automatically transcribe text from an image or a selected region. The transcribe
         * Kim Sino NOM (Hán Nôm OCR model developed by project [Digitizing Việt Nam](https://www.digitizingvietnam.com/en))
         * Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556?utm_source=chatgpt.com))
 
-4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 7**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
+4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 9**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
     
-    ![05_annotating-images_fig7_transcribe](https://github.com/user-attachments/assets/fc9f4058-9db6-45a2-b563-4e1186556e30)  
-    **Figure 7.** Selecting a Region for Translation Using the Google Gemini Transcription Service in the Auto Transcribe Interface
+    ![05_annotating-images_fig9_transcribe](https://github.com/user-attachments/assets/fc9f4058-9db6-45a2-b563-4e1186556e30)  
+    **Figure 9.** Selecting a Region for Translation Using the Google Gemini Transcription Service in the Auto Transcribe Interface
 
 5. You can hover over a bounding box to preview the transcribed text.
-6. A result bar appears at the bottom left (outlined in **Figure 8**), showing the number of transcribed units (bounding boxes) and further options:
+6. A result bar appears at the bottom left (outlined in **Figure 10**), showing the number of transcribed units (bounding boxes) and further options:
     * Click on the 🗑️ icon to discard the transcription and try another service.
     * Click on **Import to IMMARKUS** to import the transcription as a note.
 
-    ![05_annotating-images_fig8_transcribe](https://github.com/user-attachments/assets/c1fefe14-e28b-4dbe-a070-7978297935a6)  
-    **Figure 8.** Hovering over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
+    ![05_annotating-images_fig10_transcribe](https://github.com/user-attachments/assets/c1fefe14-e28b-4dbe-a070-7978297935a6)  
+    **Figure 10.** Hovering over the Bounding Box of the Selected Region to Preview the Transcription in the Auto Transcribe Interface
 
 7. After importing, the transcribed regions appear as bounding box annotations on the image.
 8. Click a bounding box of the transcribed area to view the text in the right panel as an editable note.
-     * The top-right corner displays the model used for transcription (underlined in **Figure 9**).
+     * The top-right corner displays the model used for transcription (underlined in **Figure 11**).
     * The bottom-right corner gives you further options to:
-        * **Adjust font size:** Click the font size icon (outlined in blue in **Figure 9**) to switch between three font sizes.
-        * **Show Translation:** Click the language icon (outlined in yellow in **Figure 9**) to select a translation service and target language. The translated text can be copied to your clipboard giving you the option to copy it into another note. You can create multiple notes for original and edited transcriptions with various models and for original and edited translations with various models.
+        * **Adjust font size:** Click the font size icon (outlined in blue in **Figure 11**) to switch between three font sizes.
+        * **Show Translation:** Click the language icon (outlined in yellow in **Figure 11**) to select a translation service and target language. The translated text can be copied to your clipboard giving you the option to copy it into another note. You can create multiple notes for original and edited transcriptions with various models and for original and edited translations with various models.
             * Supported translation service models:
                 * Google Gemini
                 * HuggingFace (Qwen 7B)
@@ -155,11 +162,11 @@ Automatically transcribe text from an image or a selected region. The transcribe
     * The transcription is imported as a note, but, as with all such notes, you can also **add a tag** to it. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
         
     
-    ![05_annotating-images_fig9_transcribe](https://github.com/user-attachments/assets/f0c99755-5ba3-470c-975e-9c3b6f3c05f4)  
-    **Figure 9.** Viewing the Auto Transcribed Text of the Selected Image Region in Annotation Mode 
+    ![05_annotating-images_fig11_transcribe](https://github.com/user-attachments/assets/f0c99755-5ba3-470c-975e-9c3b6f3c05f4)  
+    **Figure 11.** Viewing the Auto Transcribed Text of the Selected Image Region in Annotation Mode 
     
-    ![05_annotating-images_fig10_transcribe](https://github.com/user-attachments/assets/fd14a57e-5a4e-47ce-b347-bb6eb557cbdc)  
-    **Figure 10.** Viewing the Auto Translated English Text (Outlined in Blue) of the Transcribed Image Region in Annotation Mode
+    ![05_annotating-images_fig12_transcribe](https://github.com/user-attachments/assets/fd14a57e-5a4e-47ce-b347-bb6eb557cbdc)  
+    **Figure 12.** Viewing the Auto Translated English Text (Outlined in Blue) of the Transcribed Image Region in Annotation Mode
 
 9. Click **Save** to apply your edits.
 10. Click **Delete Annotation** to remove the transcription and its bounding box.
@@ -177,8 +184,8 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 5. You can fine-tune the merged area by dragging points on the new polygon.
 6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert to the original individual annotations.
 
-![05_annotatingimages_fig11_merge-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1881af0e-38a2-4a19-8a3e-f0e478da3de4)  
-**Figure 11.** Selecting Two Shapes to Merge into One
+![05_annotatingimages_fig13_merge-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1881af0e-38a2-4a19-8a3e-f0e478da3de4)  
+**Figure 13.** Selecting Two Shapes to Merge into One
 
 **To subtract one shape from another:**
 
@@ -187,8 +194,8 @@ This feature works not only for creating donut-shaped areas but also for trimmin
 2. Hold `ctrl`（`cmd` on Mac）and select the shape you want to subtract.
 3. Click **Subtract** in the right panel. Make sure to select the shapes in the correct order - only the data from the <u>first</u> selected shape will be preserved.
 
-![05_annotatingimages_fig12_subtract-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/b0c9e49a-5293-4c46-84a6-352e16691123)  
-**Figure 12.** Drawing a City Wall Shape by Subtracting an Area from the Base Area Using the Subtract Feature
+![05_annotatingimages_fig14_subtract-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/b0c9e49a-5293-4c46-84a6-352e16691123)  
+**Figure 14.** Drawing a City Wall Shape by Subtracting an Area from the Base Area Using the Subtract Feature
 
 ## Copying a Shape as an Image Snippet
 
@@ -208,24 +215,24 @@ You can choose between two copy modes on the toolbar:
 
 - **Copy Exact Shape:** Copies only the visible area within the shape boundary.
 
-    ![05_annotating-images_fig13_new_jpg](https://github.com/user-attachments/assets/f340ef18-7f76-4cbc-bc31-a6b24525072c)  
-    **Figure 13.** Pasting from “Copy Exact Shape” to a Word Document
+    ![05_annotating-images_fig15_new_jpg](https://github.com/user-attachments/assets/f340ef18-7f76-4cbc-bc31-a6b24525072c)  
+    **Figure 15.** Pasting from “Copy Exact Shape” to a Word Document
 
 - **Copy Bounding Box:** Copies the full rectangular region enclosing the shape.
 
-    ![05_annotating-images_fig14_new_jpg](https://github.com/user-attachments/assets/e609ebf6-a786-485e-b901-dee4b17d4fa7)  
-    **Figure 14.** Pasting from “Copy Bounding Box” to a Word Document
+    ![05_annotating-images_fig16_new_jpg](https://github.com/user-attachments/assets/e609ebf6-a786-485e-b901-dee4b17d4fa7)  
+    **Figure 16.** Pasting from “Copy Bounding Box” to a Word Document
 
 # Adding Entities and Properties to Image Selections
 
 After [drawing a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations), click the **Add Tag** button to add an entity class to your selection. You can either select an existing class or create a new one. Then, fill in the property fields to complete the annotation.
 
-![05_annotating-images_fig15](https://github.com/user-attachments/assets/1f6692a8-5407-4edc-9030-ef89fd91ffb3)  
-**Figure 15.** Adding an Entity Class to an Image Selection  
+![05_annotating-images_fig17](https://github.com/user-attachments/assets/1f6692a8-5407-4edc-9030-ef89fd91ffb3)  
+**Figure 17.** Adding an Entity Class to an Image Selection  
 
 <img src="https://github.com/user-attachments/assets/d2184921-5798-4688-9949-ddca13463126" alt="05_annotating-images_fig16" width="800">  
 
-**Figure 16.** Filling in Property Values for the Selection
+**Figure 18.** Filling in Property Values for the Selection
 
 ## Batch-tagging Entities of the Same Class
 
@@ -237,37 +244,37 @@ If you have multiple shapes that you want to tag with the same entity class, you
 4. The same entity class will be assigned to all selected shapes.
 5. You can then edit the properties of each entity as needed.  
   
-  ![05_annotatingimages_fig17_batchtagging-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/85baeb2f-b565-4c40-95f1-0057298d964e)  
-  **Figure 17.** Batch-Tagging Farmhouse Entities on a Map
+  ![05_annotatingimages_fig19_batchtagging-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/85baeb2f-b565-4c40-95f1-0057298d964e)  
+  **Figure 19.** Batch-Tagging Farmhouse Entities on a Map
 
 ## Creating New Entities and Properties in Annotation Mode
 
-If you have not yet defined a data model or if you would like to create a new entity class for your selection, click **Create New Entity Class** (outlined in **Figure 18**). The new class will be automatically added to the data model.
+If you have not yet defined a data model or if you would like to create a new entity class for your selection, click **Create New Entity Class** (outlined in **Figure 20**). The new class will be automatically added to the data model.
   
   <img src="https://github.com/user-attachments/assets/3c7b5c3e-dab3-46dd-8c1d-cb370e94468a" alt="05_annotating-images_fig18" width="600">  
   
-  **Figure 18.** Creating a New Entity Class in Annotation Mode
+  **Figure 20.** Creating a New Entity Class in Annotation Mode
 
 
 The workflow for creating entities and properties follows the same steps as in [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#Creating-Entities-and-Properties-in-the-Data-Model-Mode):
 
 1. **Define the Entity Class**: Name the entity and set a Display Name (e.g., "gate tower").
 2. **Create Parent-Child Hierarchy**: To make your entity class a child of an existing class, type the parent class name in the **Parent Class** field (e.g. "obj_part").
-3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview (outlined in **Figure 19**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
+3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview (outlined in **Figure 21**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
 4. Optionally, add an **Entity Class Description** to explain its use.  
-5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 19**) to open the property editor (**Figure 20**).
+5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 21**) to open the property editor (**Figure 22**).
 
-    ![05_annotating-images_fig19](https://github.com/user-attachments/assets/279737ff-2683-49ec-9131-befb110933c2)    
-    **Figure 19.** Creating Entities and Properties
+    ![05_annotating-images_fig21](https://github.com/user-attachments/assets/279737ff-2683-49ec-9131-befb110933c2)    
+    **Figure 21.** Creating Entities and Properties
 
-    ![05_annotating-images_fig20](https://github.com/user-attachments/assets/92287ca1-02dd-4dad-9c8b-f6d7e3a07720)  
-    **Figure 20.** Adding Properties
+    ![05_annotating-images_fig22](https://github.com/user-attachments/assets/92287ca1-02dd-4dad-9c8b-f6d7e3a07720)  
+    **Figure 22.** Adding Properties
 
    1. Define the **Property Name**.
    2. Select a data type from the drop-down menu. Click here for [Property Options](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options). You can also add a description of the property in **Property Description**.
 
-      ![05_annotating-images_fig21](https://github.com/rsimon/immarkus/assets/160752064/ab407e36-688d-4636-afa3-1362a034bdc6)  
-      **Figure 21.** Selecting a Data Type
+      ![05_annotating-images_fig23](https://github.com/rsimon/immarkus/assets/160752064/ab407e36-688d-4636-afa3-1362a034bdc6)  
+      **Figure 23.** Selecting a Data Type
 
     3. After adding each property, click **Save Property**. 
 
@@ -278,10 +285,10 @@ The workflow for creating entities and properties follows the same steps as in [
 
 Using the External Authority property type allows you to associate an entity class with one or more external authority services. You can add multiple authorities per field, and multiple fields per entity class. 
 
-1. In the property editor, type a name for your property ("place ID" in **Figure 22**) and select the External Authority field type.
+1. In the property editor, type a name for your property ("place ID" in **Figure 24**) and select the External Authority field type.
 
     ![Screenshot (491)](https://github.com/rsimon/immarkus/assets/128056738/8b581e78-bb41-42d5-9664-ebae050103b4)  
-    **Figure 22.** Available Options for External Authorities
+    **Figure 24.** Available Options for External Authorities
 
 2. As you fill in properties for the annotated entity, the external authority popup displays a search field and the authority service result page below it.  
 
@@ -291,7 +298,7 @@ Using the External Authority property type allows you to associate an entity cla
     
     <img src="https://github.com/rsimon/immarkus/assets/160752064/517a056d-fef7-42be-813d-7c56c9d0c458" alt="05_annotating-images_fig23" width="600">  
    
-    **Figure 23.** TGAZ Result of "Guangchang County" 
+    **Figure 25.** TGAZ Result of "Guangchang County" 
 
 # Adding a Note
 
@@ -300,15 +307,15 @@ You can add a note to a selected part of your image. This is useful if you want 
 1. Select a part of your image and [draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations). 
 You will see the **Add Tag** and **Add Note** buttons in the panel on the right. 
 
-    ![05_annotating-images_fig24](https://github.com/user-attachments/assets/d1f426ed-56e7-465f-892a-15e9e8b2ebee)  
-    **Figure 24.** Adding a Note to a Selected Image Part
+    ![05_annotating-images_fig26](https://github.com/user-attachments/assets/d1f426ed-56e7-465f-892a-15e9e8b2ebee)  
+    **Figure 26.** Adding a Note to a Selected Image Part
 
 2. Click **Add Note**. Be sure to click **Save** after typing your note.
 
-3. You can also add a note to any image selection that you have already annotated. Select the annotation, and then scroll down the right panel to the bottom and click the **Add Note** button (outlined in **Figure 25**). This is useful if you want to add a note unrelated to existing properties or want to add extra information for future reference.
+3. You can also add a note to any image selection that you have already annotated. Select the annotation, and then scroll down the right panel to the bottom and click the **Add Note** button (outlined in **Figure 27**). This is useful if you want to add a note unrelated to existing properties or want to add extra information for future reference.
 
-    ![05_annotating-images_fig25](https://github.com/user-attachments/assets/85024ddb-a133-4dae-9c0c-736961ebd59b)  
-    **Figure 25.** Adding a Note to a Selection of an Image with an Existing Tag
+    ![05_annotating-images_fig27](https://github.com/user-attachments/assets/85024ddb-a133-4dae-9c0c-736961ebd59b)  
+    **Figure 27.** Adding a Note to a Selection of an Image with an Existing Tag
 
 4. You can adjust the note font size by clicking the font size icon. Each click toggles between three available font sizes.
 
@@ -322,34 +329,34 @@ You can define connections between two annotations either in the same image or i
 
 2. Click **Relation** in the upper menu bar.
 
-    ![05_annotating-images_fig26](https://github.com/user-attachments/assets/ef0d6291-31eb-445b-a2f6-dc7e53f9ed0d)  
-    **Figure 26.** Selecting the Source Annotation in a Relationship
+    ![05_annotating-images_fig28](https://github.com/user-attachments/assets/ef0d6291-31eb-445b-a2f6-dc7e53f9ed0d)  
+    **Figure 28.** Selecting the Source Annotation in a Relationship
 
 3. Select the target entity.
 
-    ![05_annotating-images_fig27](https://github.com/user-attachments/assets/be6ed08d-2daa-47f7-b8e7-7552e0a63231)  
-    **Figure 27.** Selecting the Target Annotation in a Relationship
+    ![05_annotating-images_fig29](https://github.com/user-attachments/assets/be6ed08d-2daa-47f7-b8e7-7552e0a63231)  
+    **Figure 29.** Selecting the Target Annotation in a Relationship
 
 4. Choose from existing relationships, or click **Create New Type** to define a new relationship.
 
-    ![05_annotating-images_fig28](https://github.com/user-attachments/assets/5da2a35b-1848-4a9e-a13f-c9fdafc52c71)    
-    **Figure 28.** Defining the Relationship Type between the Selected Annotations
+    ![05_annotating-images_fig30](https://github.com/user-attachments/assets/5da2a35b-1848-4a9e-a13f-c9fdafc52c71)    
+    **Figure 30.** Defining the Relationship Type between the Selected Annotations
 
 5. To create a new relationship type, enter the relationship name, specify if it is directed, and set restrictions for source and/or target entity classes if desired.
 
-    ![05_annotating-images_fig29](https://github.com/user-attachments/assets/f09c400f-a7c7-4f70-b7cc-be7b3fc7d002)    
-    **Figure 29.** Creating a New Relationship Type in **Annotation Mode**
+    ![05_annotating-images_fig31](https://github.com/user-attachments/assets/f09c400f-a7c7-4f70-b7cc-be7b3fc7d002)    
+    **Figure 31.** Creating a New Relationship Type in **Annotation Mode**
 
 # Annotating Multiple Images Simultaneously
 
 You can annotate multiple images side by side. 
 
-1. Click **Add Image** (outlined in **Figure 30**) and select the image(s) that you want to annotate together.
+1. Click **Add Image** (outlined in **Figure 32**) and select the image(s) that you want to annotate together.
 
 2. You can drag and drop windows to move them around and change their layout.
 
 ![Screenshot (525)](https://github.com/rsimon/immarkus/assets/128056738/37ef3e05-9873-4be7-b7a2-28a167275e6f)    
-**Figure 30.** Annotating Multiple Images Simultaneously Using Add Image (Outlined in Red)
+**Figure 32.** Annotating Multiple Images Simultaneously Using Add Image (Outlined in Red)
 
 # Comparing Annotations Side by Side
 
@@ -357,18 +364,18 @@ You can compare multiple annotations directly in annotation mode to review their
 
 1. Select the first shape you want to compare.
 2. Hold `ctrl` or `shift`（`cmd` on Mac）and select the additional shape(s) for comparison.
-3. Click **Compare** (outlined in **Figure 31**) in the right panel. 
+3. Click **Compare** (outlined in **Figure 33**) in the right panel. 
 4. The selected annotations will appear in a side-by-side comparison view, where you can examine their tags and notes in parallel.
 5. You can edit, add, or update tags and notes directly within the comparison interface, then click **Save** to apply your changes.
 
-![05_annotating-images_fig31_new](https://github.com/user-attachments/assets/9a2703f2-dd33-4920-ae8c-0ca9f7a916e4)  
-**Figure 31.** Selecting Annotations for Comparison
+![05_annotating-images_fig33_new](https://github.com/user-attachments/assets/9a2703f2-dd33-4920-ae8c-0ca9f7a916e4)  
+**Figure 33.** Selecting Annotations for Comparison
 
-![05_annotating-images_fig32_new](https://github.com/user-attachments/assets/14e6e617-715c-4834-8b66-46c3b29812d1)  
-**Figure 32.** Side-by-Side Comparison of Tags and Notes for Three Selected Annotations
+![05_annotating-images_fig34_new](https://github.com/user-attachments/assets/14e6e617-715c-4834-8b66-46c3b29812d1)  
+**Figure 34.** Side-by-Side Comparison of Tags and Notes for Three Selected Annotations
 
-![05_annotating-images_fig33_new](https://github.com/user-attachments/assets/6132729d-89cd-49d3-ac29-43e985181f96)  
-**Figure 33.** Side-by-Side Comparison of Auto Transcribe Results for Two Services for the Same Text
+![05_annotating-images_fig35_new](https://github.com/user-attachments/assets/6132729d-89cd-49d3-ac29-43e985181f96)  
+**Figure 35.** Side-by-Side Comparison of Auto Transcribe Results for Two Services for the Same Text
 
 # Listing and Filtering Annotations and Relations
 
@@ -376,20 +383,20 @@ In annotation mode, you can view all annotated entities and defined relationship
 
 You can filter the list based on **Entity Classes** or **Relationship Types**.  
 
-![05-fig34-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
-**Figure 34.** Navigating All Annotations and Relations in the **List** View
+![05-fig36-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
+**Figure 36.** Navigating All Annotations and Relations in the **List** View
 
 You can sort the annotation cards by ascending and descending chronological order of their creation and the alphabetical order of entity names, or you can customize the order by dragging the cards. 
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
-![05-fig35-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
-**Figure 35.** Dragging Annotation Cards in the **List** View to Change the Order
+![05-fig37-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
+**Figure 37.** Dragging Annotation Cards in the **List** View to Change the Order
 
 You can click the source or target thumbnail in the **List** view to locate the annotation in the image.
 
-![05_annotating-images_fig36](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
-**Figure 36.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
+![05_annotating-images_fig38](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
+**Figure 38.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
 
@@ -397,24 +404,23 @@ You can click the source or target thumbnail in the **List** view to locate the 
 
 You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class(es) and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
 
-To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 37**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as for [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 39**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as for [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
 
-![05_annotating-images_fig37](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
-**Figure 37.** Navigating an Annotation in Selection View
+![05_annotating-images_fig39](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
+**Figure 39.** Navigating an Annotation in Selection View
 
 ## Editing in List View
 
 In the **List** view of the right panel, you can click the `✏️` pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
-![05_annotating-images_fig38](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
-**Figure 38.** Modifying an Annotation in **Annotation Mode**
+![05_annotating-images_fig40](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
+**Figure 40.** Modifying an Annotation in **Annotation Mode**
 
 For annotated entities connected by relationships, you can click the `✏️` pencil icon to modify the relationship type or delete it.
 
-![05_annotating-images_fig38](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
-**Figure 38.** Modifying a Relationship in **Annotation Mode**
+![05_annotating-images_fig41](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
+**Figure 41.** Modifying a Relationship in **Annotation Mode**
 
-[⬆️ Back to Section Start](#top)
-
+[ ⤴️ Back to Top](#top)
 
 
