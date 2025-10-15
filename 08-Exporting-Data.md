@@ -11,11 +11,11 @@ Each property is exported as a column followed by the image snippet, the file na
 
 For image snippets, you can choose to export them as either bounding boxes or exact shapes.
 
-![08_exporting-data_fig1](update-images/08_exporting-data_fig1.png)  
+![08_exporting-data_fig1](https://github.com/user-attachments/assets/6528d079-adab-4744-aeac-4ae5843230f9)  
 **Figure 1.** Exporting Annotations
 
-![08_exporting-data_fig2](update-images/08_exporting-data_fig2_new.png)  
-**Figure 2.** Comparing Annotation Snippets Exported as Bounding Boxes (Left) and Exact Shapes (Right)
+![08_exporting-data_fig2](https://github.com/user-attachments/assets/ffe077c4-b719-432c-a26a-ad1138512462)    
+**Figure 2.** Comparing Annotation Snippets Exported as Bounding Boxes (Left, Outlined in Blue) and Exact Shapes (Right, Outlined in Yellow)
 
 
 ## Exporting Relationships
@@ -54,7 +54,7 @@ A **Type** column (outlined in **Figure 6**) is generated in the Metadata export
 
 A **Path** column (outlined in **Figure 7**) is generated in Image Metadata export to indicate the location of each image in the folder structure. For IIIF images, the path reflects the subfolder hierarchy of the source manifest.
 
-![08_exporting-data_fig7](update-images/08_exporting-data_fig7.png)
+![08_exporting-data_fig7](https://github.com/user-attachments/assets/1ac58193-530d-44d7-afac-ed7d26376587)  
 **Figure 7.** **Path** Column Indicating Image Locations in the Exported IIIF Image Metadata File
 
 Currently, the IIIF embedded metadata is only fetched for viewing within IMMARKUS interfaces and is not included in the export file. 
