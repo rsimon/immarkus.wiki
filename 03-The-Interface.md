@@ -32,7 +32,7 @@ In the Image Gallery, you can click **Hide Unannotated** to display only images 
 **Figure 3.** Hiding Images without Annotations by Clicking **Hide Unannotated**; Hidden Images Can Be Shown Again by Clicking **Show Unannotated** 
 
 ## Viewing IIIF Folders in External Viewers
-If you work with IIIF images, IMMARKUS also gives you the flexibility to switch to other viewers. the **Other IIIF Viewers** menu in the toolbar (outlined in blue in **Figure 4**) allows you to open the same manifest in external IIIF-compatible viewers including [Clover](https://samvera-labs.github.io/clover-iiif/), [Glycerine](https://glycerine.io/), [liiive.now](https://liiive.now/), [Mirador](https://projectmirador.org/), [Theseus Viewer](https://theseusviewer.org/), or [Universal Viewer](https://universalviewer.io/).
+If you work with IIIF images, IMMARKUS also gives you the flexibility to switch to other viewers. The **Other IIIF Viewers** menu in the toolbar (outlined in blue in **Figure 4**) allows you to open the same manifest in external IIIF-compatible viewers including [Clover](https://samvera-labs.github.io/clover-iiif/), [Glycerine](https://glycerine.io/), [liiive.now](https://liiive.now/), [Mirador](https://projectmirador.org/), [Theseus Viewer](https://theseusviewer.org/), or [Universal Viewer](https://universalviewer.io/). This is helpful when you need to validate a manifest, compare features across different viewers, or collaborate in real time with others using a shared viewer.
 
 You can also copy the manifest URL using the **Copy Manifest URL option** at the bottom of the menu for use in other services or to retrieve its location.
 

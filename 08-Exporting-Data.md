@@ -9,9 +9,13 @@ Click and download **Annotations**.
  2. **Annotations and Images**: generates one XLSX file with multiple worksheets. Each worksheet is for each top-level (parent) entity class. 
 Each property is exported as a column followed by the image snippet, the file name, the annotation ID, and the time when the annotation was created.
 
+For image snippets, you can choose to export them as either bounding boxes or exact shapes.
 
-![08_exporting-data_fig1](https://github.com/user-attachments/assets/2857a759-b7f0-4df3-9d74-24d2fc9359a4)  
+![08_exporting-data_fig1](update-images/08_exporting-data_fig1.png)  
 **Figure 1.** Exporting Annotations
+
+![08_exporting-data_fig2](update-images/08_exporting-data_fig2_new.png)  
+**Figure 2.** Comparing Annotation Snippets Exported as Bounding Boxes (Left) and Exact Shapes (Right)
 
 
 ## Exporting Relationships
@@ -22,8 +26,8 @@ Click and download **Relationships**.
 
 2. **Relationships and Images**: export all relationships created between entity classes on all images in your current work folder as a single XLSX file. Each relationship is exported as a column, followed by the start- (source) annotation snippet, its file and folder name, and entity class, as well as the end (target) annotation snippet, its file and folder name, and entity class.   
 
-![08_exporting-data_fig2](https://github.com/user-attachments/assets/97e1443d-7824-4a6d-a974-9a7484e3d636)  
-**Figure 2.** Exporting Relationships Created between Entity Classes
+![08_exporting-data_fig3](https://github.com/user-attachments/assets/97e1443d-7824-4a6d-a974-9a7484e3d636)  
+**Figure 3.** Exporting Relationships Created between Entity Classes
 
 ## Exporting a Data Model
 
@@ -32,21 +36,25 @@ In **Data Model** you can select what to export: **Entity Classes**, **Relations
 **Full IMMARKUS Data Model** is the same file you will find in your working folder as _immarkus.model.json.
 
 
-![08_exporting-data_fig3](https://github.com/user-attachments/assets/c23b70fb-a17c-43b5-8810-ddbebddefe97)  
-**Figure 3.** Exporting a Data Model
+![08_exporting-data_fig4](https://github.com/user-attachments/assets/c23b70fb-a17c-43b5-8810-ddbebddefe97)  
+**Figure 4.** Exporting a Data Model
 
 
 ## Exporting Metadata
 
 Click **Metadata** and select either **Image** or **Folder Metadata**. The metadata will be downloaded as a flat list in a CSV spreadsheet. 
 
-![08_exporting-data_fig4](https://github.com/user-attachments/assets/5cbed76f-93d6-4014-8fcf-b4be7f836e84)  
-**Figure 4.** Exporting Metadata
+![08_exporting-data_fig5](https://github.com/user-attachments/assets/5cbed76f-93d6-4014-8fcf-b4be7f836e84)  
+**Figure 5.** Exporting Metadata
 
-A **Type** column (outlined in **Figure 5**) will be generated in the Metadata export to specify whether the folder or image originates locally or from an IIIF import.
+A **Type** column (outlined in **Figure 6**) is generated in the Metadata export to specify whether the folder or image originates locally or from an IIIF import.
 
+![08_exporting-data_fig6](https://github.com/user-attachments/assets/b4676092-290d-42f1-af52-1c29adceae3a)  
+**Figure 6.** **Type** Column Indicating Folder and Image Sources in Exported Metadata Files
 
-![08_exporting-data_fig5](https://github.com/user-attachments/assets/b4676092-290d-42f1-af52-1c29adceae3a)  
-**Figure 5.** **Type** Column Indicating Folder and Image Sources in Exported Metadata Files
+A **Path** column (outlined in **Figure 7**) is generated in Image Metadata export to indicate the location of each image in the folder structure. For IIIF images, the path reflects the subfolder hierarchy of the source manifest.
+
+![08_exporting-data_fig7](update-images/08_exporting-data_fig7.png)
+**Figure 7.** **Path** Column Indicating Image Locations in the Exported IIIF Image Metadata File
 
 Currently, the IIIF embedded metadata is only fetched for viewing within IMMARKUS interfaces and is not included in the export file. 
