@@ -54,7 +54,7 @@ You can work with IIIF canvases in the same way as with local images.
 
 * **Table of contents:** If a manifest includes subfolders in its table of contents, they are shown as subfolders in the annotation interface, as nodes in the knowledge graph, and their paths are preserved in the image metadata export.
 
-![02-importing-images_fig4](update-images/02_importing-images_fig4.png)  
+![02-importing-images_fig4](https://github.com/user-attachments/assets/d1efbdfb-99e9-4749-86c9-a72dc827a6cd)   
 **Figure 4.** IIIF Subfolder Structure Shown in IMMARKUS Table View (Right) Reflecting the Same Hierarchy as in the Source (Left)
 
 * **Annotation handling:**  When a IIIF manifest includes annotations, IMMARKUS can import:
@@ -77,7 +77,7 @@ Folders can have several levels of subfolders, as shown in **Figure 4**, the top
 ![02_importing-images_fig6](https://github.com/user-attachments/assets/4b8539f2-17b6-40e7-997f-7feb2fda8921)  
 **Figure 6.** Subfolder Organization in IMMARKUS  
 
-![02_importing-images_fig7](update-images/02_importing-images_fig7.png)  
+![02_importing-images_fig7](https://github.com/user-attachments/assets/3e2bebbf-7873-443c-b3d5-06bce080e6f5)  
 **Figure 7.** Subfolder Metadata
 
 ## Folder Size
@@ -90,7 +90,7 @@ You can merge two or more folders into a single consolidated project. To do this
 
 For IIIF manifests, which are stored locally as JSON files, simply copy the relevant files into one folder on your computer and open that folder in IMMARKUS.
 
-![02_importing-images_fig8](update-images/02_fig8-ezgif.com-video-to-gif-converter.gif)
+![02_importing-images_fig8](https://github.com/user-attachments/assets/85a8fdea-1c69-498f-a5bb-63410077fb39)  
 Figure 8. Merging Image Folders into One Consolidated Project Folder
 
 >**Note:** IMMARKUS does **not** automatically merge data models from different subfolders. When working with consolidated project folders, you need to manually merge and import the data model you intend to use for the project.
