@@ -14,7 +14,7 @@ IMMARKUS supports importing IIIF manifests, enabling users to access and annotat
 IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. Similar to multi-image viewers like [Mirador](https://projectmirador.org/), IMMARKUS provides a multi-window environment for annotating multiple images side by side.
 
 
-![01_overview_fig2](https://github.com/user-attachments/assets/3f5fbd7e-a250-46c3-8f3e-0650dcdc4466)  
+![01_overview_fig2](https://github.com/user-attachments/assets/8c071f16-3067-4b34-8a89-bc91bf93e2f6)  
 **Figure 2.** Multi-Window Zoomable Image Annotation in IMMARKUS
 
 * Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously)
