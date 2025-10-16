@@ -281,7 +281,7 @@ The workflow for creating entities and properties follows the same steps as in [
 
 6. When all properties are added, click **Save Entity Class**.
 
-## Recording Color in Annotations
+## Recording Colors in Annotations
 
 Color is an important visual attribute that can be captured and standardized in annotations. In IMMARKUS, colors are recorded in HEX format using the Color property type.
 
