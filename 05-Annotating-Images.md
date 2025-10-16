@@ -184,7 +184,8 @@ You can merge multiple shapes into one or subtract one shape from another to dra
 5. You can fine-tune the merged area by dragging points on the new polygon.
 6. Made a mistake? Click the **Undo** button (#5 in **Figure 1**) to revert to the original individual annotations.
 
-![05_annotatingimages_fig13_merge-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1881af0e-38a2-4a19-8a3e-f0e478da3de4)  
+  
+![05_fig13_new-ezgif com-video-to-gif-converter (4)](https://github.com/user-attachments/assets/0c25ae3c-46bd-43e1-996c-85c586470beb)  
 **Figure 13.** Selecting Two Shapes to Merge into One
 
 **To subtract one shape from another:**
