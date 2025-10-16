@@ -290,16 +290,16 @@ With the built-in color picker, you can easily select and save color values for 
 1. In the property editor, type a name for your property (e.g., "color") and select the Color data type. 
 2. Click **Save Property** to confirm.
 
-    ![05_annotating-images_fig24](update-images/05_annotating-images_fig24_new.png)
+    ![05_annotating-images_fig24](https://github.com/user-attachments/assets/6b9c6e9b-3d12-4313-8624-5bddce0b6ad2)  
     **Figure 24.** Adding a Color Property for an Entity Class
 
 3. After drawing a shape and assigning its entity class, click the color picker (outlined in **Figure 25**) icon to select a color directly from the image.
-    ![05_annotating-images_fig25](update-images/05_annotating-images_fig25_new.png)
+    ![05_annotating-images_fig25](https://github.com/user-attachments/assets/c77958c4-8619-450e-9bb9-d34741dcbf4c)  
     **Figure 25.** Clicking the Color Picker Icon to Record Color for an Tagged Entity
 
 4. The selected color value will be saved automatically in HEX format (e.g., #FFFFFF for white).
-    ![05_annotating-images_fig26](update-images/05_fig26_new.gif)
-    **Figure 26.** Recording Multiple Colors of a Depicted Temple in a Map
+    ![05_annotating-images_fig26](https://github.com/user-attachments/assets/c5b118e6-b9a8-487f-a241-59a825f63159)  
+    **Figure 26.** Recording Multiple Colors of a Depicted Temple on a Map
 
 5. Alternatively, you can manually enter a HEX color code if you already know the value.
 
