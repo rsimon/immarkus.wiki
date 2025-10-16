@@ -370,11 +370,11 @@ You can compare multiple annotations directly in annotation mode to review their
 5. You can edit, add, or update tags and notes directly within the comparison interface, then click **Save** to apply your changes.
 * You can also compare annotations across different images.
 
-![05_annotating-images_fig33_new](https://github.com/user-attachments/assets/9a2703f2-dd33-4920-ae8c-0ca9f7a916e4)  
+![05_annotating-images_fig33_across](https://github.com/user-attachments/assets/5ae0e8aa-10d2-4086-9f13-b13f6ca1ec94)  
 **Figure 33.** Selecting Annotations for Comparison
 
-![05_annotating-images_fig34_new](https://github.com/user-attachments/assets/14e6e617-715c-4834-8b66-46c3b29812d1)  
-**Figure 34.** Side-by-Side Comparison of Tags and Notes for Three Selected Annotations
+![05_annotating-images_fig34_across](https://github.com/user-attachments/assets/b86d450b-ce38-4dc2-bf3d-b2b78b86176c)  
+**Figure 34.** Side-by-Side Comparison of Tags for Two Selected Annotations across Different Images
 
 ![05_annotating-images_fig35_new](https://github.com/user-attachments/assets/6132729d-89cd-49d3-ac29-43e985181f96)  
 **Figure 35.** Side-by-Side Comparison of Auto Transcribe Results for Two Services for the Same Text
