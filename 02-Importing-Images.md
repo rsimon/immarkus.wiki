@@ -54,8 +54,8 @@ You can work with IIIF canvases in the same way as with local images.
 
 * **Table of contents:** If a manifest includes subfolders in its table of contents, they are shown as subfolders in the annotation interface, as nodes in the knowledge graph, and their paths are preserved in the image metadata export.
 
-![02-importing-images_fig4](https://github.com/user-attachments/assets/d1efbdfb-99e9-4749-86c9-a72dc827a6cd)   
-**Figure 4.** IIIF Subfolder Structure Shown in IMMARKUS Table View (Right) Reflecting the Same Hierarchy as in the Source (Left)
+  ![02-importing-images_fig4](https://github.com/user-attachments/assets/d1efbdfb-99e9-4749-86c9-a72dc827a6cd)   
+  **Figure 4.** IIIF Subfolder Structure Shown in IMMARKUS Table View (Right) Reflecting the Same Hierarchy as in the Source (Left)
 
 * **Annotation handling:**  When a IIIF manifest includes annotations, IMMARKUS can import:
     - Annotations embedded directly in a manifest
