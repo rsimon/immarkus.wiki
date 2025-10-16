@@ -1,3 +1,4 @@
+<a id="top-06"></a>
 # Creating a Metadata Schema
 
 You can create a metadata schema in the **Data Model** view. You can record metadata at the folder (or subfolder) level as well as at the individual image level. 
@@ -160,3 +161,5 @@ For IIIF imports, as with the [Folder Metadata](#Recording-Folder-Metadata-in-th
 
 ![06_working-with-Metadata_fig23](https://github.com/user-attachments/assets/7f1ba8fd-70b2-42a1-ab52-a304a911d3f7)  
 **Figure 23.** Recording Image Metadata in the Annotation Mode
+
+[ ⤴️ Back to Top](#top-06)

@@ -1,3 +1,4 @@
+<a id="top-08"></a>
 The **Knowledge Graph** (**Figure 1**) organizes data from all sources (folders and images) and allows you to view and query these sources, all data and metadata annotations, and the relations you established between them. You can also navigate to the desired content from the knowledge graph, and export your search results.   
 
 # Default View 
@@ -183,5 +184,5 @@ Click **Export Search Result** to export the results of your search to an .XLSX 
 ![07_exploring-data-in-knowledge-graph_fig20](https://github.com/user-attachments/assets/bf7c792c-f0e6-4431-ae8d-6ad392da59c2)  
 **Figure 24** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
 
-
+[ ⤴️ Back to Top](#top-08)
 

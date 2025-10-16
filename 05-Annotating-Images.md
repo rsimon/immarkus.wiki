@@ -281,15 +281,37 @@ The workflow for creating entities and properties follows the same steps as in [
 
 6. When all properties are added, click **Save Entity Class**.
 
+## Recording Color in Annotations
+
+Color is an important visual attribute that can be captured and standardized in annotations. In IMMARKUS, colors are recorded in HEX format using the Color property type.
+
+With the built-in color picker, you can easily select and save color values for your annotations.
+
+1. In the property editor, type a name for your property (e.g., "color") and select the Color data type. 
+2. Click **Save Property** to confirm.
+
+    ![05_annotating-images_fig24](update-images/05_annotating-images_fig24_new.png)
+    **Figure 24.** Adding a Color Property for an Entity Class
+
+3. After drawing a shape and assigning its entity class, click the color picker (outlined in **Figure 25**) icon to select a color directly from the image.
+    ![05_annotating-images_fig25](update-images/05_annotating-images_fig25_new.png)
+    **Figure 25.** Clicking the Color Picker Icon to Record Color for an Tagged Entity
+
+4. The selected color value will be saved automatically in HEX format (e.g., #FFFFFF for white).
+    ![05_annotating-images_fig26](update-images/05_fig26_new.gif)
+    **Figure 26.** Recording Multiple Colors of a Depicted Temple in a Map
+
+5. Alternatively, you can manually enter a HEX color code if you already know the value.
+
 
 ## Using External Authorities in Annotations
 
 Using the External Authority property type allows you to associate an entity class with one or more external authority services. You can add multiple authorities per field, and multiple fields per entity class. 
 
-1. In the property editor, type a name for your property ("place ID" in **Figure 24**) and select the External Authority field type.
+1. In the property editor, type a name for your property ("place ID" in **Figure 27**) and select the External Authority data type.
 
     ![Screenshot (491)](https://github.com/rsimon/immarkus/assets/128056738/8b581e78-bb41-42d5-9664-ebae050103b4)  
-    **Figure 24.** Available Options for External Authorities
+    **Figure 27.** Available Options for External Authorities
 
 2. As you fill in properties for the annotated entity, the external authority popup displays a search field and the authority service result page below it.  
 
@@ -299,7 +321,7 @@ Using the External Authority property type allows you to associate an entity cla
     
     <img src="https://github.com/rsimon/immarkus/assets/160752064/517a056d-fef7-42be-813d-7c56c9d0c458" alt="05_annotating-images_fig23" width="600">  
    
-    **Figure 25.** TGAZ Result of "Guangchang County" 
+    **Figure 28.** TGAZ Result of "Guangchang County" 
 
 # Adding a Note
 
@@ -308,15 +330,15 @@ You can add a note to a selected part of your image. This is useful if you want 
 1. Select a part of your image and [draw a shape](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#drawing-annotations). 
 You will see the **Add Tag** and **Add Note** buttons in the panel on the right. 
 
-    ![05_annotating-images_fig26](https://github.com/user-attachments/assets/d1f426ed-56e7-465f-892a-15e9e8b2ebee)  
-    **Figure 26.** Adding a Note to a Selected Image Part
+    ![05_annotating-images_fig29](https://github.com/user-attachments/assets/d1f426ed-56e7-465f-892a-15e9e8b2ebee)  
+    **Figure 29.** Adding a Note to a Selected Image Part
 
 2. Click **Add Note**. Be sure to click **Save** after typing your note.
 
-3. You can also add a note to any image selection that you have already annotated. Select the annotation, and then scroll down the right panel to the bottom and click the **Add Note** button (outlined in **Figure 27**). This is useful if you want to add a note unrelated to existing properties or want to add extra information for future reference.
+3. You can also add a note to any image selection that you have already annotated. Select the annotation, and then scroll down the right panel to the bottom and click the **Add Note** button (outlined in **Figure 30**). This is useful if you want to add a note unrelated to existing properties or want to add extra information for future reference.
 
-    ![05_annotating-images_fig27](https://github.com/user-attachments/assets/85024ddb-a133-4dae-9c0c-736961ebd59b)  
-    **Figure 27.** Adding a Note to a Selection of an Image with an Existing Tag
+    ![05_annotating-images_fig30](https://github.com/user-attachments/assets/85024ddb-a133-4dae-9c0c-736961ebd59b)  
+    **Figure 30.** Adding a Note to a Selection of an Image with an Existing Tag
 
 4. You can adjust the note font size by clicking the font size icon. Each click toggles between three available font sizes.
 
@@ -330,34 +352,34 @@ You can define connections between two annotations either in the same image or i
 
 2. Click **Relation** in the upper menu bar.
 
-    ![05_annotating-images_fig28](https://github.com/user-attachments/assets/ef0d6291-31eb-445b-a2f6-dc7e53f9ed0d)  
-    **Figure 28.** Selecting the Source Annotation in a Relationship
+    ![05_annotating-images_fig31](https://github.com/user-attachments/assets/ef0d6291-31eb-445b-a2f6-dc7e53f9ed0d)  
+    **Figure 31.** Selecting the Source Annotation in a Relationship
 
 3. Select the target entity.
 
-    ![05_annotating-images_fig29](https://github.com/user-attachments/assets/be6ed08d-2daa-47f7-b8e7-7552e0a63231)  
-    **Figure 29.** Selecting the Target Annotation in a Relationship
+    ![05_annotating-images_fig32](https://github.com/user-attachments/assets/be6ed08d-2daa-47f7-b8e7-7552e0a63231)  
+    **Figure 32.** Selecting the Target Annotation in a Relationship
 
 4. Choose from existing relationships, or click **Create New Type** to define a new relationship.
 
-    ![05_annotating-images_fig30](https://github.com/user-attachments/assets/5da2a35b-1848-4a9e-a13f-c9fdafc52c71)    
-    **Figure 30.** Defining the Relationship Type between the Selected Annotations
+    ![05_annotating-images_fig33](https://github.com/user-attachments/assets/5da2a35b-1848-4a9e-a13f-c9fdafc52c71)    
+    **Figure 33.** Defining the Relationship Type between the Selected Annotations
 
 5. To create a new relationship type, enter the relationship name, specify if it is directed, and set restrictions for source and/or target entity classes if desired.
 
-    ![05_annotating-images_fig31](https://github.com/user-attachments/assets/f09c400f-a7c7-4f70-b7cc-be7b3fc7d002)    
-    **Figure 31.** Creating a New Relationship Type in **Annotation Mode**
+    ![05_annotating-images_fig34](https://github.com/user-attachments/assets/f09c400f-a7c7-4f70-b7cc-be7b3fc7d002)    
+    **Figure 34.** Creating a New Relationship Type in **Annotation Mode**
 
 # Annotating Multiple Images Simultaneously
 
 You can annotate multiple images side by side. 
 
-1. Click **Add Image** (outlined in **Figure 32**) and select the image(s) that you want to annotate together.
+1. Click **Add Image** (outlined in **Figure 35**) and select the image(s) that you want to annotate together.
 
 2. You can drag and drop windows to move them around and change their layout.
 
 ![Screenshot (525)](https://github.com/rsimon/immarkus/assets/128056738/37ef3e05-9873-4be7-b7a2-28a167275e6f)    
-**Figure 32.** Annotating Multiple Images Simultaneously Using Add Image (Outlined in Red)
+**Figure 35.** Annotating Multiple Images Simultaneously Using Add Image (Outlined in Red)
 
 # Comparing Annotations Side by Side
 
@@ -365,19 +387,19 @@ You can compare multiple annotations directly in annotation mode to review their
 
 1. Select the first shape you want to compare.
 2. Hold `ctrl` or `shift`（`cmd` on Mac）and select the additional shape(s) for comparison.
-3. Click **Compare** (outlined in **Figure 33**) in the right panel. 
+3. Click **Compare** (outlined in **Figure 36**) in the right panel. 
 4. The selected annotations will appear in a side-by-side comparison view, where you can examine their tags and notes in parallel.
 5. You can edit, add, or update tags and notes directly within the comparison interface, then click **Save** to apply your changes.
 * You can also compare annotations across different images.
 
-![05_annotating-images_fig33_across](https://github.com/user-attachments/assets/5ae0e8aa-10d2-4086-9f13-b13f6ca1ec94)  
-**Figure 33.** Selecting Annotations for Comparison
+![05_annotating-images_fig36_across](https://github.com/user-attachments/assets/5ae0e8aa-10d2-4086-9f13-b13f6ca1ec94)  
+**Figure 36.** Selecting Annotations for Comparison
 
-![05_annotating-images_fig34_across](https://github.com/user-attachments/assets/b86d450b-ce38-4dc2-bf3d-b2b78b86176c)  
-**Figure 34.** Side-by-Side Comparison of Tags for Two Selected Annotations across Different Images
+![05_annotating-images_fig37_across](https://github.com/user-attachments/assets/b86d450b-ce38-4dc2-bf3d-b2b78b86176c)  
+**Figure 37.** Side-by-Side Comparison of Tags for Two Selected Annotations across Different Images
 
-![05_annotating-images_fig35_new](https://github.com/user-attachments/assets/6132729d-89cd-49d3-ac29-43e985181f96)  
-**Figure 35.** Side-by-Side Comparison of Auto Transcribe Results for Two Services for the Same Text
+![05_annotating-images_fig38_new](https://github.com/user-attachments/assets/6132729d-89cd-49d3-ac29-43e985181f96)  
+**Figure 38.** Side-by-Side Comparison of Auto Transcribe Results for Two Services for the Same Text
 
 # Listing and Filtering Annotations and Relations
 
@@ -385,20 +407,20 @@ In annotation mode, you can view all annotated entities and defined relationship
 
 You can filter the list based on **Entity Classes** or **Relationship Types**.  
 
-![05-fig36-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
-**Figure 36.** Navigating All Annotations and Relations in the **List** View
+![05-fig39-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
+**Figure 39.** Navigating All Annotations and Relations in the **List** View
 
 You can sort the annotation cards by ascending and descending chronological order of their creation and the alphabetical order of entity names, or you can customize the order by dragging the cards. 
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
-![05-fig37-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
-**Figure 37.** Dragging Annotation Cards in the **List** View to Change the Order
+![05-fig40-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
+**Figure 40.** Dragging Annotation Cards in the **List** View to Change the Order
 
 You can click the source or target thumbnail in the **List** view to locate the annotation in the image.
 
-![05_annotating-images_fig38](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
-**Figure 38.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
+![05_annotating-images_fig41](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
+**Figure 41.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
 
@@ -408,20 +430,20 @@ You can view or edit an existing annotation by clicking the drawn shape in the i
 
 To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 39**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as for [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
 
-![05_annotating-images_fig39](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
-**Figure 39.** Navigating an Annotation in Selection View
+![05_annotating-images_fig42](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
+**Figure 42.** Navigating an Annotation in Selection View
 
 ## Editing in List View
 
 In the **List** view of the right panel, you can click the `✏️` pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
-![05_annotating-images_fig40](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
-**Figure 40.** Modifying an Annotation in **Annotation Mode**
+![05_annotating-images_fig43](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
+**Figure 43.** Modifying an Annotation in **Annotation Mode**
 
 For annotated entities connected by relationships, you can click the `✏️` pencil icon to modify the relationship type or delete it.
 
-![05_annotating-images_fig41](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
-**Figure 41.** Modifying a Relationship in **Annotation Mode**
+![05_annotating-images_fig44](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
+**Figure 44.** Modifying a Relationship in **Annotation Mode**
 
 [ ⤴️ Back to Top](#top)
 

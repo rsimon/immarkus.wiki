@@ -1,3 +1,4 @@
+<a id="top-04"></a>
 In IMMARKUS you can define a data model consisting of entity classes and properties. A well-designed data model can help ensure that you collect data in a systematic way that is tailored to the research questions the annotation process is intended to address. Data models can also help ensure consistency in collaborative research projects.
 
 **Entity classes** are used to annotate classes of concepts or things (e.g., a city wall, a bridge, a human figure, an animal, a plant); **properties** can be used to record specific details about entity classes (e.g., name, dimension, location, identifier). You can create and view entities and properties in both [Annotation Mode](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images) and **Data Model** Mode. 
@@ -159,6 +160,8 @@ You can decide how you want to handle duplicate classes (**Figure 13**). You can
 **Figure 13.** Handling Duplicate Entity Classes 
 
 The imported model can still be modified using [entity classes and properties](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#creating-entities-and-properties-in-the-data-model-mode) as described above.
+
+[ ⤴️ Back to Top](#top-04)
 
 
 
