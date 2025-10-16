@@ -2,7 +2,7 @@ IMMARKUS is a semantic image annotation service that allows you to assemble and 
 
 
 ![00_home_fig1](https://github.com/user-attachments/assets/bab77814-320c-40de-9038-25bc3ebaf330)
-**Figure 1**. Annotating Qiongzhou City Walls and Forts across Different Depictions in IMMARKUS
+**Figure 1**. Annotating Qiongzhou City Walls and Forts across Different Genres of Maps in IMMARKUS
 
 
 Working with IMMARKUS is straightforward and hassle-free. Open IMMARKUS in your browser, select a folder on your device with images, or select a folder within which to import IIIF images, and begin annotating.
