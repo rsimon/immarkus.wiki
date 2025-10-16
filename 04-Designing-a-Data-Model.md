@@ -56,7 +56,7 @@ To create entities and properties in the data model mode, enter the data model m
 
     * **Measurement** – a number combined with a measurement word
 
-    * **Color** - a color picker field for selecting and storing colors in hex code; values can also be entered manually
+    * **Color** - a color picker field for selecting and storing colors in HEX code; values can also be entered manually
 
     * **[External Authority](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#using-external-authorities-in-annotations)** - external authority services such as [TGAZ (Temporal Gazetteer)](https://maps.cga.harvard.edu/tgaz/), [CBDB (China Biographical Database)](https://projects.iq.harvard.edu/cbdb/home), and Wikipedia.
 
