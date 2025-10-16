@@ -367,6 +367,7 @@ You can compare multiple annotations directly in annotation mode to review their
 3. Click **Compare** (outlined in **Figure 33**) in the right panel. 
 4. The selected annotations will appear in a side-by-side comparison view, where you can examine their tags and notes in parallel.
 5. You can edit, add, or update tags and notes directly within the comparison interface, then click **Save** to apply your changes.
+* You can also compare annotations across different images.
 
 ![05_annotating-images_fig33_new](https://github.com/user-attachments/assets/9a2703f2-dd33-4920-ae8c-0ca9f7a916e4)  
 **Figure 33.** Selecting Annotations for Comparison
