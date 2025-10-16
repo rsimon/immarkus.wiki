@@ -98,7 +98,7 @@ After defining your metadata schemas, you can enter metadata for folders and ima
     ![Screenshot (191)](https://github.com/rsimon/immarkus/assets/128056738/4042f4ab-917c-468d-bb93-a9b71fff9840)  
     **Figure 13**. Recording Folder Metadata in the Image Gallery
 
-3. For IIIF imports, the embedded metadata will be retrieved automatically. You can view the folder manifest metadata in the right panel (**Figure 14**).
+3. For IIIF images, the embedded metadata will be retrieved automatically. You can view the folder manifest metadata in the right panel (**Figure 14**).
    
    ![06_working-with-Metadata_fig14](https://github.com/user-attachments/assets/5606a981-999e-4aa8-b460-2cfed6e09a4b)  
    **Figure 14**. Viewing the Embedded Manifest Metadata of an Imported IIIF Folder
@@ -115,7 +115,7 @@ After defining your metadata schemas, you can enter metadata for folders and ima
     ![Screenshot (190)](https://github.com/rsimon/immarkus/assets/128056738/9cae6645-d1de-4903-9417-c8014532eca0)
     **Figure 16.** Recording Image Metadata in the Image Gallery   
 
-3. For IIIF imports, the resource may be structured as a manifest per canvas. Embedded metadata is automatically retrieved and can be viewed in the right panel (**Figure 17**).
+3. For IIIF images, the resource may be structured as a manifest per canvas. Embedded metadata is automatically retrieved and can be viewed in the right panel (**Figure 17**).
 
    ![06_working-with-Metadata_fig17](https://github.com/user-attachments/assets/0c18e2b2-a7be-4597-9e75-69e22d7fe467)  
    **Figure 17**. Viewing the Embedded Manifest Metadata of an Imported IIIF Image
@@ -127,7 +127,7 @@ After defining your metadata schemas, you can enter metadata for folders and ima
 
 ## Recording Metadata in the Knowledge Graph
 
-In [Knowledge Graph Mode](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph), you can modify metadata for folders and individual images for both local images and IIIF imports in your workspace. 
+In [Knowledge Graph Mode](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph), you can modify metadata for folders and individual images for both local images and IIIF images in your workspace. 
 
 In this mode, **subfolders** and **individual images** are represented as nodes, each distinguished by different colors.
 
@@ -141,7 +141,7 @@ Clicking an **image** node reveals its annotations, relations, and metadata in t
 ![06_working-with-Metadata_fig20](https://github.com/user-attachments/assets/1473e68d-b7de-4578-87f9-a54f0a1b324d)  
    **Figure 20**. Editing the Metadata of a Individual Image with a Preset Schema
 
-The process is the same for IIIF imports.
+The process is the same for IIIF images.
 
 Clicking a **subfolder** node retrieves and displays the IIIF embedded metadata. You can switch to the **My** tab to modify the metadata using your preferred schema. 
 
@@ -157,7 +157,7 @@ Clicking an **image** node, it reveals annotations, relations, and metadata in t
 
 You can also enter metadata for individual images in the annotation mode. Click the individual image to enter the annotation mode and select the metadata tab in the right panel (outlined in **Figure 23**). Select the schema for your metadata and fill in the properties you defined under **metadata** in the **Data Model** view. 
 
-For IIIF imports, as with the [Folder Metadata](#Recording-Folder-Metadata-in-the-Image-Gallery) and [Individual Image Metadata](#Recording-Individual-Image-Metadata-in-the-Image-Gallery), you can view embedded metadata at the manifest and canvas levels, or edit it using your own schema.
+For IIIF images, as with the [Folder Metadata](#Recording-Folder-Metadata-in-the-Image-Gallery) and [Individual Image Metadata](#Recording-Individual-Image-Metadata-in-the-Image-Gallery), you can view embedded metadata at the manifest and canvas levels, or edit it using your own schema.
 
 ![06_working-with-Metadata_fig23](https://github.com/user-attachments/assets/7f1ba8fd-70b2-42a1-ab52-a304a911d3f7)  
 **Figure 23.** Recording Image Metadata in the Annotation Mode
