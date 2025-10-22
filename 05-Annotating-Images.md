@@ -134,7 +134,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
 4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 9**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
     
     ![05_annotating-images_fig9_transcribe](https://github.com/user-attachments/assets/fc9f4058-9db6-45a2-b563-4e1186556e30)  
-    **Figure 9.** Selecting a Region for Translation Using the Google Gemini Transcription Service in the Auto Transcribe Interface
+    **Figure 9.** Selecting a Region for Transcription Using the Google Gemini Transcription Service in the Auto Transcribe Interface
 
 5. You can hover over a bounding box to preview the transcribed text.
 6. A result bar appears at the bottom left (outlined in **Figure 10**), showing the number of transcribed units (bounding boxes) and further options:
@@ -157,7 +157,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
                 * HuggingFace (Llama Maverick)
                 * HuggingFace (Google Gemma)
                 * Volcano Engine
-            * Supported target languages: Chinese (Simplified/Traditional); Dutch; English; French; German; Greek; Italian; Japanese; Korean; Latin; Portugese; Spanish; Vietnamese
+            * Supported target languages: Chinese (Simplified/Traditional); Dutch; English; French; German; Greek; Italian; Japanese; Korean; Latin; Portugese; Spanish; Vietnamese (note: at this point languages have to be specified; more can be added upon request)
         * **Clear note:** Remove the text content if needed.
     * The transcription is imported as a note, but, as with all such notes, you can also **add a tag** to it. For more information, see [Adding a Tag](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-entities-and-properties-to-image-selections) and [Adding a Note](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#adding-a-note).
         
