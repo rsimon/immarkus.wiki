@@ -91,7 +91,7 @@ You can merge two or more folders into a single consolidated project. To do this
 For IIIF manifests, which are stored locally as JSON files, simply copy the relevant files into one folder on your computer and open that folder in IMMARKUS.
 
 ![02_importing-images_fig8](https://github.com/user-attachments/assets/85a8fdea-1c69-498f-a5bb-63410077fb39)  
-Figure 8. Merging Image Folders into One Consolidated Project Folder
+**Figure 8.** Merging Image Folders into One Consolidated Project Folder
 
 >**Note:** IMMARKUS does **not** automatically merge data models from different subfolders. When working with consolidated project folders, you need to manually merge and import the data model you intend to use for the project.
 
