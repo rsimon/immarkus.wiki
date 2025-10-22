@@ -91,7 +91,7 @@ After defining your metadata schemas, you can enter metadata for folders and ima
 
 ## Recording Folder Metadata in the Image Gallery 
 
-1. Click **Images** on the left sidebar to move to the image gallery. Click the three dots at the bottom right of the folder and select **Information**.
+1. Click **Images** on the left sidebar to move to the image gallery. Click the three dots at the bottom right of the folder and select **Metadata**.
 
 2. Select a schema for your metadata on the right panel and enter the metadata for the selected folder. After you are done, be sure to click **Save Metadata**. 
 
@@ -139,7 +139,7 @@ Clicking a **subfolder** node displays its metadata in the right panel. You can 
 Clicking an **image** node reveals its annotations, relations, and metadata in the right panel. You can modify the metadata information by selecting the **Metadata** tab.
 
 ![06_working-with-Metadata_fig20](https://github.com/user-attachments/assets/1473e68d-b7de-4578-87f9-a54f0a1b324d)  
-   **Figure 20**. Editing the Metadata of a Individual Image with a Preset Schema
+   **Figure 20**. Editing the Metadata of an Individual Image with a Preset Schema
 
 The process is the same for IIIF images.
 
@@ -148,7 +148,7 @@ Clicking a **subfolder** node retrieves and displays the IIIF embedded metadata.
 ![06_working-with-Metadata_fig21](https://github.com/user-attachments/assets/3f472849-7227-4586-9279-a991160fb0d8)  
    **Figure 21**. Editing the Metadata of a IIIF Image Folder with a Preset Schema
 
-Clicking an **image** node, it reveals annotations, relations, and metadata in the right panel. You can modify the metadata by selecting the **Metadata** tab and switching to the **My** tab to apply your preferred schema. 
+When you click on an **image** node, annotations, relations, and metadata are shown in the right panel. You can modify the metadata by selecting the **Metadata** tab and switching to the **My** tab to apply your preferred schema. 
 
 ![06_working-with-Metadata_fig22](https://github.com/user-attachments/assets/05c66955-b30c-47fd-be5f-43280d7f19ca)  
    **Figure 22**. Editing the Metadata of an IIIF Individual Image with a Preset Schema
@@ -157,7 +157,7 @@ Clicking an **image** node, it reveals annotations, relations, and metadata in t
 
 You can also enter metadata for individual images in the annotation mode. Click the individual image to enter the annotation mode and select the metadata tab in the right panel (outlined in **Figure 23**). Select the schema for your metadata and fill in the properties you defined under **metadata** in the **Data Model** view. 
 
-For IIIF images, as with the [Folder Metadata](#Recording-Folder-Metadata-in-the-Image-Gallery) and [Individual Image Metadata](#Recording-Individual-Image-Metadata-in-the-Image-Gallery), you can view embedded metadata at the manifest and canvas levels, or edit it using your own schema.
+For IIIF images, similar to the [Folder Metadata](#Recording-Folder-Metadata-in-the-Image-Gallery) and [Individual Image Metadata](#Recording-Individual-Image-Metadata-in-the-Image-Gallery) in the overview in Image gallery, you can view embedded metadata at the manifest (folder) and canvas (image) levels, or edit it using your own schema in Annotation Mode.
 
 ![06_working-with-Metadata_fig23](https://github.com/user-attachments/assets/7f1ba8fd-70b2-42a1-ab52-a304a911d3f7)  
 **Figure 23.** Recording Image Metadata in the Annotation Mode
