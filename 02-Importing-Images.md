@@ -7,8 +7,8 @@ IMMARKUS uses a browser's cache and works best with **Chrome** or **Edge** on th
 2. Go to IMMARKUS [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
 
 3. Click **Open New Folder** and select the folder that contains your images or the folder designated for annotating IIIF images.  
- 
-    <img width="578" alt="Screenshot 2024-03-04 at 14 17 54" src="https://github.com/rsimon/immarkus/assets/160752064/aa280af6-768d-40bf-accc-2f0739b7a3e8">
+
+<img width="552" height="356" alt="Screenshot 2025-10-22 at 22 02 10" src="https://github.com/user-attachments/assets/3fcc82b9-574f-46e3-a74a-786430fc2c26" />
 
     **Figure 1.** The IMMARKUS Main Page [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
 
