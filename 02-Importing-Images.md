@@ -8,9 +8,8 @@ IMMARKUS uses a browser's cache and works best with **Chrome** or **Edge** on th
 
 3. Click **Open New Folder** and select the folder that contains your images or the folder designated for annotating IIIF images.  
 
-<img width="552" height="356" alt="Screenshot 2025-10-22 at 22 02 10" src="https://github.com/user-attachments/assets/3fcc82b9-574f-46e3-a74a-786430fc2c26">
-
-    **Figure 1.** The IMMARKUS Main Page [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
+!<img width="552" height="356" alt="Screenshot 2025-10-22 at 22 02 10" src="https://github.com/user-attachments/assets/3fcc82b9-574f-46e3-a74a-786430fc2c26">
+**Figure 1.** The IMMARKUS Main Page [immarkus.xmarkus.org](https://immarkus.xmarkus.org/)
 
     If you have already used IMMARKUS, the folder with which you last worked will be displayed next to **Open New Folder** (in **Figure 1** above, the folder "Ming illustrative map") 
 
