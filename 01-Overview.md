@@ -26,7 +26,7 @@ IMMARKUS supports AI-powered object selection and text transcription to make ann
 The AI model automatically detects objects in an image and allows you to refine, merge, or subtract from automatic selections to create complex shapes. You can also copy selected image regions to the clipboard.
 
 ![01_overview_fig3](https://github.com/user-attachments/assets/8b378380-7f5a-40f3-8665-0ef46324c5e4)  
-**Figure 3.** Selecting a Official Figure with Smart Selection in IMMARKUS (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
+**Figure 3.** Selecting a Figure with Smart Selection in IMMARKUS (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
 
 For text in images, you can choose from commercial or open AI models, or add your own, to transcribe and translate text in multiple languages.
 
