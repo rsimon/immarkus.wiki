@@ -191,7 +191,7 @@ If entity classes overlap between projects, select one to retain or edit your da
 
 For example, as shown in **Figure 25**, combining city maps from gazetteers and site images from archaeological reports allows you to compare how the same infrastructure (e.g., the Yangzhou city wall) and its components (e.g., moat, watergate, barbican) are represented across different sources. 
 
-![07_exploring-data-in-knowledge-graph_fig25](update-images/07_exploring-data-in-knowledge-graph_fig25.png)  
+![07_exploring-data-in-knowledge-graph_fig25](https://github.com/user-attachments/assets/2bfff79b-2e98-4c95-bd2d-5513f3c0cad7)  
 **Figure 25.** Navigating Representations of the Barbican of the Yangzhou City Wall in Gazetteer City Map (Outlined in Blue) and Archaeological Site Image (Outlined in Yellow) within the Integrated Knowledge Graph
 
 ## Merging Data Models from Different Projects
@@ -203,12 +203,12 @@ To merge data models from different projects:
 1. Open one of the projects in IMMARKUS.
 2. Click **Export** in the left sidebar and select **Data Model**.
 3. Export **Entity Classes**, **Relationship Types**, **Image Metadata Schemas**, **Folder Metadata Schemas** separately.  
-    ![07_exploring-data-in-knowledge-graph_fig26](update-images/07-fig26.gif)
+    ![07_exploring-data-in-knowledge-graph_fig26](https://github.com/user-attachments/assets/5b235b17-cfe7-40c6-9e20-4e6e61b6b1d5)  
     **Figure 26.** Exporting Data Model Components in Project A for Merging
 4. Open the second project in a new window.
 5. Click **Data Model** in the left sidebar.
 6. Under **Entity Classes**, click **Import Model** and then **Upload Datamodel File** in the pop-up window. You can choose whether to keep or replace existing classes when overlaps occur.  
-    ![07_exploring-data-in-knowledge-graph_fig27](update-images/07-fig27.gif)
+    ![07_exploring-data-in-knowledge-graph_fig27](https://github.com/user-attachments/assets/044cf17b-f45f-4bff-a35a-478c4e73545a)  
     **Figure 27.** Importing Entity Classes from Project A into Project B for Merging
 7. Repeat the same process for **Relationship Types**, **Image Metadata Schemas**, and **Folder Metadata Schemas**.
 8. Click **Export** in the left sidebar and select **Data Model** to export the merged models.
@@ -218,12 +218,12 @@ To merge data models from different projects:
 2. Open the consolidated folder in IMMARKUS.
 3. Click **Data Model** in the left sidebar.
 4. Under **Entity Classes**, click **Import Model** and then **Upload Datamodel File** in the pop-up window to import the merged entity classes.  
-    ![07_exploring-data-in-knowledge-graph_fig28](update-images/07-fig28.gif)
+    ![07_exploring-data-in-knowledge-graph_fig28](https://github.com/user-attachments/assets/ec0196ff-c1aa-4a03-89b0-009f8a92ed2e)  
     **Figure 28.** Importing Merged Entity Classes into the Consolidated Project
 5. Repeat the same process for **Relationship Types**, **Image Metadata Schemas**, and **Folder Metadata Schemas**.
 6. Click **Knowledge Graph** in the left sidebar to view the integrated knowledge graph across the combined projects.  
-    ![07_exploring-data-in-knowledge-graph_fig29](update-images/07_exploring-data-in-knowledge-graph_fig29.png)  
-    Figure 29. Viewing the Integrated Knowledge Graph in the Consolidated Project
+    ![07_exploring-data-in-knowledge-graph_fig29](https://github.com/user-attachments/assets/26628e56-ae72-4307-8781-8a2d5821eb2b)  
+    **Figure 29.** Viewing the Integrated Knowledge Graph in the Consolidated Project
 7. You can continue annotating images and creating relationships in the consolidated project using the merged data model.
 
 
