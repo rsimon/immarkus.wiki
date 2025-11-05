@@ -98,4 +98,4 @@ For IIIF manifests, which are stored locally as JSON files, simply copy the rele
 
 >See [Importing an Entity Class Model](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#importing-an-entity-class-model) and [Importing Data Models for Metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata#importing-data-models-for-metadata) for detailed instructions.
 
->For more information on combining data models, refer to [Merging Data Models]().
+>For more information on combining data models, refer to [Merging Data Models from Different Projects](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#merging-data-models-from-different-projects).
