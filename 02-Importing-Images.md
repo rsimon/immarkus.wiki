@@ -17,6 +17,11 @@ If you have already used IMMARKUS, the folder with which you last worked will be
 
 4. You will see a popup window asking "Let site edit files?" Click **Edit files** to allow IMMARKUS to edit the files in the selected folder. 
 
+>If IMMARKUS shows a blank screen when opening images, hardware acceleration is likely disabled in your browser.  
+>To enable hardware acceleration:  
+>On **Chrome**: Go to ⋮ > Settings > System → Toggle on "Use hardware acceleration when available", then click "Relaunch" to restart Chrome.  
+>On **Edge**: Go to ··· > Settings > System and performance → Click "System". Toggle on "Use graphics acceleration when available", then restart the browser.  
+
 ## Working with IIIF Sources
 
 IMMARKUS supports importing from [IIIF (International Image Interoperability Framework)](https://iiif.io/get-started/how-iiif-works/) Presentation Manifests, allowing you to bring images (whether organized in a folder structure or as individual canvases) and their associated metadata from IIIF-compliant collections directly into your workspace. Working with IIIF resources provides several key advantages:
