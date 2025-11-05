@@ -185,9 +185,7 @@ Click **Export Search Result** to export the results of your search to an .XLSX 
 **Figure 24** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
 
 # Combing Projects to Show Integrated Knowledge Graph
-You can combine multiple IMMARKUS projects to create a unified knowledge graph that connects related content across projects. If you have projects with overlapping or complementary materials, merging them allows you to visualize shared entities within a single, integrated graph view.
-
-If entity classes overlap between projects, select one to retain or edit your data model JSON file to unify these classes as needed.
+You can merge multiple IMMARKUS projects to create a unified knowledge graph that connects related content. This makes it easier to explore relationships among overlapping or complementary materials within a single, integrated view. If entity classes overlap between projects, you can choose which one to retain or adjust your data model JSON file to unify them as needed.
 
 For example, as shown in **Figure 25**, combining city maps from gazetteers and site images from archaeological reports allows you to compare how the same infrastructure (e.g., the Yangzhou city wall) and its components (e.g., moat, watergate, barbican) are represented across different sources. 
 
