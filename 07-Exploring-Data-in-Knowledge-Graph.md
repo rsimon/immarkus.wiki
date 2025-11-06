@@ -184,13 +184,13 @@ Click **Export Search Result** to export the results of your search to an .XLSX 
 ![07_exploring-data-in-knowledge-graph_fig20](https://github.com/user-attachments/assets/bf7c792c-f0e6-4431-ae8d-6ad392da59c2)  
 **Figure 24** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
 
-# Combing Projects to Show Integrated Knowledge Graph
+# Combining Projects to Integrate them into a Single Knowledge Graph
 You can merge multiple IMMARKUS projects to create a unified knowledge graph that connects related content. This makes it easier to explore relationships among overlapping or complementary materials within a single, integrated view. If entity classes overlap between projects, you can choose which one to retain or adjust your data model JSON file to unify them as needed.
 
-For example, as shown in **Figure 25**, combining city maps from gazetteers and site images from archaeological reports allows you to compare how the same infrastructure (e.g., the Yangzhou city wall) and its components (e.g., moat, watergate, barbican) are represented across different sources. 
+For example, as shown in **Figure 25**, combining city maps from gazetteers and site images from archaeological reports allows for a comparative analysis of how the same infrastructure (e.g., the Yangzhou city wall) and its components (e.g., moat, watergate, barbican) are represented across different sources. 
 
 ![07_exploring-data-in-knowledge-graph_fig25](https://github.com/user-attachments/assets/2bfff79b-2e98-4c95-bd2d-5513f3c0cad7)  
-**Figure 25.** Navigating Representations of the Barbican of the Yangzhou City Wall in Gazetteer City Map (Outlined in Blue) and Archaeological Site Image (Outlined in Yellow) within the Integrated Knowledge Graph
+**Figure 25.** Navigating Representations of the Barbican of the Yangzhou City Wall in a Gazetteer City Map (Outlined in Blue) and an Archaeological Site Image (Outlined in Yellow) in an Integrated Knowledge Graph
 
 ## Merging Data Models from Different Projects
 
