@@ -218,7 +218,7 @@ To merge data models from different projects:
 8. Click **Export** in the left sidebar and select **Data Model** to export the merged models.
 
 
-## Importing Merged Data Model into a Consolidated Project
+## Importing a Merged Data Model into a Consolidated Project
 1. Combine the image folders from different projects into a new consolidated project folder. (For details, see [Merging Folders into a Consolidated Project](https://github.com/rsimon/immarkus/wiki/02-Importing-Images#merging-folders-into-a-consolidated-project))
 2. Open the consolidated folder in IMMARKUS.
 3. Click **Data Model** in the left sidebar.
