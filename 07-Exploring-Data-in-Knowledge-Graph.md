@@ -228,9 +228,11 @@ To merge data models from different projects:
     **Figure 28.** Importing Merged Entity Classes into the Consolidated Project
 
 5. Repeat the same process for **Relationship Types**, **Image Metadata Schemas**, and **Folder Metadata Schemas**.
-6. Click **Knowledge Graph** in the left sidebar to view the integrated knowledge graph across the combined projects.  
+6. Click **Knowledge Graph** in the left sidebar to view the integrated knowledge graph across the combined projects. 
+ 
     ![07_exploring-data-in-knowledge-graph_fig29](https://github.com/user-attachments/assets/26628e56-ae72-4307-8781-8a2d5821eb2b)  
     **Figure 29.** Viewing the Integrated Knowledge Graph in the Consolidated Project
+
 7. You can continue annotating images and creating relationships in the consolidated project using the merged data model.
 
 
