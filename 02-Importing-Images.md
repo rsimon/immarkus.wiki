@@ -20,7 +20,7 @@ If you have already used IMMARKUS, the folder with which you last worked will be
 >If IMMARKUS shows a blank screen when opening images, hardware acceleration is likely disabled in your browser.  
 >To enable hardware acceleration:  
 >On **Chrome**: Go to ⋮ > Settings > System → Toggle on "Use hardware acceleration when available," then click "Relaunch" to restart Chrome.  
->On **Edge**: Go to ··· > Settings > System and performance → Click "System". Toggle on "Use graphics acceleration when available," then restart the browser.  
+>On **Edge**: Go to ··· > Settings > System and performance → Click "System." Toggle on "Use graphics acceleration when available," then restart the browser.  
 
 ## Working with IIIF Sources
 
