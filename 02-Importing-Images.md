@@ -17,6 +17,8 @@ If you have already used IMMARKUS, the folder with which you last worked will be
 
 4. You will see a popup window asking "Let site edit files?" Click **Edit files** to allow IMMARKUS to edit the files in the selected folder. 
 
+>If images in IMMARKUS load slowly or fail to appear, your browser cache is likely full. Try clearing it by pressing `Ctrl + Shift + Delete` (Windows) or `Cmd + Shift + Delete` (Mac), then selecting clear "Cached images and files". After clearing the cache, restart your browser and reload IMMARKUS.
+
 >If IMMARKUS shows a blank screen when opening images, hardware acceleration is likely disabled in your browser.  
 >To enable hardware acceleration:  
 >On **Chrome**: Go to ⋮ > Settings > System → Toggle on "Use hardware acceleration when available," then click "Relaunch" to restart Chrome.  
