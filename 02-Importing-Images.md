@@ -1,5 +1,7 @@
 IMMARKUS uses a browser's cache and works best with **Chrome** or **Edge** on the desktop. You can also access and work with IMMARKUS on these browsers on newer mobile devices.
 
+>If images in IMMARKUS load slowly or fail to appear, your browser cache is likely full. Try clearing it by pressing `Ctrl + Shift + Delete` (Windows) or `Cmd + Shift + Delete` (Mac), then selecting clear "Cached images and files". After clearing the cache, restart your browser and reload IMMARKUS.
+
 1. To start working with images in IMMARKUS, create or locate a folder with JPEG or PNG files on your computer. If you prefer to work with IIIF images, select or create a folder within which to import IIIF Manifests.
 
     **NOTE:** IMMARKUS stores data directly on your device. We recommend that you work with a copy of your work folder, and make regular backups of your files to avoid the loss of data.
@@ -16,8 +18,6 @@ IMMARKUS uses a browser's cache and works best with **Chrome** or **Edge** on th
 If you have already used IMMARKUS, the folder with which you last worked will be displayed next to **Open New Folder** (in **Figure 1** above, the folder "prefectural maps") 
 
 4. You will see a popup window asking "Let site edit files?" Click **Edit files** to allow IMMARKUS to edit the files in the selected folder. 
-
->If images in IMMARKUS load slowly or fail to appear, your browser cache is likely full. Try clearing it by pressing `Ctrl + Shift + Delete` (Windows) or `Cmd + Shift + Delete` (Mac), then selecting clear "Cached images and files". After clearing the cache, restart your browser and reload IMMARKUS.
 
 >If IMMARKUS shows a blank screen when opening images, hardware acceleration is likely disabled in your browser.  
 >To enable hardware acceleration:  
