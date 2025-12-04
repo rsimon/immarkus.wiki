@@ -410,7 +410,7 @@ You can filter the list based on **Entity Classes** or **Relationship Types**.
 ![05-fig39-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
 **Figure 39.** Navigating All Annotations and Relations in the **List** View
 
-You can filter to show only annotation cards without an entity, then select all and batch-tag them with a same entity class. For more information, see [Batch-tagging Entities of the Same Class](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#batch-tagging-entities-of-the-same-class)
+You can filter to show only annotation cards without an entity, then select all and batch-tag them with a same entity class. For more information, see [Batch-tagging Entities of the Same Class](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#batch-tagging-entities-of-the-same-class).
 
 Alternatively, you can select or deselect multiple annotation cards individually by holding `⊞ Win` (or `Cmd` on Mac) while clicking each card.
 
