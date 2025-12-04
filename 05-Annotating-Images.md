@@ -410,17 +410,24 @@ You can filter the list based on **Entity Classes** or **Relationship Types**.
 ![05-fig39-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
 **Figure 39.** Navigating All Annotations and Relations in the **List** View
 
+You can filter to show only annotation cards without an entity, then select all and batch-tag them with a same entity class. For more information, see [Batch-tagging Entities of the Same Class](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#batch-tagging-entities-of-the-same-class)
+
+Alternatively, you can select or deselect multiple annotation cards individually by holding `Ctrl` (or `Cmd` on Mac) while clicking each card.
+
+![05-fig40-new](update-images/05_fig40_new.gif)  
+**Figure 40.** Selecting All Annotation Cards without an Entity for Batch-Tagging
+
 You can sort the annotation cards by ascending and descending chronological order of their creation and the alphabetical order of entity names, or you can customize the order by dragging the cards. 
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
-![05-fig40-new](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
-**Figure 40.** Dragging Annotation Cards in the **List** View to Change the Order
+![05-fig1](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
+**Figure 41.** Dragging Annotation Cards in the **List** View to Change the Order
 
 You can click the source or target thumbnail in the **List** view to locate the annotation in the image.
 
-![05_annotating-images_fig41](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
-**Figure 41.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
+![05_annotating-images_fig42](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
+**Figure 42.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
 
@@ -430,20 +437,20 @@ You can view or edit an existing annotation by clicking the drawn shape in the i
 
 To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 39**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as for [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
 
-![05_annotating-images_fig42](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
-**Figure 42.** Navigating an Annotation in Selection View
+![05_annotating-images_fig43](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
+**Figure 43.** Navigating an Annotation in Selection View
 
 ## Editing in List View
 
 In the **List** view of the right panel, you can click the `✏️` pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
-![05_annotating-images_fig43](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
-**Figure 43.** Modifying an Annotation in **Annotation Mode**
+![05_annotating-images_fig44](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
+**Figure 44.** Modifying an Annotation in **Annotation Mode**
 
 For annotated entities connected by relationships, you can click the `✏️` pencil icon to modify the relationship type or delete it.
 
-![05_annotating-images_fig44](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
-**Figure 44.** Modifying a Relationship in **Annotation Mode**
+![05_annotating-images_fig45](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
+**Figure 45.** Modifying a Relationship in **Annotation Mode**
 
 [ ⤴️ Back to Top](#top)
 
