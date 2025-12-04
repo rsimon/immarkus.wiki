@@ -414,7 +414,7 @@ You can filter to show only annotation cards without an entity, then select all 
 
 Alternatively, you can select or deselect multiple annotation cards individually by holding `Ctrl` (or `Cmd` on Mac) while clicking each card.
 
-![05-fig40-new](https://github.com/user-attachments/assets/5d1fa17e-804d-4c08-b745-c6c0b48efc0a)  
+![05-fig40-new](https://github.com/user-attachments/assets/dca580f0-9bb2-43cf-bda9-4b219dbdc34d)  
 **Figure 40.** Selecting All Annotation Cards without an Entity for Batch-Tagging
 
 You can sort the annotation cards by ascending and descending chronological order of their creation and the alphabetical order of entity names, or you can customize the order by dragging the cards. 
