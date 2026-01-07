@@ -19,7 +19,8 @@ If you have already used IMMARKUS, the folder with which you last worked will be
 
 >If images in IMMARKUS load slowly or fail to appear, your browser cache is likely full. Clearing the cache often resolves this issue.  
 >To clear your browser cache:  
->Open the **three-dot menu** (top right) > **Settings** > **Privacy and security** > Click **Clear browsing data** > Select **Cached images and files** > Click **Clear data**, then restart your browser and reload IMMARKUS
+>On **Chrome**: Go to **⋮** > **Settings** > **Privacy and security** > **Delete browsing data** → Select **Cached images and files** > Click **Clear data** , then restart the browser.   
+>On **Edge**: Go to **···** > **Settings** > **Privacy and security** > **Clear browsing data** > **Choose what to clear** → Select **Cached images and files** > Click **Clear now**, then restart the browser. 
 
 >If IMMARKUS shows a blank screen when opening images, hardware acceleration is likely disabled in your browser.  
 >To enable hardware acceleration:  
