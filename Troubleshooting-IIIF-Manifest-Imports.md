@@ -65,7 +65,7 @@ __What you can do:__
   - Some viewers (such as Theseus) require CORS access to image files
   - Other viewers (such as Mirador) are less restrictive
 
-  If images load in one viewer but fail in another, the collection's image server may not be configured to allow the deeper level of access required by IMMARKUS' more advanced features, including Smart Scissors and Auto Select.
+  If images load in one viewer but fail in another, the collection's image server may not be configured to allow the deeper level of access required by some viewers, including IMMARKUS (which relies on it for advanced features like Smart Scissors and Auto Select).
 
 - __Contact the collection administrators:__ If you suspect firewall or CORS restrictions, contact the collection administrators and provide: 
   - The exact manifest URL
