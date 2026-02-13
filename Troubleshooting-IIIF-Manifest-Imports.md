@@ -47,15 +47,31 @@ __What you can do:__
 
 ### 3. Manifest Imports Correctly But Images Are Not Loading
 
-Sometimes IMMARKUS imports the manifest successfully, but images appear broken in the overview, and the annotation view fails to load. (Note that some image servers respond slowly, and images from certain collections may take longer to display!)
+In some cases, IMMARKUS imports the manifest successfully, but images appear broken in the overview, and the annotation view fails to load. Occasionally, the manifest and thumbnails display correctly, but the annotation view remains empty.
+
+_Please note that some image servers respond slowly. Images from certain collections may simply take longer to display._
 
 __What you can do:__
 
 - __Test in other viewers:__ Open the manifest in [Universal Viewer](https://universalviewer.io/) or [Theseus](https://theseusviewer.org/) and check if the images load there.
+  - If the images fail to load in all viewers, the issue is most likely on the collection server.
+  - If the images load in some viewers but not others, this may indicate a server configuration issue (see below).
 
-- __Try a different network:__ Missing images may indicate firewall restrictions. If possible, connect through a different network (like your mobile data) to determine if your current network is blocked by the collection server's security measures. 
+- __Try a different network:__ Missing images can be caused by firewall or IP-based restrictions. If possible, connect through a different network (like your mobile data) to determine if your current network is blocked by the collection server's security measures. 
 
-- __Contact the collection:__ If you appear to be blocked, reach out to the collection administrators with the exact URL you're trying to access.  To facilitate unblocking, provide your IP address (which you can find out with services like [whatismyipaddress.com](https://whatismyipaddress.com/)).
+- __Check for CORS-related restrictions:__ Some collections allow access to the manifest file but limit access to the image files themselves. This is usually related to a server setting called CORS (Cross-Origin Resource Sharing - cf. Section 1.)
+
+  Different IIIF viewers handle this differently:
+  - Some viewers (such as Theseus) require CORS access to image files
+  - Other viewers (such as Mirador) are less restrictive
+
+If manifests work in one viewer but images fail in another, the collection's image server may not be configured to allow the deeper type of access required by IMMARKUS more advanced features, including Smart Scissors and Auto Select.
+
+- __Contact the collection administrators:__ If you suspect firewall or CORS restrictions, contact the collection administrators and provide: 
+  - The exact manifest URL
+  - Your IP address (which you can find out with services like [whatismyipaddress.com](https://whatismyipaddress.com/)).
+
+Explain that the manifest loads, but image access from external tools appears restricted. Referring them to the [IIIF implementation guide](https://iiif.io/guides/guide_for_implementers/#other-considerations) may help resolve the issue.
 
 ### 4. Error: "Invalid URL: web page"
 
