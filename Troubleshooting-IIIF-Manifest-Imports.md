@@ -59,13 +59,13 @@ __What you can do:__
 
 - __Try a different network:__ Missing images can be caused by firewall or IP-based restrictions. If possible, connect through a different network (like your mobile data) to determine if your current network is blocked by the collection server's security measures. 
 
-- __Check for CORS-related restrictions:__ Some collections allow access to the manifest file but limit access to the image files themselves. This is usually related to a server setting called CORS (Cross-Origin Resource Sharing - cf. Section 1.)
+- __Check for CORS-related restrictions:__ Some collections allow access to the manifest file but limit access to the image files themselves. This is usually related to a server setting called CORS (Cross-Origin Resource Sharing; cf. Section 1.)
 
   Different IIIF viewers handle this differently:
   - Some viewers (such as Theseus) require CORS access to image files
   - Other viewers (such as Mirador) are less restrictive
 
-If manifests work in one viewer but images fail in another, the collection's image server may not be configured to allow the deeper type of access required by IMMARKUS more advanced features, including Smart Scissors and Auto Select.
+If manifests work in one viewer but images fail in another, the collection's image server may not be configured to allow the deeper level of access required by IMMARKUS' more advanced features, including Smart Scissors and Auto Select.
 
 - __Contact the collection administrators:__ If you suspect firewall or CORS restrictions, contact the collection administrators and provide: 
   - The exact manifest URL
