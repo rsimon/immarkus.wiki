@@ -47,7 +47,7 @@ __What you can do:__
 
 ### 3. Manifest Imports Correctly But Images Are Not Loading
 
-In some cases, IMMARKUS imports the manifest successfully, but images appear broken in the overview, and the annotation view fails to load. Occasionally, the manifest and thumbnails display correctly, but the annotation view remains empty.
+In some cases, IMMARKUS imports the manifest successfully, but images appear broken in the overview, and the annotation view fails to load. Occasionally, the manifest and overview displays correctly, but the annotation view remains empty.
 
 _Please note that some image servers respond slowly. Images from certain collections may simply take longer to display._
 
