@@ -31,4 +31,5 @@ Working with [IIIF](https://iiif.io/get-started/why-iiif/#:~:text=IIIF%20is%20a%
 > 1. Place that identifier into the following URL structure: `https://iiif.archive.org/iiif/id/manifest.json`. \
 > Our example becomes: `https://iiif.archive.org/iiif/b29000427_0001/manifest.json`.
 
-
+* [Digitizing Vietnam: Digital Collections] (https://www.digitizingvietnam.com/en/online-resources/digital-collections)
+> For valid IIIF manifests see the mirror site set up by Kiyonori Nagasaki: [VNPF-SAT] (https://dzkimgs.l.u-tokyo.ac.jp/omekas/s/sat-iiif/item/1538)
