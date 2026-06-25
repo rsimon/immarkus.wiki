@@ -11,13 +11,14 @@ IMMARKUS supports importing IIIF manifests, enabling users to access and annotat
 
 ## Multi-Window Zoomable Image Annotation
 
-IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. Similar to multi-image viewers like [Mirador](https://projectmirador.org/), IMMARKUS provides a multi-window environment for annotating multiple images side by side.
+IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. The multi-window workspace allows you to open a collection of images to annotate and compare them side-by-side. You can also bookmark your custom workspace images and retrieve them later, ensuring a seamless continuation of your work.
 
 
-![01_overview_fig2](https://github.com/user-attachments/assets/8c071f16-3067-4b34-8a89-bc91bf93e2f6)  
+![01_overview_fig2](update-images/01_new_fig2.png)  
 **Figure 2.** Multi-Window Zoomable Image Annotation in IMMARKUS
 
-* Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously)
+* Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously) and [Bookmarking Workspace Layouts](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#bookmarking-workspace-layouts)
+
 
 ## AI-Powered Smart Selection and Auto Transcription
 
@@ -35,13 +36,21 @@ For text in images, you can choose from commercial or open AI models, or add you
 
 * Read more about [Smart Tools](05-Annotating-Images#smart-tools)
 
+## Visual Search for Similar Elements Within and Across Images
+
+IMMARKUS features an example-based visual search to help you detect similar elements across other images in your working folder. After a one-time local indexing of your images, you can use an existing annotation as a reference to automatically identify visually comparable regions throughout your current collection.
+
+![01_overview_fig5](update-images/01_new_fig5.png)
+**Figure 5.** Visual Search for Similar Pagoda Shapes in IMMARKUS 
+
+* Read more about [Visual Search](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#visual-search)
 
 ## Copying Snippets to Your Clipboard
 
 IMMARKUS features clipboard copying of annotation snippets for easy reuse, sharing, and collaboration. You can choose to copy either the bounding box or the exact shape of an annotation.
 
 ![01_overview_fig5](https://github.com/user-attachments/assets/3f6a266f-068d-4e9f-a1b5-f2d11d4322ca)
-**Figure 5.** Copying Exact Shape Snippet Drawn in IMMARKUS to Local Application (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
+**Figure 6.** Copying Exact Shape Snippet Drawn in IMMARKUS to Local Application (Image: 清陳士倌聖帝明王善端錄（唐後周）　冊　唐太宗九。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw)
 
 * Read more about [Copying a Shape as an Image Snippet](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#copying-a-shape-as-an-image-snippet)
 
@@ -56,7 +65,7 @@ IMMARKUS includes a form-based editor for creating and managing personal data mo
 
 <img width="958" alt="Screenshot 2024-03-04 at 13 11 01" src="https://github.com/rsimon/immarkus/assets/160752064/b8d54fa9-53dc-414e-b291-d62f46b76a9b">
 
-**Figure 5.** Defining Entities in IMMARKUS
+**Figure 7.** Defining Entities in IMMARKUS
 
 
 * Read more about [Designing a Data Model](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model)
@@ -77,7 +86,7 @@ IMMARKUS offers a range of data types that you can use to capture properties of 
 
 <img width="978" alt="Screenshot 2024-03-04 at 11 45 01" src="https://github.com/user-attachments/assets/1b5845c2-4221-438d-938e-b32c7ada79e0">
 
-**Figure 6.** Defining Properties in IMMARKUS
+**Figure 8.** Defining Properties in IMMARKUS
 
 * Read more about [Property Options](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options)
 
@@ -86,14 +95,23 @@ IMMARKUS offers a range of data types that you can use to capture properties of 
 With IMMARKUS you can add relationships between annotated entities. You have the option to create directed or undirected relations and set constraints on the source and target entities.
 
 ![01_overview_fig7](https://github.com/user-attachments/assets/23f543ec-f5ab-4a06-aace-78abfba620ec)  
-**Figure 7.** Creating a Relation between Two Entities in IMMARKUS
+**Figure 9.** Creating a Relation between Two Entities in IMMARKUS
 
 * Read more about [Adding Relationships between Entities](05-Annotating-Images#adding-relationships-between-entities)
 
 ## Knowledge Graph Visualization
+
 IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relationships between image corpus folders, images, entities, and annotations.
 
 ![01_overview_fig8](https://github.com/user-attachments/assets/a64d87a5-0608-4d59-b22a-8af39e25074d)  
-**Figure 8.** Navigating Annotations in Knowledge Graph Mode in IMMARKUS
+**Figure 10.** Navigating Annotations in Knowledge Graph Mode in IMMARKUS
 
 * Read more about [Exploring Data in Knowledge Graph](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph)
+
+## Multilanguage UI
+
+IMMARKUS supports multiple languages for its user interface. You can switch between languages (English, 日本語) from the launching page or the settings menu, making it accessible to a wider range of users.
+
+![01_overview_fig11](update-images/01_new_fig11.png)  
+**Figure 11.** Selecting Japanese as the Display Language in IMMARKUS
+
