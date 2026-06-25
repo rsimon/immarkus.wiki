@@ -102,12 +102,12 @@ You can use the **expand icon** (outlined in **Figure 14**) to open the menu for
 
 If the image is already in your workspace, it is marked with a green icon (circled in **Figure 14**).
 
-![07-fig14](update-images/07_new_fig14.png)   
+![07-fig14](https://github.com/user-attachments/assets/cf21daa4-2b26-46b4-9054-683b56905f05)  
 **Figure 14.** Clicking on an Individual Entity Class to Select it
 
 You can hover over a snippet to see an enlarged view of the annotation.
 
-![07-fig15](update-images/07_new_fig15.png)   
+![07-fig15](https://github.com/user-attachments/assets/f2b49938-9c87-40c7-9009-a64c8c8a6df1)  
 **Figure 15.** Hovering over an Annotation Snippet to See an Enlarged View
 
 ## Image Nodes 
@@ -118,7 +118,7 @@ You can use the **expand icon** (outlined in **Figure 16**) to open the menu for
 
 If the image is already in your workspace, it is marked with a green icon (circled in **Figure 16**).
 
-![07-fig16](update-images/07_new_fig16.png)  
+![07-fig16](https://github.com/user-attachments/assets/d3c6fcd8-98dc-40d0-a4be-c91f1ecb44d9)  
 **Figure 16.** Clicking on an Individual Image Node in the Knowledge Graph to Select it  
 
 To view and modify image metadata in the **Knowledge Graph** view, select an image node and click on the **Metadata** button (outlined in blue).  From here you can also select a predefined schema and fill out image metadata (**Figure 17**). 
@@ -188,7 +188,7 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 
 You can fetch the results of your graph search to your workspace. Click **Open in workspace** at the right bottom of the graph search window to open the images from your search results to your workspace. 
 
-![07-fig23](update-images/07_new_fig23.gif)  
+![07-fig23](https://github.com/user-attachments/assets/9f7bde47-dde2-4e13-9fa5-f6d2602dac47)  
 **Figure 23** Fetching Graph Search Result to Workspace
 
 ## Exporting Graph Search Result
