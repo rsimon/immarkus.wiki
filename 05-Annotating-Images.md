@@ -202,7 +202,7 @@ After indexing your images with a selected segmentation model, you can use an ex
 
 6. Select one or multiple search results and click **Import...Annotations**. The imported annotations inherit the entity class and properties of the example annotation, which you can edit afterwards as needed.
 
-![05_fig16_new](update-images/05_new_fig16.gif)  
+![05_fig16_new](https://github.com/user-attachments/assets/ec457f87-6c50-44f1-9c4a-382dcff35b20)  
 **Figure 16.** Importing 3 Visual Search Results into a Workspace Image as New Annotations
 
 **To inspect indexed patches:**
