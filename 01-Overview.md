@@ -14,7 +14,7 @@ IMMARKUS supports importing IIIF manifests, enabling users to access and annotat
 IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. The multi-window workspace allows you to open a collection of images to annotate and compare them side-by-side. You can also bookmark your custom workspace images and retrieve them later, ensuring a seamless continuation of your work.
 
 
-![01_overview_fig2](update-images/01_new_fig2.png)  
+![01_overview_fig2](https://github.com/user-attachments/assets/a119d425-db2f-4576-932e-d32a59fbbbf1)
 **Figure 2.** Multi-Window Zoomable Image Annotation in IMMARKUS
 
 * Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously) and [Bookmarking Workspace Layouts](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#bookmarking-workspace-layouts)
@@ -40,7 +40,7 @@ For text in images, you can choose from commercial or open AI models, or add you
 
 IMMARKUS features an example-based visual search to help you detect similar elements across other images in your working folder. After a one-time local indexing of your images, you can use an existing annotation as a reference to automatically identify visually comparable regions throughout your current collection.
 
-![01_overview_fig5](update-images/01_new_fig5.png)
+![01_overview_fig5](https://github.com/user-attachments/assets/b140b065-c266-4343-8ffd-09eab728303f)
 **Figure 5.** Visual Search for Similar Pagoda Shapes in IMMARKUS 
 
 * Read more about [Visual Search](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#visual-search)
@@ -112,6 +112,6 @@ IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relat
 
 IMMARKUS supports multiple languages for its user interface. You can switch between languages (English, 日本語) from the launching page or the settings menu, making it accessible to a wider range of users.
 
-![01_overview_fig11](update-images/01_new_fig11.png)  
+![01_overview_fig11](https://github.com/user-attachments/assets/1e38f2ac-7c16-4692-8a90-487de05fbec0)  
 **Figure 11.** Selecting Japanese as the Display Language in IMMARKUS
 
