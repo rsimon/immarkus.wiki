@@ -20,8 +20,7 @@ The following functionalities are available in the annotation mode (numbers corr
 14. List your annotations
 15. Add or edit [individual image metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata)
 
-
-![05_annotating-images_fig1](update-images/05_new_fig1.png)  
+![05_annotating-images_fig1](https://github.com/user-attachments/assets/f809ba5e-e4ed-4288-b140-ccaacf083f10)  
 **Figure 1.** Workspace in Annotation Mode
 
 
@@ -180,10 +179,10 @@ After indexing your images with a selected segmentation model, you can use an ex
 2. Select **Visual Search**
 3. Click Start indexing … images (images in your corpus are automatically detected and indexed; required only once per corpus per device; indexing runs directly in your browser and does not upload your images to external services)
 
-![05_fig13_new](update-images/05_new_fig13.png)  
+![05_fig13_new](https://github.com/user-attachments/assets/fae7de30-ad25-4c59-a387-99edec333360)  
 **Figure 13.** Indexing Images for Visual Search in Settings
 
-![05_fig14_new](update-images/05_new_fig14.png)  
+![05_fig14_new](https://github.com/user-attachments/assets/3a0563f9-8cce-4de2-8c65-41620dba341b)  
 **Figure 14.** Successful Indexing of Images for Visual Search in Settings
 
 4. You can choose from the following segmentation models for indexing in **Advanced Options**:
@@ -198,7 +197,7 @@ After indexing your images with a selected segmentation model, you can use an ex
 4. Click **Search Inside mages** 
 5. Choose the search scope: **Currently Open Images** to search within workspace images, or **All Images** to search across the entire working folder. The similarity score is shown at the bottom left of each result. You can click a search result to view it in the image.
 
-![05_fig15_new](update-images/05_new_fig15.gif)  
+![05_fig15_new](https://github.com/user-attachments/assets/a1330a91-a305-4dfd-b073-1470cad294bf)  
 **Figure 15.** Selecting an Annotated Shape and Searching for Similar Elements in Workspace and Working Folder Images
 
 6. Select one or multiple search results and click **Import...Annotations**. The imported annotations inherit the entity class and properties of the example annotation, which you can edit afterwards as needed.
@@ -213,7 +212,7 @@ After indexing your images with a selected segmentation model, you can use an ex
 3. Click **Inspect Indexed Patches** to view the indexed patches of the image. You can click on a patch in the image and import it as an annotation shape.
 4. Go to the **Annotation Mode** to select the imported patch and add a tag or note to it.
 
-![05_fig17_new](update-images/05_new_fig17.png)  
+![05_fig17_new](https://github.com/user-attachments/assets/0238c8ff-4384-41ec-869b-bdf81616d989)  
 **Figure 17.** Inspecting Indexed Patches in an Image
 
 ## Merging or Subtracting Shapes
@@ -251,7 +250,7 @@ You can duplicate an existing annotation to reuse its entity class, properties o
 3. Click **Duplicate this annotation** icon at the bottom of the annotation card.
 4. The duplicated annotation will appear in the list and on the image. You can then move or edit its shape, entity class, or properties as needed.
 
-![05_annotating-images_fig2_new](update-images/05_new_fig19.png)  
+![05_annotating-images_fig20_new](https://github.com/user-attachments/assets/75241ddf-32f0-45bd-8f43-67725337024b)  
     **Figure 20.** Duplicating an Inscription Region of a Stele Rubbing to Reuse the Drawn Shape for a New Annotation
 
 ## Copying a Shape as an Image Snippet
@@ -434,7 +433,7 @@ You can annotate multiple images side by side.
 3. Click a thumbnail to add the image to the current workspace.
 4. You can drag and drop windows to move them around and change their layout.
 
-![05_annotating-images_fig41](update-images/05_new_fig40.png)    
+![05_annotating-images_fig41](https://github.com/user-attachments/assets/d877c9b1-f185-48d7-a819-35ff7f27d362)    
 **Figure 41.** Adding an Image to the Current Workspace for Simultaneous Annotation
 
 You can also send image(s) to workspace from the **Image Gallery**.
@@ -444,7 +443,7 @@ You can also send image(s) to workspace from the **Image Gallery**.
 1. Click the three dots in the lower right corner to open the image options.
 2. Select **Add to Workspace**. The image will be added to the current workspace.
 
-![05_annotating-images_fig42](update-images/05_new_fig41.png)    
+![05_annotating-images_fig42](https://github.com/user-attachments/assets/4ff03a3a-cb4e-4eee-9024-dd37898bfb1b)    
 **Figure 42.** Adding an Image to the Current Workspace from the Image Gallery
 
 # Bookmarking Image Groups in Workspace
@@ -457,7 +456,7 @@ You can bookmark a group of images in your workspace and quickly return to it la
 4. TTo reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
 5. Unbookmarked image groups are cleared from the workspace when you open a new image or refresh the page. Bookmarked groups remain until you remove them.
 
-![05_annotating-images_fig43](update-images/05_new_fig43.gif)    
+![05_annotating-images_fig43](https://github.com/user-attachments/assets/62761c95-c752-4dd4-a592-77b9f93ecd71)    
 **Figure 43.** Bookmarking Current Image Group in the Workspace
 
 
