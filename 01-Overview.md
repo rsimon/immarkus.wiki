@@ -17,7 +17,7 @@ IMMARKUS provides a zoomable view to support the annotation and analysis of regi
 ![01_overview_fig2](https://github.com/user-attachments/assets/a119d425-db2f-4576-932e-d32a59fbbbf1)
 **Figure 2.** Multi-Window Zoomable Image Annotation in IMMARKUS
 
-* Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously) and [Bookmarking Workspace Layouts](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#bookmarking-workspace-layouts)
+* Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously) and [Bookmarking Image Groups in Workspace](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#bookmarking-image-groups-in-workspace)
 
 
 ## AI-Powered Smart Selection and Auto Transcription
