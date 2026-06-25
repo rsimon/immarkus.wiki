@@ -315,7 +315,7 @@ The workflow for creating entities and properties follows the same steps as in [
 2. **Create Parent-Child Hierarchy**: To make your entity class a child of an existing class, type the parent class name in the **Parent Class** field (e.g. "obj_part").
 3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview (outlined in **Figure 27**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
 4. Optionally, add an **Entity Class Description** to explain its use.  
-5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 21**) to open the property editor (**Figure 22**).
+5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 27**) to open the property editor (**Figure 28**).
 
     ![05_annotating-images_fig27](https://github.com/user-attachments/assets/279737ff-2683-49ec-9131-befb110933c2)    
     **Figure 27.** Creating Entities and Properties
@@ -360,7 +360,7 @@ With the built-in color picker, you can easily select and save color values for 
 
 Using the External Authority property type allows you to associate an entity class with one or more external authority services. You can add multiple authorities per field, and multiple fields per entity class. 
 
-1. In the property editor, type a name for your property ("place ID" in **Figure 32**) and select the External Authority data type.
+1. In the property editor, type a name for your property ("place ID" in **Figure 33**) and select the External Authority data type.
 
     ![Screenshot (491)](https://github.com/rsimon/immarkus/assets/128056738/8b581e78-bb41-42d5-9664-ebae050103b4)  
     **Figure 33.** Available Options for External Authorities
@@ -428,7 +428,7 @@ You can annotate multiple images side by side.
 
 **To add an image to the current workspace in Annotation Mode:**
 
-1. Click **Add Image** (outlined in **Figure 40**) and select the image you want to annotate together. You can search by image title or choose an image from the dropdown list.
+1. Click **Add Image** (outlined in **Figure 41**) and select the image you want to annotate together. You can search by image title or choose an image from the dropdown list.
 2. Hover over a thumbnail in the dropdown list to view an enlarged preview.
 3. Click a thumbnail to add the image to the current workspace.
 4. You can drag and drop windows to move them around and change their layout.
@@ -467,7 +467,7 @@ You can compare multiple annotations directly in annotation mode to review their
 
 1. Select the first shape you want to compare.
 2. Hold `ctrl` or `shift`（`cmd` on Mac）and select the additional shape(s) for comparison.
-3. Click **Compare** (outlined in **Figure 36**) in the right panel. 
+3. Click **Compare** (outlined in **Figure 44**) in the right panel. 
 4. The selected annotations will appear in a side-by-side comparison view, where you can examine their tags and notes in parallel.
 5. You can edit, add, or update tags and notes directly within the comparison interface, then click **Save** to apply your changes.
 * You can also compare annotations across different images.
