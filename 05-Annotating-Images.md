@@ -177,7 +177,7 @@ After indexing your images with a selected segmentation model, you can use an ex
 **To index your images:**
 1. Click **Settings** in the menu bar
 2. Select **Visual Search**
-3. Click Start indexing … images (images in your corpus are automatically detected and indexed; required only once per corpus per device; indexing runs directly in your browser and does not upload your images to external services)
+3. Click **Start indexing … images** (images in your corpus are automatically detected and indexed; required only once per corpus per device; indexing runs directly in your browser and does not upload your images to external services)
 
 ![05_fig13_new](https://github.com/user-attachments/assets/fae7de30-ad25-4c59-a387-99edec333360)  
 **Figure 13.** Indexing Images for Visual Search in Settings
