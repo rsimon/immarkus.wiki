@@ -25,7 +25,7 @@ In the Image Gallery, you can choose how to display your images and subfolders:
 You can switch between Grid and Table view using the **Grid/Table** menu in the toolbar (outlined in blue in **Figure 2**).
 
 ![03_the-interface_fig2](https://github.com/user-attachments/assets/97833974-abe7-42ed-ad51-f0cd098ccae1)
-**Figure 2.** Switching to Table View in the Image Gallery to show images and subfolders in a list with details 
+**Figure 2.** Switching to Table View in the Image Gallery to Show Images and Subfolders in a List with Details 
 
 ## Adjusting Manifest Order
 
