@@ -44,7 +44,7 @@ In the Image Gallery, you can click **Hide Unannotated** to display only images 
 ## Viewing IIIF Folders in External Viewers
 If you work with IIIF images, IMMARKUS also gives you the flexibility to switch to other viewers. The **Other IIIF Viewers** menu in the toolbar (outlined in blue in **Figure 5**) allows you to open the same manifest in external IIIF-compatible viewers including [Clover](https://samvera-labs.github.io/clover-iiif/), [Glycerine](https://glycerine.io/), [liiive.now](https://liiive.now/), [Mirador](https://projectmirador.org/), [Theseus Viewer](https://theseusviewer.org/), or [Universal Viewer](https://universalviewer.io/). You can also copy the manifest URL to import it into other services. This is helpful when you need to validate a manifest, compare features across different viewers, or collaborate in real time with others using a shared viewer.
 
-You can also copy the manifest URL using the **Copy Manifest URL option** at the bottom of the menu for use in other services or to retrieve its location.
+You can also copy the manifest URL using the **Copy Manifest URL** option at the bottom of the menu to use in other services or share the URL.
 
 ![03_the-interface_fig5](https://github.com/user-attachments/assets/e6314448-4613-4219-bc72-7860914b3bb9) 
 **Figure 5.** Opening a IIIF manifest in external viewers using the **Other IIIF Viewers** menu
