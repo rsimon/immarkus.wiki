@@ -1,7 +1,7 @@
 After [uploading an image folder](https://github.com/rsimon/immarkus/wiki/02-Importing-Images), the IMMARKUS interface appears as an Image Gallery. The following options are available from the left menu bar:
 
 1.	**Images** is where all the subfolders are stored. Clicking on an image opens the [annotation mode](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images).
-2.	**Workspace** is where you manage the images you are currently annotating. Images can be opened directly from the Image Gallery, added from the Add Image toolbar, or sent here from the Knowledge Graph. Here, you can organize single or multiple images and easily adjust your window layouts.
+2.	**Workspace** is where you manage the images you are currently annotating. Images can be opened directly from the Image Gallery, added from the Add Image menu bar, or sent from the Knowledge Graph. Here, you can organize single or multiple images and easily adjust your window layouts.
 3.	**Knowledge Graph** allows you to [view and search](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph) your source images and annotations, to explore connections between them, to navigate to the desired content, and to export search results.
 4.	 **Data Model** is where you can create or edit a [data model](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model) for annotating images. You can also define a schema for [metadata](https://github.com/rsimon/immarkus/wiki/06-Working-with-Metadata).
 5.	**Export** is where you can [export all your data](https://github.com/rsimon/immarkus/wiki/08-Exporting-Data) in different formats. 
