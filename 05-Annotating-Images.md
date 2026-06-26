@@ -175,9 +175,9 @@ Automatically transcribe text from an image or a selected region. The transcribe
 After indexing your images with a selected segmentation model, you can use an existing annotation to find similar elements within the same image or across other images in the current workspace or working folder. You can import visual search results as new annotations. You can also inspect indexed patches and annotate them directly.
 
 **To index your images:**
-1. Click **Settings** in the menu bar
-2. Select **Visual Search**
-3. Click **Start indexing … images** (images in your corpus are automatically detected and indexed; required only once per corpus per device; indexing runs directly in your browser and does not upload your images to external services)
+1. Click **Settings** in the menu bar.
+2. Select **Visual Search**.
+3. Click **Start indexing … images**. The indexing runs directly in your browser and does not upload your images to external services. It is required only once per working folder per device. 
 
 ![05_fig13_new](https://github.com/user-attachments/assets/fae7de30-ad25-4c59-a387-99edec333360)  
 **Figure 13.** Indexing Images for Visual Search in Settings
@@ -191,10 +191,10 @@ After indexing your images with a selected segmentation model, you can use an ex
 
 
 **To perform a visual search:**
-1. Go to your **Workspace**
-2. Click **Smart Tools `🪄`** > **Visual Search**
-3. Select an annotated shape in your image
-4. Click **Search Inside mages** 
+1. Go to your **Workspace**.
+2. Click **Smart Tools `🪄`** > **Visual Search**.
+3. Select an annotated shape in your image.
+4. Click **Search Inside mages**. 
 5. Choose the search scope: **Currently Open Images** to search within workspace images, or **All Images** to search across the entire working folder. The similarity score is shown at the bottom left of each result. You can click a search result to view it in the image.
 
 ![05_fig15_new](https://github.com/user-attachments/assets/a1330a91-a305-4dfd-b073-1470cad294bf)  
