@@ -47,4 +47,4 @@ If you work with IIIF images, IMMARKUS also gives you the flexibility to switch 
 You can also copy the manifest URL using the **Copy Manifest URL** option at the bottom of the menu to use in other services or share the URL.
 
 ![03_the-interface_fig5](https://github.com/user-attachments/assets/e6314448-4613-4219-bc72-7860914b3bb9) 
-**Figure 5.** Opening a IIIF manifest in external viewers using the **Other IIIF Viewers** menu
+**Figure 5.** Selecting an External Viewer for a IIIF Manifest in the IMMARKUS Interface
