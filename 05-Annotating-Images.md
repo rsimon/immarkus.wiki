@@ -186,8 +186,8 @@ After indexing your images with a selected segmentation model, you can use an ex
 **Figure 14.** Successful Indexing of Images for Visual Search in Settings
 
 4. You can choose from the following segmentation models for indexing in **Advanced Options**:
-    * **fastsam-s**: A fast and lightweight model for general object segmentation.
-    * **YOLO8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is particularly useful for historical maps in Chinese local gazetteers.
+    * **[fastsam-s](https://huggingface.co/qualcomm/FastSam-S)**: A fast and lightweight model for general object segmentation.
+    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is particularly useful for historical maps in Chinese local gazetteers.
 
 
 **To perform a visual search:**
