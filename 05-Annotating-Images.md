@@ -453,8 +453,8 @@ You can bookmark a group of images in your workspace and quickly return to it la
 1. Click the **Bookmark** icon in menu bar.
 2. Click **Save Bookmark**.
 3. Enter a name for the bookmark and click **Save**.
-4. TTo reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
-5. Unbookmarked image groups are cleared from the workspace when you open a new image or refresh the page. Bookmarked groups remain until you remove them.
+4. To reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
+5. Unbookmarked image groups are cleared from the workspace when you open a new image or refresh the page. Bookmarked groups remain until you delete the bookmark.
 
 ![05_annotating-images_fig43](https://github.com/user-attachments/assets/62761c95-c752-4dd4-a592-77b9f93ecd71)    
 **Figure 43.** Bookmarking Current Image Group in the Workspace
