@@ -36,7 +36,7 @@ For text in images, you can choose from commercial or open AI models, or add you
 
 * Read more about [Smart Tools](05-Annotating-Images#smart-tools)
 
-## Visual Search for Similar Elements Within and Across Images
+## Visual Search for Similar Elements within and across Images
 
 IMMARKUS features an example-based visual search to help you detect similar elements within the same image or in other images in your working folder. After a one-time local indexing of your images, you can use an existing annotation as a reference to automatically identify visually comparable regions throughout your current collection.
 
@@ -108,9 +108,9 @@ IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relat
 
 * Read more about [Exploring Data in Knowledge Graph](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph)
 
-## Multilanguage UI
+## Multilingual UI
 
-IMMARKUS supports multiple languages for its user interface. You can switch between languages (English, 日本語) from the launching page or the settings menu, making it accessible to a wider range of users.
+IMMARKUS has a multilingual user interface. You can switch between languages (currently English and Japanese) from the home page or the settings menu. Get in touch if you'd like to collaborate on adding more languages.
 
 ![01_overview_fig11](https://github.com/user-attachments/assets/1e38f2ac-7c16-4692-8a90-487de05fbec0)  
 **Figure 11.** Selecting Japanese as the Display Language in IMMARKUS
