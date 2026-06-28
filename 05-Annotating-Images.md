@@ -182,7 +182,7 @@ After indexing your images with one of the provided segmentation models, you can
 ![05_fig13_new](https://github.com/user-attachments/assets/fae7de30-ad25-4c59-a387-99edec333360)  
 **Figure 13.** Indexing Images for Visual Search in Settings
 
-![05_fig14_new](https://github.com/user-attachments/assets/3a0563f9-8cce-4de2-8c65-41620dba341b)  
+![05_fig14_new]([<img width="1212" height="542" alt="Screenshot 2026-06-21 at 14 54 14" src="https://github.com/user-attachments/assets/27f6a9e4-1f16-4c87-a680-e67d4b793883" />)  
 **Figure 14.** Successful Indexing of Images for Visual Search in Settings
 
 4. Select one of the segmentation models for indexing in **Advanced Options**:
