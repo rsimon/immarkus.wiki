@@ -177,7 +177,13 @@ After indexing your images with one of the provided segmentation models, you can
 **To index your images:**
 1. Click **Settings** in the menu bar.
 2. Select **Visual Search**.
-3. Click **Start indexing … images**. The indexing runs directly in your browser and does not upload your images to external services. This step is required only once per working folder per device. 
+3. Select one of the segmentation models for indexing in **Advanced Options**:
+    * **[fastsam-s](https://huggingface.co/qualcomm/FastSam-S)**: A fast and lightweight model for general object segmentation. This model produces many results.
+    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is particularly useful for historical maps in Chinese local gazetteers. This model produces fewer more targeted results.
+
+If you would like to add your own fine-tuned models, please get in touch.
+
+4. Click **Start indexing … images**. The indexing runs directly in the browser and does not upload your images to external services. This step is required only once per working folder per device. Images may be skipped if server access for IIIF images takes too long; indexing results are shown in Settings. 
 
 ![05_fig13_new](https://github.com/user-attachments/assets/fae7de30-ad25-4c59-a387-99edec333360)  
 **Figure 13.** Indexing Images for Visual Search in Settings
@@ -185,11 +191,7 @@ After indexing your images with one of the provided segmentation models, you can
 ![05_fig14_new](https://github.com/user-attachments/assets/27f6a9e4-1f16-4c87-a680-e67d4b793883)  
 **Figure 14.** Successful Indexing of Images for Visual Search in Settings
 
-4. Select one of the segmentation models for indexing in **Advanced Options**:
-    * **[fastsam-s](https://huggingface.co/qualcomm/FastSam-S)**: A fast and lightweight model for general object segmentation. This model produces many results.
-    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is particularly useful for historical maps in Chinese local gazetteers. This model produces fewer more targeted results.
-
-If you would like to add your own fine-tuned models, please get in touch.
+To create a new index, first delete the existing index from Settings, and follow the four steps above.
 
 **To perform a visual search:**
 1. Go to **Workspace**.
