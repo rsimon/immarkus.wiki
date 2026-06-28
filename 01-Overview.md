@@ -11,7 +11,7 @@ IMMARKUS supports importing IIIF manifests, enabling users to access and annotat
 
 ## Multi-Window Zoomable Image Annotation
 
-IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ selections. The multi-window workspace allows you to open a collection of images to annotate and compare them side-by-side. You can also bookmark a collection of images in workspace so that you can easily retrieve image groups to be examined together later.
+IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ as well as _smart AI-assisted_ selections. The multi-window workspace allows you to open a collection of images to annotate and compare them side-by-side. You can also bookmark a collection of images in workspace so that you can easily retrieve image groups to be examined together later.
 
 
 ![01_overview_fig2](https://github.com/user-attachments/assets/a119d425-db2f-4576-932e-d32a59fbbbf1)
