@@ -98,7 +98,7 @@ You can inspect individual nodes, move them, and pin them on the knowledge graph
 
 To see all annotations of a specific entity class click on an entity class node (in this case _hall building_) (**Figure 14**). You can see an overview of the related annotations and relationships for this entity class (underlined in **Figure 14**). 
 
-You can use the **expand icon** (outlined in **Figure 14**) to open the menu for the image containing the annotation. You can **Open image**  to access the individual annotations for this image in the annotation view, or **Add to workspace** to group it there with other images. When you return to the Knowledge Graph, the browser memory will have retained the selected view and node.
+You can use the **expand icon** (outlined in **Figure 14**) to open the menu for the image containing the annotation. Click **Open image**  to access the individual annotations for this image in the annotation view, or **Add to workspace** to group it there with other images. When you return to the Knowledge Graph, the browser memory will have retained the selected view and node.
 
 If the image is already in your workspace, it is marked with a green icon (circled in **Figure 14**).
 
@@ -114,7 +114,7 @@ You can hover over a snippet to see an enlarged view of the annotation.
 
 If you want to see all entity classes and relationships annotated on an individual image, click on an image node (**Figure 16**). You can hover over an annotation snippet to see an enlarged preview. 
 
-You can use the **expand icon** (outlined in **Figure 16**) to open the menu for the image. You can **Open image** in the annotation view or **Add to workspace** to group it there with other images. When you return to the Knowledge Graph, the browser memory will have retained the selected view and node.
+You can use the **expand icon** (outlined in **Figure 16**) to open the menu for the image. Click **Open image** to see it in the annotation view or **Add to workspace** to group it there with other images. When you return to the Knowledge Graph, the browser memory will have retained the selected view and node.
 
 If the image is already in your workspace, it is marked with a green icon (circled in **Figure 16**).
 
@@ -186,7 +186,7 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 
 ## Fetching Graph Search Result to Workspace
 
-You can fetch the results of your graph search to your workspace. Click **Open in workspace** at the right bottom of the graph search window to open the images from your search results to your workspace. 
+You can fetch the results of your graph search to your workspace. Click **Open in workspace** at the right bottom of the graph search window to open the images from your search results in your workspace. 
 
 ![07-fig23](https://github.com/user-attachments/assets/9f7bde47-dde2-4e13-9fa5-f6d2602dac47)  
 **Figure 23** Fetching Graph Search Result to Workspace
