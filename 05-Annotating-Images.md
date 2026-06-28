@@ -429,10 +429,10 @@ You can annotate multiple images side by side.
 
 **To add an image to the current workspace in Annotation Mode:**
 
-1. Click **Add Image** (outlined in **Figure 41**) and select the image you want to annotate together. You can search by image title or choose an image from the dropdown list.
+1. Click **Add Image** (outlined in **Figure 41**). You can search by image title or select an image from the dropdown list.
 2. Hover over a thumbnail in the dropdown list to view an enlarged preview.
 3. Click a thumbnail to add the image to the current workspace.
-4. You can drag and drop windows to move them around and change their layout.
+4. You can drag and drop windows to move them around and modify the layout.
 
 ![05_annotating-images_fig41](https://github.com/user-attachments/assets/d877c9b1-f185-48d7-a819-35ff7f27d362)    
 **Figure 41.** Adding an Image to the Current Workspace for Simultaneous Annotation
@@ -449,9 +449,9 @@ You can also send image(s) to workspace from the **Image Gallery**.
 
 # Bookmarking Image Groups in Workspace
 
-You can bookmark a group of images in your workspace and quickly return to it later.
+You can bookmark a group of images in your workspace so you can return to the collection of images later.
 
-1. Click the **Bookmark** icon in menu bar.
+1. Click the **Bookmark** icon in the menu bar.
 2. Click **Save Bookmark**.
 3. Enter a name for the bookmark and click **Save**.
 4. To reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
