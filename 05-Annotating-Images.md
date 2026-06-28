@@ -172,12 +172,12 @@ Automatically transcribe text from an image or a selected region. The transcribe
 10. Click **Delete Annotation** to remove the transcription and its bounding box.
 
 ### Visual Search
-After indexing your images with a selected segmentation model, you can use an existing annotation to find similar elements within the same image or across other images in the current workspace or working folder. You can import visual search results as new annotations. You can also inspect indexed patches and annotate them directly.
+After indexing your images with one of the provided segmentation models, you can use an existing annotation to find similar elements within the same image or across images in the current workspace or working folder. You can import visual search results as new annotations. You can also inspect indexed patches for each individual image in Image Gallery and annotate all or select regions from there.
 
 **To index your images:**
 1. Click **Settings** in the menu bar.
 2. Select **Visual Search**.
-3. Click **Start indexing … images**. The indexing runs directly in your browser and does not upload your images to external services. It is required only once per working folder per device. 
+3. Click **Start indexing … images**. The indexing runs directly in your browser and does not upload your images to external services. This step is required only once per working folder per device. 
 
 ![05_fig13_new](https://github.com/user-attachments/assets/fae7de30-ad25-4c59-a387-99edec333360)  
 **Figure 13.** Indexing Images for Visual Search in Settings
@@ -185,17 +185,18 @@ After indexing your images with a selected segmentation model, you can use an ex
 ![05_fig14_new](https://github.com/user-attachments/assets/3a0563f9-8cce-4de2-8c65-41620dba341b)  
 **Figure 14.** Successful Indexing of Images for Visual Search in Settings
 
-4. You can choose from the following segmentation models for indexing in **Advanced Options**:
-    * **[fastsam-s](https://huggingface.co/qualcomm/FastSam-S)**: A fast and lightweight model for general object segmentation.
-    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is particularly useful for historical maps in Chinese local gazetteers.
+4. Select one of the segmentation models for indexing in **Advanced Options**:
+    * **[fastsam-s](https://huggingface.co/qualcomm/FastSam-S)**: A fast and lightweight model for general object segmentation. This model produces many results.
+    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is particularly useful for historical maps in Chinese local gazetteers. This model produces fewer more targeted results.
 
+If you would like to add your own fine-tuned models, please get in touch.
 
 **To perform a visual search:**
-1. Go to your **Workspace**.
+1. Go to **Workspace**.
 2. Click **Smart Tools `🪄`** > **Visual Search**.
-3. Select an annotated shape in your image.
+3. Create or select an annotated shape in an image.
 4. Click **Search Inside mages**. 
-5. Choose the search scope: **Currently Open Images** to search within workspace images, or **All Images** to search across the entire working folder. The similarity score is shown at the bottom left of each result. You can click a search result to view it in the image.
+5. Select the search scope: **Currently Open Images** to search within workspace images, or **All Images** to search across the entire working folder. The similarity score is shown at the bottom left of each result. Click a search result to view it in the image.
 
 ![05_fig15_new](https://github.com/user-attachments/assets/a1330a91-a305-4dfd-b073-1470cad294bf)  
 **Figure 15.** Selecting an Annotated Shape and Searching for Similar Elements in Workspace and Working Folder Images
@@ -207,10 +208,10 @@ After indexing your images with a selected segmentation model, you can use an ex
 
 **To inspect indexed patches:**
 
-1. Go to the **Image Gallery**.
+1. Go to **Image Gallery**.
 2. Click the three dots in the lower right corner of an image thumbnail to open the image options.
-3. Click **Inspect Indexed Patches** to view the indexed patches of the image. You can click on a patch in the image and import it as an annotation shape.
-4. Go to the **Annotation Mode** to select the imported patch and add a tag or note to it.
+3. Click **Inspect Indexed Patches** to view the indexed patches of the image. Select one or more patches in the image to import them as annotation shapes.
+4. Go to the **Annotation Mode** to select the imported patches and add a tag or note to them.
 
 ![05_fig17_new](https://github.com/user-attachments/assets/0238c8ff-4384-41ec-869b-bdf81616d989)  
 **Figure 17.** Inspecting Indexed Patches in an Image
