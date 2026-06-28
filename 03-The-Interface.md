@@ -9,7 +9,7 @@ After [uploading an image folder](https://github.com/rsimon/immarkus/wiki/02-Imp
 7.	**About** provides project background and funding information.   
     - **IMMARKUS** provides citation information for the platform.   
     - **X-MARKUS** provides links to other modules in the X-MARKUS platform.  
-    - **Help** leads you to this wiki page.  
+    - **Help** links to this wiki page.  
 
 ![03_the-interface_fig1](https://github.com/user-attachments/assets/ef480eab-e322-498e-b863-f7fc893d4191)
 **Figure 1.** The IMMARKUS Interface Showing the Image Gallery
