@@ -116,20 +116,20 @@ Automatically transcribe text from an image or a selected region. The transcribe
     * For **vision-language models** (such as Anthropic Claude, Google Gemini, OpenAI GPT):
         * Click the **Area Selection** button (circled in blue in **Figure 8**) and select the area you want to transcribe.
         * Only the selected region will be processed.
-    * For **OCR models** (such as Azure Computer Vision, Google vision, OCR.space): 
+    * For **OCR models** (such as Google vision, OCR.space): 
         * You can transcribe the **entire image** or a **selected area**. 
         * Selecting a smaller region generally improves accuracy.
     * Currently supported services include:
         * Anthropic Claude ([how to get API key](https://docs.claude.com/en/api/overview))
-        * Azure Computer Vision ([how to get API key](https://learn.microsoft.com/en-us/rest/api/computer-vision/?utm_source=chatgpt.com))
-        * Google Gemini ([how to get API key](https://ai.google.dev/gemini-api/docs/api-key?utm_source=chatgpt.com))
-        * Google Vision ([how to get API key](https://cloud.google.com/docs/authentication/api-keys?utm_source=chatgpt.com))
-        * HuggingFace Inference ([how to get API key](https://huggingface.co/docs/hub/en/security-tokens?utm_source=chatgpt.com))
-        * HuggingFace Spaces ([use your own model on HuggingFace Spaces](https://huggingface.co/docs/hub/en/spaces-overview?utm_source=chatgpt.com))
+        * Google Gemini ([how to get API key](https://ai.google.dev/gemini-api/docs/api-key))
+        * Google Vision ([how to get API key](https://cloud.google.com/docs/authentication/api-keys))
+        * HuggingFace Inference ([how to get API key](https://huggingface.co/docs/hub/en/security-tokens))
+          * Current supproting models: [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct); [Gemma-3-27b-it](https://huggingface.co/google/gemma-3-27b-it)
+        * HuggingFace Spaces ([use your own model on HuggingFace Spaces](https://huggingface.co/docs/hub/en/spaces-overview))
         * OCR.space (no API Key required)
-        * OpenAI GPT ([how to get API key](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key?utm_source=chatgpt.com))
+        * OpenAI GPT ([how to get API key](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key))
         * Kim Sino NOM (Hán Nôm OCR model developed by project [Digitizing Việt Nam](https://www.digitizingvietnam.com/en))
-        * Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556?utm_source=chatgpt.com))
+        * Doubao 1.5 Vision Pro via Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556))
 
 4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 9**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
     
