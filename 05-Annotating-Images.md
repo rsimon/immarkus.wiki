@@ -172,14 +172,14 @@ Automatically transcribe text from an image or a selected region. The transcribe
 10. Click **Delete Annotation** to remove the transcription and its bounding box.
 
 ### Visual Search
-After indexing your images with one of the provided segmentation models, you can use an existing annotation to find similar elements within the same image or across images in the current workspace or working folder. You can import visual search results as new annotations. You can also inspect indexed patches for each individual image in Image Gallery and annotate all or select regions from there.
+After indexing your images with one of the provided segmentation models, you can use an existing annotation to search for similar elements within the same image or across images in the current workspace or working folder. The search results can be imported as new annotations. You can also browse the indexed patches for each individual image in the Image Gallery and annotate all or selected regions from there.
 
 **To index your images:**
 1. Click **Settings** in the menu bar.
 2. Select **Visual Search**.
 3. Select one of the segmentation models for indexing in **Advanced Options**:
     * **[fastsam-s](https://huggingface.co/qualcomm/FastSam-S)**: A fast and lightweight model for general object segmentation. This model produces many results.
-    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is particularly useful for historical maps in Chinese local gazetteers. This model produces fewer more targeted results.
+    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is optimized for historical maps in Chinese local gazetteers. This model produces fewer, more targeted detection results.
 
 If you would like to add your own fine-tuned models, please get in touch.
 
