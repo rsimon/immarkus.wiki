@@ -27,12 +27,12 @@ You can switch between Grid and Table view using the **Grid/Table** menu in the 
 ![03_the-interface_fig2](https://github.com/user-attachments/assets/97833974-abe7-42ed-ad51-f0cd098ccae1)
 **Figure 2.** Switching to Table View in the Image Gallery to Show Images and Subfolders in a List with Details 
 
-## Adjusting Manifest Order
+## Adjusting Image Order
 
-In the Image Gallery, you can adjust the order of manifests (images) by clicking on the **Sort** menu in the toolbar (outlined in blue in **Figure 3**). You can sort by **Manifest Name** or **Number of Annotations** in either ascending or descending order. 
+In the Image Gallery, you can adjust the order of images (IIIF Manifests) by clicking on the **Sort** menu in the toolbar (outlined in blue in **Figure 3**). You can sort by **Name** or **Number of Annotations** in either ascending or descending order. 
 
 ![03_the-interface_fig3](https://github.com/user-attachments/assets/76794f9f-fafe-4b70-9422-17c3c834db75)
-**Figure 3.** Adjusting the Order of Manifests by Manifest Name in Descending Order in the Image Gallery
+**Figure 3.** Adjusting the Order of Images by Name in Descending Order in the Image Gallery
 
 ## Hide or Show Unannotated Images and Subfolders
 
