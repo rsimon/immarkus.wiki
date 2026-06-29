@@ -258,7 +258,7 @@ You can duplicate an existing annotation to reuse its entity class, properties o
 3. Click **Duplicate this annotation** icon at the bottom of the annotation card.
 4. The duplicated annotation will appear in the list and on the image. You can then move or edit its shape, entity class, or properties as needed.
 
-![05_annotating-images_fig21_new](https://github.com/user-attachments/assets/75241ddf-32f0-45bd-8f43-67725337024b)  
+    ![05_annotating-images_fig21_new](https://github.com/user-attachments/assets/75241ddf-32f0-45bd-8f43-67725337024b)  
     **Figure 21.** Duplicating an Inscription Region of a Stele Rubbing to Reuse the Drawn Shape for a New Annotation
 
 ## Copying a Shape as an Image Snippet
@@ -321,9 +321,9 @@ The workflow for creating entities and properties follows the same steps as in [
 
 1. **Define the Entity Class**: Name the entity and set a Display Name (e.g., "gate tower").
 2. **Create Parent-Child Hierarchy**: To make your entity class a child of an existing class, type the parent class name in the **Parent Class** field (e.g. "obj_part").
-3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview (outlined in **Figure 27**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
+3. Once you have defined your new entity class as a child class, the properties of its parent class will appear in the entity preview (outlined in **Figure 28**). You can read more about inherited properties [here](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#inherited-properties).
 4. Optionally, add an **Entity Class Description** to explain its use.  
-5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 27**) to open the property editor (**Figure 28**).
+5. **Add/edit the properties**: Click the drop down menu at the bottom and click **Add Property** (circled in **Figure 28**) to open the property editor (**Figure 28**).
 
     ![05_annotating-images_fig28](https://github.com/user-attachments/assets/279737ff-2683-49ec-9131-befb110933c2)    
     **Figure 28.** Creating Entities and Properties
@@ -368,7 +368,7 @@ With the built-in color picker, you can easily select and save color values for 
 
 Using the External Authority property type allows you to associate an entity class with one or more external authority services. You can add multiple authorities per field, and multiple fields per entity class. 
 
-1. In the property editor, type a name for your property ("place ID" in **Figure 33**) and select the External Authority data type.
+1. In the property editor, type a name for your property ("place ID" in **Figure 34**) and select the External Authority data type.
 
     ![Screenshot (491)](https://github.com/rsimon/immarkus/assets/128056738/8b581e78-bb41-42d5-9664-ebae050103b4)  
     **Figure 34.** Available Options for External Authorities
@@ -451,8 +451,8 @@ You can also send image(s) to workspace from the **Image Gallery**.
 1. Click the three dots in the lower right corner to open the image options.
 2. Select **Add to Workspace**. The image will be added to the current workspace.
 
-![05_annotating-images_fig42](https://github.com/user-attachments/assets/4ff03a3a-cb4e-4eee-9024-dd37898bfb1b)    
-**Figure 42.** Adding an Image to the Current Workspace from the Image Gallery
+![05_annotating-images_fig43](https://github.com/user-attachments/assets/4ff03a3a-cb4e-4eee-9024-dd37898bfb1b)    
+**Figure 43.** Adding an Image to the Current Workspace from the Image Gallery
 
 Images can also be sent to the workspace from the **[Knowledge Graph](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#fetching-graph-search-result-to-workspace)**. See adding images from [Entity Class Nodes](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#entity-class-nodes) and [Image Nodes](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#image-nodes), and [Fetching Graph Search Results to Workspace](https://github.com/rsimon/immarkus/wiki/07-Exploring-Data-in-Knowledge-Graph#fetching-graph-search-result-to-workspace).
 
@@ -464,14 +464,14 @@ You can bookmark a group of images in your workspace so you can return to the co
 2. Click **Save Bookmark**.
 3. Enter a name for the bookmark and click **Save**.
 
-    ![05_annotating-images_fig43](https://github.com/user-attachments/assets/62761c95-c752-4dd4-a592-77b9f93ecd71)    
-    **Figure 43.** Bookmarking Current Image Group in the Workspace
+    ![05_annotating-images_fig44](https://github.com/user-attachments/assets/62761c95-c752-4dd4-a592-77b9f93ecd71)    
+    **Figure 44.** Bookmarking Current Image Group in the Workspace
 
 4. To reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
 5. You can update an existing bookmark after adding or removing images from the workspace. Click the **Bookmark** icon and select **Save Bookmark**. In the dialog, select the bookmark you want to update and click **Save** to overwrite it with the current image group.
 
-    ![05_annotating-images_fig44](https://github.com/user-attachments/assets/acd3f45b-3e6e-46e7-95a9-75ab74976eb9)    
-    **Figure 44.** Updating an Existing Bookmark in the Workspace
+    ![05_annotating-images_fig45](https://github.com/user-attachments/assets/acd3f45b-3e6e-46e7-95a9-75ab74976eb9)    
+    **Figure 45.** Updating an Existing Bookmark in the Workspace
 
 6. Unbookmarked image groups are cleared from the workspace when you open a new image or refresh the page. Bookmarked groups remain until you delete the bookmark.
     
@@ -482,19 +482,19 @@ You can compare multiple annotations directly in annotation mode to review their
 
 1. Select the first shape you want to compare.
 2. Hold `ctrl` or `shift`（`cmd` on Mac）and select the additional shape(s) for comparison.
-3. Click **Compare** (outlined in **Figure 44**) in the right panel. 
+3. Click **Compare** (outlined in **Figure 46**) in the right panel. 
 4. The selected annotations will appear in a side-by-side comparison view, where you can examine their tags and notes in parallel.
 5. You can edit, add, or update tags and notes directly within the comparison interface, then click **Save** to apply your changes.
 * You can also compare annotations across different images.
 
-![05_annotating-images_fig45_across](https://github.com/user-attachments/assets/5ae0e8aa-10d2-4086-9f13-b13f6ca1ec94)  
-**Figure 45.** Selecting Annotations for Comparison
+![05_annotating-images_fig46_across](https://github.com/user-attachments/assets/5ae0e8aa-10d2-4086-9f13-b13f6ca1ec94)  
+**Figure 46.** Selecting Annotations for Comparison
 
-![05_annotating-images_fig46_across](https://github.com/user-attachments/assets/b86d450b-ce38-4dc2-bf3d-b2b78b86176c)  
-**Figure 46.** Side-by-Side Comparison of Tags for Two Selected Annotations across Different Images
+![05_annotating-images_fig47_across](https://github.com/user-attachments/assets/b86d450b-ce38-4dc2-bf3d-b2b78b86176c)  
+**Figure 47.** Side-by-Side Comparison of Tags for Two Selected Annotations across Different Images
 
-![05_annotating-images_fig47_new](https://github.com/user-attachments/assets/6132729d-89cd-49d3-ac29-43e985181f96)  
-**Figure 47.** Side-by-Side Comparison of Auto Transcribe Results for Two Services for the Same Text
+![05_annotating-images_fig48_new](https://github.com/user-attachments/assets/6132729d-89cd-49d3-ac29-43e985181f96)  
+**Figure 48.** Side-by-Side Comparison of Auto Transcribe Results for Two Services for the Same Text
 
 # Listing and Filtering Annotations and Relations
 
@@ -503,26 +503,26 @@ In annotation mode, you can view all annotated entities and defined relationship
 You can filter the list based on **Entity Classes** or **Relationship Types**.  
 
 ![05-fig48-new](https://github.com/user-attachments/assets/32f20758-a3df-4492-b219-33eada214ee5)  
-**Figure 48.** Navigating All Annotations and Relations in the **List** View
+**Figure 49.** Navigating All Annotations and Relations in the **List** View
 
 You can filter to show only annotation cards without an entity, then select all and batch-tag them with a same entity class. For more information, see [Batch-tagging Entities of the Same Class](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#batch-tagging-entities-of-the-same-class).
 
 Alternatively, you can select or deselect multiple annotation cards individually by holding `⊞ Win` (or `Cmd` on Mac) while clicking each card.
 
-![05-fig49-new](https://github.com/user-attachments/assets/dca580f0-9bb2-43cf-bda9-4b219dbdc34d)  
-**Figure 49.** Selecting All Annotation Cards without an Entity for Batch-Tagging
+![05-fig50-new](https://github.com/user-attachments/assets/dca580f0-9bb2-43cf-bda9-4b219dbdc34d)  
+**Figure 50.** Selecting All Annotation Cards without an Entity for Batch-Tagging
 
 You can sort the annotation cards by ascending and descending chronological order of their creation and the alphabetical order of entity names, or you can customize the order by dragging the cards. 
 
 If you adjust the annotation order under **custom order**, the annotations in the exported JSON file will be arranged according to the new sequence.
 
-![05-fig50](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
-**Figure 50.** Dragging Annotation Cards in the **List** View to Change the Order
+![05-fig51](https://github.com/user-attachments/assets/75c53199-c8d0-4dc5-8b38-64cf0e6ced99)    
+**Figure 51.** Dragging Annotation Cards in the **List** View to Change the Order
 
 You can click the source or target thumbnail in the **List** view to locate the annotation in the image.
 
-![05_annotating-images_fig51](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
-**Figure 51.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
+![05_annotating-images_fig52](https://github.com/user-attachments/assets/637a643a-deda-4b9e-83c7-5eabcad95a2f)  
+**Figure 52.** Locating the Annotation in the Image for the Source Entity in the Selected Relationship "close_to"
 
 # Editing Existing Annotations and Relations
 
@@ -530,22 +530,22 @@ You can click the source or target thumbnail in the **List** view to locate the 
 
 You can view or edit an existing annotation by clicking the drawn shape in the image. This will switch the right panel to the **Selection** view, where you can see the annotation card with its tagged entity class(es) and property values. You can then edit the property values, add a tag or note, or delete the selected annotation.
 
-To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 52**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as for [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
+To edit the properties of the entity class for the selected annotation (which applies to all entities within the same class), click the `⚙` gear icon (circled in **Figure 53**) at the top right of the annotation card. The workflow for modifying entity class properties is the same as for [Adding Entities and Properties to Image Selections](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#Creating-New-Entities-and-Properties-in-Annotation-Mode) and [Data Model Mode](https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model). 
 
-![05_annotating-images_fig52](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
-**Figure 52.** Navigating an Annotation in Selection View
+![05_annotating-images_fig53](https://github.com/user-attachments/assets/d63b0acd-4496-43e1-b7c1-e1858bec6be2)  
+**Figure 53.** Navigating an Annotation in Selection View
 
 ## Editing in List View
 
 In the **List** view of the right panel, you can click the `✏️` pencil icon at the bottom right of an annotation card to modify its property values or delete it.
 
-![05_annotating-images_fig53](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
-**Figure 53.** Modifying an Annotation in **Annotation Mode**
+![05_annotating-images_fig54](https://github.com/user-attachments/assets/b9ddc9d3-a42e-4ea2-8921-09d98e242878)  
+**Figure 54.** Modifying an Annotation in **Annotation Mode**
 
 For annotated entities connected by relationships, you can click the `✏️` pencil icon to modify the relationship type or delete it.
 
-![05_annotating-images_fig54](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
-**Figure 54.** Modifying a Relationship in **Annotation Mode**
+![05_annotating-images_fig55](https://github.com/user-attachments/assets/6233da54-b0f6-4d49-9e1b-7ffd43be9f56)    
+**Figure 55.** Modifying a Relationship in **Annotation Mode**
 
 [ ⤴️ Back to Top](#top)
 
