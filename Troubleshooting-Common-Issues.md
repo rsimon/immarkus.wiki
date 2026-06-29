@@ -4,7 +4,7 @@ When working with IMMARKUS, you may occasionally encounter performance issues or
 
 ## Issues Related to Importing Images
 
-### Cache is Full (Images Load Slowly or Fail)
+### Images Loading Slowly or Failing to Load
 If images in IMMARKUS load slowly or fail to appear, your browser cache is likely full. Clearing the cache often resolves this issue.
 
 **To clear your browser cache:**
