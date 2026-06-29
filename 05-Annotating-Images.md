@@ -220,7 +220,7 @@ To create a new index, first delete the existing index from Settings, and follow
 4. You can click to select one or more patches in the image to import them as annotation shapes. Or click **Select All** and click again to deselect any patches you do not want to include.
 5. Go to **Annotation Mode** to select the imported patches and add a tag or note to them, or batch-tag entities of the same class by following the steps in [Batch-tagging Entities of the Same Class](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#batch-tagging-entities-of-the-same-class).
 
-![05_fig18_new](update-images/05_new_fig18.gif)  
+![05_fig18_new](https://github.com/user-attachments/assets/54b3bbc6-0a74-44e3-a2a2-d32602199173)  
 **Figure 18.** Batch-tagging Annotations from Indexed Patches
 
 ## Merging or Subtracting Shapes
@@ -470,7 +470,7 @@ You can bookmark a group of images in your workspace so you can return to the co
 4. To reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
 5. You can update an existing bookmark after adding or removing images from the workspace. Click the **Bookmark** icon and select **Save Bookmark**. In the dialog, select the bookmark you want to update and click **Save** to overwrite it with the current image group.
 
-    ![05_annotating-images_fig44](update-images/05_new_fig44.gif)    
+    ![05_annotating-images_fig44](https://github.com/user-attachments/assets/acd3f45b-3e6e-46e7-95a9-75ab74976eb9)    
     **Figure 44.** Updating an Existing Bookmark in the Workspace
 
 6. Unbookmarked image groups are cleared from the workspace when you open a new image or refresh the page. Bookmarked groups remain until you delete the bookmark.
