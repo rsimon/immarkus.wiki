@@ -96,7 +96,7 @@ You can inspect individual nodes, move them, and pin them on the knowledge graph
 
 ## Entity Class Nodes 
 
-To see all annotations of a specific entity class click on an entity class node (in this case _hall building_) (**Figure 14**). You can see an overview of the related annotations and relationships for this entity class (underlined in **Figure 14**). 
+To see all annotations belonging to a specific entity class, click on an entity class node (in this case _hall building_) (**Figure 14**). You can see an overview of the related annotations and relationships for this entity class (underlined in **Figure 14**). 
 
 You can use the **expand icon** (outlined in **Figure 14**) to open the menu for the image containing the annotation. Click **Open image**  to access the individual annotations for this image in the annotation view, or **Add to workspace** to group it there with other images. When you return to the Knowledge Graph, the browser memory will have retained the selected view and node.
 
