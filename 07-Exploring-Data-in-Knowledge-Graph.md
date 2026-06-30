@@ -140,7 +140,7 @@ To deselect a node in order to explore other nodes, click anywhere outside the s
 
 In **Graph Search** you can search and filter images in the current project according to metadata and/or properties; you can also export the results of your search.  
 
-Start searching by clicking the magnifying glass icon (outlined in blue on **Figure 18**). 
+Start searching by clicking the magnifying glass icon (outlined in blue on **Figure 19a**). 
 
 In **Hierarchy & Annotations** you can search either subfolders by metadata, or images by (image or subfolder) metadata, entity classes, or notes. For IIIF resources, you can also search subfolders and images using the fetched IIIF metadata.
 
