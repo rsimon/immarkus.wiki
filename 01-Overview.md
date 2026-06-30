@@ -4,7 +4,7 @@ Here are some of the highlights of what IMMARKUS offers.
 
 IMMARKUS supports importing IIIF manifests, enabling users to access and annotate images from diverse collections. By leveraging IIIF’s high-resolution image streaming, users can work with detailed zoomable images without the need for large local storage. IMMARKUS can also import metadata and annotations through IIIF.
 
-![01_overview_fig1](https://github.com/user-attachments/assets/f98d8a97-b01b-4897-84c1-2352485ec37f)  
+![01_overview_fig1](https://github.com/user-attachments/assets/156ecd43-c99b-463f-86d4-76f4e8ea4470)  
 **Figure 1.** Importing a IIIF Manifest in IMMARKUS
 
 * Read more about [Working with IIIF Sources](02-Importing-Images#working-with-iiif-sources)
@@ -14,7 +14,7 @@ IMMARKUS supports importing IIIF manifests, enabling users to access and annotat
 IMMARKUS provides a zoomable view to support the annotation and analysis of regions of all sizes, and tools for creating __rectangle__, __polygon__, __circle/ellipse__, and __path__ as well as __smart AI-assisted__ selections. The multi-window workspace allows you to open a collection of images to annotate and compare them side-by-side. You can also bookmark a collection of images in workspace so that you can easily retrieve image groups to be examined together later.
 
 
-![01_overview_fig2](https://github.com/user-attachments/assets/a119d425-db2f-4576-932e-d32a59fbbbf1)
+![01_overview_fig2](https://github.com/user-attachments/assets/f98d8a97-b01b-4897-84c1-2352485ec37f)
 **Figure 2.** Multi-Window Zoomable Image Annotation in IMMARKUS
 
 * Read more about [Annotating Multiple Images Simultaneously](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#annotating-multiple-images-simultaneously) and [Bookmarking Image Groups in Workspace](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#bookmarking-image-groups-in-workspace)
