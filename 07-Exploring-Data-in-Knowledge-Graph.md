@@ -164,10 +164,11 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
   - Search for **Subfolders** by metadata or IIIF metadata (if applicable)
   - Search for **Images** by metadata or IIIF metadata (if applicable)
   - Search for **Images** by annotated entity or note  
-  The number of images matching the query is displayed at the bottom right of the **Graph Search** dialog box (outlined in **Figure 21**).
-
+  
   ![07-fig20](https://github.com/user-attachments/assets/69c4a595-0f1e-4b76-9779-5e0fbc56c07f)  
   **Figure 20** Searching for Subfolders with *place_covered* Metadata as 汾陽  
+
+  The number of images matching the query is displayed at the bottom right of the **Graph Search** dialog box (outlined in **Figure 21**).  
 
   ![07-fig21](https://github.com/user-attachments/assets/7923254c-68ef-42dd-8975-afda0bc63ccc)  
   **Figure 21** Searching for Images with *city_wall_moat* Entity  
@@ -180,10 +181,10 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
   **Figure 22** Searching for Entity Classes with the *crossing* Relation
 
 ### Adding and Managing Conditions
-* Click **Add Condition** to add an and/or condition to your search (outlined in blue in **Figure 22**). 
-* Click **Sub-Condition** to further filter on properties of an entity class (outlined in green in **Figure 22**). 
-* Click **Dustbin** icon (outlined in red in **Figure 22**) to delete conditions or sub-conditions. 
-* Click **Clear All** button (outlined in yellow in **Figure 22**) to reset the search. 
+* Click **Add Condition** to add an and/or condition to your search (outlined in blue in **Figure 23**). 
+* Click **Sub-Condition** to further filter on properties of an entity class (outlined in green in **Figure 23**). 
+* Click **Dustbin** icon (outlined in red in **Figure 23**) to delete conditions or sub-conditions. 
+* Click **Clear All** button (outlined in yellow in **Figure 23**) to reset the search. 
 
 ![07-fig23](https://github.com/user-attachments/assets/ff335fe0-47ee-4d31-a82d-0f3ebda7bd8b)  
 **Figure 23** Searching for Images with Both *brick_arrangement* Textured City Wall Gates and Bridges
