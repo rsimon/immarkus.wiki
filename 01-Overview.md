@@ -4,7 +4,7 @@ Here are some of the highlights of what IMMARKUS offers.
 
 IMMARKUS supports importing IIIF manifests, enabling users to access and annotate images from diverse collections. By leveraging IIIF’s high-resolution image streaming, users can work with detailed zoomable images without the need for large local storage. IMMARKUS can also import metadata and annotations through IIIF.
 
-![01_overview_fig1](https://github.com/user-attachments/assets/156ecd43-c99b-463f-86d4-76f4e8ea4470)  
+![01_overview_fig1](https://github.com/user-attachments/assets/f98d8a97-b01b-4897-84c1-2352485ec37f)  
 **Figure 1.** Importing a IIIF Manifest in IMMARKUS
 
 * Read more about [Working with IIIF Sources](02-Importing-Images#working-with-iiif-sources)
