@@ -151,7 +151,7 @@ You can further explore the search results by selecting individual nodes to view
 ![07_exploring-data-in-knowledge-graph_fig19a](https://github.com/user-attachments/assets/a9ffa033-9081-4951-972a-5d7e5bcc5826)  
 **Figure 19a.** Searching Images with *bridge* Entities in Graph Search
 
-![07_exploring-data-in-knowledge-graph_fig19b](https://github.com/user-attachments/assets/1afd300c-012d-419d-bdaa-2bc237a67230)  
+![07_exploring-data-in-knowledge-graph_fig19b](https://github.com/user-attachments/assets/58056286-57f7-4b79-a557-3bd996a63e4e)  
 **Figure 19b.** Hovering over an Image Node in the Search Results for Images with *bridge* Entities
 
 
@@ -165,15 +165,15 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
   - Search for **Images** by metadata or IIIF metadata (if applicable)
   - Search for **Images** by annotated entity or note
 
-  ![07-fig20](https://github.com/user-attachments/assets/c31d6f0d-b3bd-455a-9862-40f56b1d9850)  
-  **Figure 20** Searching for Subfolders with *place_covered* Metadata as 大同  
+  ![07-fig20](https://github.com/user-attachments/assets/69c4a595-0f1e-4b76-9779-5e0fbc56c07f)  
+  **Figure 20** Searching for Subfolders with *place_covered* Metadata as 汾陽  
 
 * Relationships Mode
   - Search for **Entity Classes** by relationship
   - Search for **Images** by relationship
 
-  ![07-fig21](https://github.com/user-attachments/assets/df633e3c-4b27-4ec3-a968-a706dc642d1d)  
-  **Figure 21** Searching for Entity Classes with the *provides access to* Relation
+  ![07-fig21](https://github.com/user-attachments/assets/7e659ac3-903e-405d-9e20-cd1859438a11)  
+  **Figure 21** Searching for Entity Classes with the *Crossing* Relation
 
 ### Adding and Managing Conditions
 * Click **Add Condition** to add an and/or condition to your search (outlined in blue in **Figure 22**). 
@@ -181,8 +181,8 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 * Click **Dustbin** icon (outlined in red in **Figure 22**) to delete conditions or sub-conditions. 
 * Click **Clear All** button (outlined in yellow in **Figure 22**) to reset the search. 
 
-![07-fig22](https://github.com/user-attachments/assets/35a87422-cfd7-4840-848f-3c24b55cbaf5)  
-**Figure 22** Searching for Images with Both Stripe-Patterned Gates and Stairs
+![07-fig22](https://github.com/user-attachments/assets/2189d059-6e9f-428a-95e4-462f368f50de)  
+**Figure 22** Searching for Images with Both Brick Arrangement Textured City Wall Gates and Bridges
 
 ## Fetching Graph Search Result to Workspace
 
@@ -196,10 +196,10 @@ You can fetch the results of your graph search to your workspace. Click **Open i
 Click **Export Search Result** to export the results of your search to an .XLSX file. 
 
 
-![07_exploring-data-in-knowledge-graph_fig24](https://github.com/user-attachments/assets/b57e3d9d-1cca-4284-a7ca-a8afe4a15dae)  
+![07_exploring-data-in-knowledge-graph_fig24](https://github.com/user-attachments/assets/542fdb1d-e1bb-4dc0-a5f6-5e824b13cf3d)  
 **Figure 24** Exporting Query Results of Annotated Relationships from the Knowledge Graph
 
-![07_exploring-data-in-knowledge-graph_fig25](https://github.com/user-attachments/assets/bf7c792c-f0e6-4431-ae8d-6ad392da59c2)  
+![07_exploring-data-in-knowledge-graph_fig25](https://github.com/user-attachments/assets/ef1a8daf-0b28-40a5-8687-b98996a2487b)  
 **Figure 25** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
 
 # Combining Projects to Integrate them into a Single Knowledge Graph
