@@ -181,7 +181,7 @@ After indexing your images with one of the provided segmentation models, you can
 2. Select **Visual Search**.
 3. Select one of the segmentation models for indexing in **Advanced Options**:
     * **[fastsam-s](https://huggingface.co/qualcomm/FastSam-S)**: A fast and lightweight model for general object segmentation. This model produces many results.
-    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is optimized for historical maps in Chinese local gazetteers. This model produces fewer, more targeted detection results.
+    * **yolo8_shapes_only**: A fine-tuned YOLOv8 model for detecting and segmenting building shapes within city walls. This model is optimized for historical maps in Chinese local gazetteers. This model produces fewer, more targeted detection results. The model is contributed by [@Liu Xinran](https://github.com/Liu-Xinran6).
 
 If you would like to add your own fine-tuned models, please get in touch.
 
@@ -472,7 +472,7 @@ You can bookmark a group of images in your workspace so you can return to the co
 4. To reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
 5. You can update an existing bookmark after adding or removing images from the workspace. Click the **Bookmark** icon and select **Save Bookmark**. In the dialog, select the bookmark you want to update and click **Save** to overwrite it with the current image group.
 
-    ![05_annotating-images_fig45](https://github.com/user-attachments/assets/acd3f45b-3e6e-46e7-95a9-75ab74976eb9)    
+    ![05_annotating-images_fig45](https://github.com/user-attachments/assets/03806683-b2a6-4110-a1fa-19bd4fb46178)    
     **Figure 45.** Reopening and Updating an Existing Bookmark in the Workspace
 
 6. Unbookmarked image groups are cleared from the workspace when you open a new image or refresh the page. Bookmarked groups remain until you delete the bookmark.
