@@ -148,7 +148,7 @@ In **Relationships mode**, you can search entity classes or images by the relati
 
 You can further explore the search results by selecting individual nodes to view image or node data and/or by hovering over nodes to view the nodes to which they are related.
 
-![07_exploring-data-in-knowledge-graph_fig19a](https://github.com/user-attachments/assets/a6cc9de9-7015-45f8-a2d7-67a298057716)  
+![07_exploring-data-in-knowledge-graph_fig19a](https://github.com/user-attachments/assets/acfcb289-d7bf-426a-b74a-84f5e563626c)  
 **Figure 19a.** Searching Images with *bridge* Entities in Graph Search  
 
 ![07_exploring-data-in-knowledge-graph_fig19b](https://github.com/user-attachments/assets/e6514c1b-16b7-40a1-9196-0dc0082e8a02)  
@@ -164,16 +164,22 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
   - Search for **Subfolders** by metadata or IIIF metadata (if applicable)
   - Search for **Images** by metadata or IIIF metadata (if applicable)
   - Search for **Images** by annotated entity or note
+  The number of images matching the query is displayed at the bottom right of the **Graph Search** dialog box (outlined in **Figure 21**).
 
   ![07-fig20](https://github.com/user-attachments/assets/69c4a595-0f1e-4b76-9779-5e0fbc56c07f)  
   **Figure 20** Searching for Subfolders with *place_covered* Metadata as 汾陽  
+
+  ![07-fig21](https://github.com/user-attachments/assets/7923254c-68ef-42dd-8975-afda0bc63ccc)  
+  **Figure 21** Searching for Images with *city_wall_moat* Entity  
 
 * Relationships Mode
   - Search for **Entity Classes** by relationship
   - Search for **Images** by relationship
 
-  ![07-fig21](https://github.com/user-attachments/assets/7e659ac3-903e-405d-9e20-cd1859438a11)  
-  **Figure 21** Searching for Entity Classes with the *Crossing* Relation
+  ![07-fig22](https://github.com/user-attachments/assets/7e659ac3-903e-405d-9e20-cd1859438a11)  
+  **Figure 22** Searching for Entity Classes with the *crossing* Relation
+
+The number of 
 
 ### Adding and Managing Conditions
 * Click **Add Condition** to add an and/or condition to your search (outlined in blue in **Figure 22**). 
@@ -181,35 +187,34 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 * Click **Dustbin** icon (outlined in red in **Figure 22**) to delete conditions or sub-conditions. 
 * Click **Clear All** button (outlined in yellow in **Figure 22**) to reset the search. 
 
-![07-fig22](https://github.com/user-attachments/assets/2189d059-6e9f-428a-95e4-462f368f50de)  
-**Figure 22** Searching for Images with Both Brick Arrangement Textured City Wall Gates and Bridges
+![07-fig23](https://github.com/user-attachments/assets/ff335fe0-47ee-4d31-a82d-0f3ebda7bd8b)  
+**Figure 23** Searching for Images with Both *brick_arrangement* Textured City Wall Gates and Bridges
 
 ## Fetching Graph Search Result to Workspace
 
 You can fetch the results of your graph search to your workspace. Click **Open in workspace** at the right bottom of the graph search window to open the images from your search results in your workspace. 
 
-![07-fig23](https://github.com/user-attachments/assets/9f7bde47-dde2-4e13-9fa5-f6d2602dac47)  
-**Figure 23** Fetching Graph Search Result to Workspace
+![07-fig24](https://github.com/user-attachments/assets/9f7bde47-dde2-4e13-9fa5-f6d2602dac47)  
+**Figure 24** Fetching Graph Search Result to Workspace
 
 ## Exporting Graph Search Result
 
 Click **Export Search Result** to export the results of your search to an .XLSX file. 
 
 
-![07_exploring-data-in-knowledge-graph_fig24](https://github.com/user-attachments/assets/542fdb1d-e1bb-4dc0-a5f6-5e824b13cf3d)  
-**Figure 24** Exporting Query Results of Annotated Relationships from the Knowledge Graph
+![07_exploring-data-in-knowledge-graph_fig25](https://github.com/user-attachments/assets/542fdb1d-e1bb-4dc0-a5f6-5e824b13cf3d)  
+**Figure 25** Exporting Query Results of Annotated Relationships from the Knowledge Graph
 
-![07_exploring-data-in-knowledge-graph_fig25](https://github.com/user-attachments/assets/ef1a8daf-0b28-40a5-8687-b98996a2487b)  
-**Figure 25** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
+![07_exploring-data-in-knowledge-graph_fig26](https://github.com/user-attachments/assets/eccaae43-2dcf-4de9-85d8-c073380fcd7f)  
+**Figure 26** Exporting Annotations, Relationships, and Full Metadata from an Image Search in the Knowledge Graph
 
 # Combining Projects to Integrate them into a Single Knowledge Graph
 You can merge multiple IMMARKUS projects to create a unified knowledge graph that connects related content. This makes it easier to explore relationships among overlapping or complementary materials within a single, integrated view. If entity classes overlap between projects, you can choose which one to retain or adjust your data model JSON file to unify them as needed.
 
-For example, as shown in **Figure 26**, combining city maps from gazetteers and site images from archaeological reports allows for a comparative analysis of how the same infrastructure (e.g., the Yangzhou city wall) and its components (e.g., moat, watergate, barbican) are represented across different sources. 
+For example, as shown in **Figure 27**, combining city maps from gazetteers and site images from archaeological reports allows for a comparative analysis of how the same infrastructure (e.g., the Yangzhou city wall) and its components (e.g., moat, watergate, barbican) are represented across different sources. 
 
-![07_exploring-data-in-knowledge-graph_fig26](https://github.com/user-attachments/assets/2bfff79b-2e98-4c95-bd2d-5513f3c0cad7)  
-
-**Figure 26.** Navigating Representations of the Barbican of the Yangzhou City Wall in a Gazetteer City Map (Outlined in Blue) and an Archaeological Site Image (Outlined in Yellow) in an Integrated Knowledge Graph
+![07_exploring-data-in-knowledge-graph_fig27](https://github.com/user-attachments/assets/2bfff79b-2e98-4c95-bd2d-5513f3c0cad7)  
+**Figure 27.** Navigating Representations of the Barbican of the Yangzhou City Wall in a Gazetteer City Map (Outlined in Blue) and an Archaeological Site Image (Outlined in Yellow) in an Integrated Knowledge Graph
 
 
 ## Merging Data Models from Different Projects
@@ -222,15 +227,15 @@ To merge data models from different projects:
 2. Click **Export** in the left sidebar and select **Data Model**.
 3. Export **Entity Classes**, **Relationship Types**, **Image Metadata Schemas**, **Folder Metadata Schemas** separately. 
  
-    ![07_exploring-data-in-knowledge-graph_fig27](https://github.com/user-attachments/assets/5b235b17-cfe7-40c6-9e20-4e6e61b6b1d5)  
-    **Figure 27.** Exporting Data Model Components in Project A for Merging
+    ![07_exploring-data-in-knowledge-graph_fig28](https://github.com/user-attachments/assets/5b235b17-cfe7-40c6-9e20-4e6e61b6b1d5)  
+    **Figure 28.** Exporting Data Model Components in Project A for Merging
 
 4. Open the second project in a new window.
 5. Click **Data Model** in the left sidebar.
 6. Under **Entity Classes**, click **Import Model** and then **Upload Datamodel File** in the pop-up window. You can choose whether to keep or replace existing classes when overlaps occur.  
 
-    ![07_exploring-data-in-knowledge-graph_fig28](https://github.com/user-attachments/assets/044cf17b-f45f-4bff-a35a-478c4e73545a)  
-    **Figure 28.** Importing Entity Classes from Project A into Project B for Merging
+    ![07_exploring-data-in-knowledge-graph_fig29](https://github.com/user-attachments/assets/044cf17b-f45f-4bff-a35a-478c4e73545a)  
+    **Figure 29.** Importing Entity Classes from Project A into Project B for Merging
 
 7. Repeat the same process for **Relationship Types**, **Image Metadata Schemas**, and **Folder Metadata Schemas**.
 8. Click **Export** in the left sidebar and select **Data Model** to export the merged models.
@@ -242,14 +247,14 @@ To merge data models from different projects:
 3. Click **Data Model** in the left sidebar.
 4. Under **Entity Classes**, click **Import Model** and then **Upload Datamodel File** in the pop-up window to import the merged entity classes.  
 
-    ![07_exploring-data-in-knowledge-graph_fig29](https://github.com/user-attachments/assets/ec0196ff-c1aa-4a03-89b0-009f8a92ed2e)  
-    **Figure 29.** Importing Merged Entity Classes into the Consolidated Project
+    ![07_exploring-data-in-knowledge-graph_fig30](https://github.com/user-attachments/assets/ec0196ff-c1aa-4a03-89b0-009f8a92ed2e)  
+    **Figure 30.** Importing Merged Entity Classes into the Consolidated Project
 
 5. Repeat the same process for **Relationship Types**, **Image Metadata Schemas**, and **Folder Metadata Schemas**.
 6. Click **Knowledge Graph** in the left sidebar to view the integrated knowledge graph across the combined projects. 
  
-    ![07_exploring-data-in-knowledge-graph_fig30](https://github.com/user-attachments/assets/26628e56-ae72-4307-8781-8a2d5821eb2b)  
-    **Figure 30.** Viewing the Integrated Knowledge Graph in the Consolidated Project
+    ![07_exploring-data-in-knowledge-graph_fig31](https://github.com/user-attachments/assets/26628e56-ae72-4307-8781-8a2d5821eb2b)  
+    **Figure 31.** Viewing the Integrated Knowledge Graph in the Consolidated Project
 
 7. You can continue annotating images and creating relationships in the consolidated project using the merged data model.
 
