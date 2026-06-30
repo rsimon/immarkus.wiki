@@ -148,10 +148,10 @@ In **Relationships mode**, you can search entity classes or images by the relati
 
 You can further explore the search results by selecting individual nodes to view image or node data and/or by hovering over nodes to view the nodes to which they are related.
 
-![07_exploring-data-in-knowledge-graph_fig19a](https://github.com/user-attachments/assets/a9ffa033-9081-4951-972a-5d7e5bcc5826)  
-**Figure 19a.** Searching Images with *bridge* Entities in Graph Search
+![07_exploring-data-in-knowledge-graph_fig19a](https://github.com/user-attachments/assets/a6cc9de9-7015-45f8-a2d7-67a298057716)  
+**Figure 19a.** Searching Images with *bridge* Entities in Graph Search  
 
-![07_exploring-data-in-knowledge-graph_fig19b](https://github.com/user-attachments/assets/58056286-57f7-4b79-a557-3bd996a63e4e)  
+![07_exploring-data-in-knowledge-graph_fig19b](https://github.com/user-attachments/assets/e6514c1b-16b7-40a1-9196-0dc0082e8a02)  
 **Figure 19b.** Hovering over an Image Node in the Search Results for Images with *bridge* Entities
 
 
