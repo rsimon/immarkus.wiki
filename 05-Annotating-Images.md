@@ -203,7 +203,7 @@ To create a new index, first delete the existing index from Settings, and follow
 5. Select the search scope: **Currently Open Images** to search within workspace images, or **All Images** to search across the entire working folder. You can also search by image file name and select specific images to customize the search scope. The similarity score is shown at the bottom left of each result. Click a search result to view it in the original image.
 
 ![05_fig15_new](https://github.com/user-attachments/assets/2feafe94-5538-4151-9068-734274cfcbb7)  
-**Figure 15.** Selecting an Annotated Shape and Searching for Similar Elements in Workspace and Working Folder Images
+**Figure 15.** Selecting an Annotated Shape and Searching for Similar Elements in Workspace, Working Folder Images, or a Customized Scope Defined by Searching Image File Names
 
 6. Select one or multiple search results and click **Import...Annotations**. The imported annotations inherit the entity class and properties of the example annotation, which you can edit afterwards as needed.
 
