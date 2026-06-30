@@ -38,7 +38,7 @@ In the Image Gallery, you can adjust the order of images (IIIF Manifests) by cli
 
 In the Image Gallery, you can click **Hide Unannotated** to display only images and subfolders that contain annotations. To return to the full view, click **Show Unannotated** to display all images and subfolders again.
 
-![03_the-interface_fig4](https://github.com/user-attachments/assets/e3521622-9d3c-4407-9698-41b33bb81c64) 
+![03_the-interface_fig4](https://github.com/user-attachments/assets/e3521622-9d3c-4407-9698-41b33bb81c64)  
 **Figure 4.** Hiding Images without Annotations by Clicking **Hide Unannotated**; Hidden Images Can Be Shown Again by Clicking **Show Unannotated** 
 
 ## Viewing IIIF Folders in External Viewers
