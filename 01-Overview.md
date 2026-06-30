@@ -40,7 +40,7 @@ For text in images, you can choose from commercial or open AI models, or add you
 
 In 2026 we added visual search to IMMARKUS to assist with the detection of similar elements within the same image or across images in your workspace and working folder. After a one-time local indexing of your images, you can use an existing annotation as a reference to automatically identify similar regions throughout your current collection.
 
-![01_overview_fig5](https://github.com/user-attachments/assets/b140b065-c266-4343-8ffd-09eab728303f)
+![01_overview_fig5](https://github.com/user-attachments/assets/49623a74-d3a5-41bf-976b-504d2bfeb31b)  
 **Figure 5.** Visual Search for Similar Pagoda Shapes in IMMARKUS 
 
 * Read more about [Visual Search](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#visual-search)
