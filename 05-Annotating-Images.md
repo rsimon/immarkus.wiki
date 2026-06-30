@@ -466,14 +466,14 @@ You can bookmark a group of images in your workspace so you can return to the co
 2. Click **Save Bookmark**.
 3. Enter a name for the bookmark and click **Save**.
 
-    ![05_annotating-images_fig44](https://github.com/user-attachments/assets/62761c95-c752-4dd4-a592-77b9f93ecd71)    
+    ![05_annotating-images_fig44](https://github.com/user-attachments/assets/23777716-2162-4616-aaf2-a86226c11def)  
     **Figure 44.** Bookmarking Current Image Group in the Workspace
 
 4. To reopen a saved bookmark, click the **Bookmark** icon and select it from the dropdown list.
 5. You can update an existing bookmark after adding or removing images from the workspace. Click the **Bookmark** icon and select **Save Bookmark**. In the dialog, select the bookmark you want to update and click **Save** to overwrite it with the current image group.
 
     ![05_annotating-images_fig45](https://github.com/user-attachments/assets/acd3f45b-3e6e-46e7-95a9-75ab74976eb9)    
-    **Figure 45.** Updating an Existing Bookmark in the Workspace
+    **Figure 45.** Reopening and Updating an Existing Bookmark in the Workspace
 
 6. Unbookmarked image groups are cleared from the workspace when you open a new image or refresh the page. Bookmarked groups remain until you delete the bookmark.
     
