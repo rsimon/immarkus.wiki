@@ -163,7 +163,7 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 * Hierarchy & Annotations Mode
   - Search for **Subfolders** by metadata or IIIF metadata (if applicable)
   - Search for **Images** by metadata or IIIF metadata (if applicable)
-  - Search for **Images** by annotated entity or note
+  - Search for **Images** by annotated entity or note  
   The number of images matching the query is displayed at the bottom right of the **Graph Search** dialog box (outlined in **Figure 21**).
 
   ![07-fig20](https://github.com/user-attachments/assets/69c4a595-0f1e-4b76-9779-5e0fbc56c07f)  
@@ -178,8 +178,6 @@ In the **Graph Search** dialog box, you can define conditions or combinations of
 
   ![07-fig22](https://github.com/user-attachments/assets/7e659ac3-903e-405d-9e20-cd1859438a11)  
   **Figure 22** Searching for Entity Classes with the *crossing* Relation
-
-The number of 
 
 ### Adding and Managing Conditions
 * Click **Add Condition** to add an and/or condition to your search (outlined in blue in **Figure 22**). 
