@@ -115,6 +115,8 @@ IMMARKUS has a multilingual user interface. You can switch between languages (cu
 ![01_overview_fig11](https://github.com/user-attachments/assets/1e38f2ac-7c16-4692-8a90-487de05fbec0)  
 **Figure 11.** Selecting Japanese as the Display Language in IMMARKUS
 
+Japanese UI support was added with contribution from [@nakamura196](https://github.com/nakamura196).Get in touch if you'd like to collaborate on adding more languages.
+
 ## Other IMMARKUS resources
 - [**Upcoming Events**](https://www.infrastructurelives.eu/events/) hosted by the [RegInfra](https://www.infrastructurelives.eu/) project
 - [**Previous Workshop Recording**](https://www.infrastructurelives.eu/events/30-03-2026-video-iiif-friday-immarkus-workshop/) for [IIIF‑Friday 13: IMARKUS‑workshop](https://meemoo.be/nl/vormingen-en-events/iiif-friday-13-immarkus-workshop?ref=editor.infrastructurelives.eu), hosted by [meemoo](https://meemoo.be/en?ref=editor.infrastructurelives.eu)
