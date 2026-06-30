@@ -110,7 +110,7 @@ IMMARKUS features a **Knowledge Graph** Mode for visualizing and exploring relat
 
 ## Multilingual UI
 
-IMMARKUS has a multilingual user interface. You can switch between languages (currently English and Japanese) from the home page or the settings menu. Japanese UI support was added with contribution from [@nakamura196](https://github.com/nakamura196). Get in touch if you'd like to collaborate on adding more languages.
+IMMARKUS has a multilingual user interface. You can switch between languages (currently English and Japanese) from the home page or the settings menu. Japanese UI support was added with contribution from [@Satoru Nakamura](https://github.com/nakamura196). Get in touch if you'd like to collaborate on adding more languages.
 
 ![01_overview_fig11](https://github.com/user-attachments/assets/1e38f2ac-7c16-4692-8a90-487de05fbec0)  
 **Figure 11.** Selecting Japanese as the Display Language in IMMARKUS
