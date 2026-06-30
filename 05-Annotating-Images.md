@@ -121,7 +121,9 @@ Automatically transcribe text from an image or a selected region. The transcribe
         * Selecting a smaller region generally improves accuracy.
     * Currently supported services include (This list may change over time. Suggestions for additional models and collaboration are welcome at [infrastructurelives@kuleuven.be](mailto:infrastructurelives@kuleuven.be)):
         * Anthropic Claude ([how to get API key](https://docs.claude.com/en/api/overview))
+          * Current supported models: Claude Opus 4.8; Claude Sonnet 4.6
         * Google Gemini ([how to get API key](https://ai.google.dev/gemini-api/docs/api-key))
+          * Current supported models: Gemini-2.0-flash; Gemini-2.5-flash; Gemini-3.1-pro-preview
         * Google Vision ([how to get API key](https://cloud.google.com/docs/authentication/api-keys))
         * HuggingFace Inference ([how to get API key](https://huggingface.co/docs/hub/en/security-tokens))
           * Current supported models: [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct); [Gemma-3-27b-it](https://huggingface.co/google/gemma-3-27b-it)
