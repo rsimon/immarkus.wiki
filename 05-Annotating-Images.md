@@ -119,7 +119,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
     * For **OCR models** (such as Google vision, OCR.space): 
         * You can transcribe the **entire image** or a **selected area**. 
         * Selecting a smaller region generally improves accuracy.
-    * Currently supported services include (This list may change over time. Suggestions for additional models and collaboration are welcome at [infrastructurelives@kuleuven.be](mailto:infrastructurelives@kuleuven.be)):
+    * Currently supported services include:
         * Anthropic Claude ([how to get API key](https://docs.claude.com/en/api/overview))
           * Currently supported models: Claude Opus 4.8; Claude Sonnet 4.6
         * Google Gemini ([how to get API key](https://ai.google.dev/gemini-api/docs/api-key))
@@ -132,6 +132,8 @@ Automatically transcribe text from an image or a selected region. The transcribe
         * OpenAI GPT ([how to get API key](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key))
         * Kim Sino NOM (Hán Nôm OCR model developed by project [Digitizing Việt Nam](https://www.digitizingvietnam.com/en))
         * Doubao 1.5 Vision Pro via Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556))
+
+This list may change over time. Suggestions for additional models and collaboration are welcome at [infrastructurelives@kuleuven.be](mailto:infrastructurelives@kuleuven.be).
 
 4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 9**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
     
