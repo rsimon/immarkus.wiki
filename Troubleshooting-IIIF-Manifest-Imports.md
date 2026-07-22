@@ -99,7 +99,7 @@ This error means the collection server couldn't successfully deliver the manifes
 
 - `404 Not Found`: The manifest URL doesn't exist on the server.
 - `403 Forbidden`: The manifest requires authentication or access is restricted.
-- `500 Internal Server Error`: The server encountered an interal problem processing the request.
+- `500 Internal Server Error`: The server encountered an internal problem processing the request.
 
 __What you can do:__
 
