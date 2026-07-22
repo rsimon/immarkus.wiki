@@ -79,7 +79,7 @@ Explain that the manifest loads, but image access from external tools appears re
 
 ### 4. Error: "Invalid URL: web page"
 
-This error appears when you've entered a URL that points to a regular web page rather than a IIIF manifest. (This often happens when you accidentally paste the URL of the page displaying the zoomable image rather than the manifest itself.)
+This error appears when you have entered a URL that points to a regular web page rather than a IIIF manifest. (This often happens when you accidentally paste the URL of the page displaying the zoomable image rather than the manifest itself.)
 
 __What you can do:__
 
@@ -87,7 +87,7 @@ __What you can do:__
 
 ### 5. Error: "Invalid URL: image file"
 
-This error occurs when you've entered a URL that points directly to an image file (.jpg or .png). IMMARKUS does not support importing image files from URLs directly. 
+This error occurs when you have entered a URL that points directly to an image file (.jpg or .png). IMMARKUS does not support importing image files from URLs directly. 
 
 __What you can do:__
 
@@ -114,4 +114,4 @@ If these solutions don't resolve your issue or you encounter an error not listed
 - The exact URL you are trying to import
 - The complete error message
 - Screenshots illustrating the issue
-- A summary of troubleshooting steps you've already attempted
+- A summary of troubleshooting steps you have already attempted
