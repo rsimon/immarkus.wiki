@@ -1,6 +1,6 @@
 When working with IMMARKUS, you may occasionally encounter performance issues or application errors. This page covers the most frequently reported problems and how to resolve them. 
 
-*(Note: If you are experiencing issues specifically related to manifests, please refer to our dedicated Troubleshooting [IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports) section.)*
+*(Note: If you are experiencing issues specifically related to IIIF manifests, please refer to the dedicated Troubleshooting [IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports) section.)*
 
 ## Issues Related to Importing Images
 
