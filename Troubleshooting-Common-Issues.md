@@ -35,3 +35,4 @@ If the interface hangs or becomes unresponsive while trying to automatically sel
 If the progress bar for indexing images halts and fails to complete, consider these potential fixes:
 * **Check connection:** Verify that your internet connection to the server remains stable.
 * **Reload and try again:** If it remains stuck, reload and try again. Ensure your computer does not go to sleep.
+* **IIIF manifest issues:** IMMARKUS will try to skip manifests that cannot be accessed and produce an error list after the indexing process is completed. Check the Troubleshooting [IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports) section for help with common IIIF access issues.
