@@ -34,6 +34,8 @@ __Examples:__ Make sure you import the IIIF manifest URL (green), not the web pa
 
 ![troubleshoot_tip2](https://github.com/user-attachments/assets/1d3d9147-da44-4fdf-b701-763e4d58c685)  
 
+As illustrated in these examples, you can also find the correct URL in the manifest @id field.
+
 ### 2. Error: "The provided input is not a valid URL"
 
 This error appears when the URL is incorrectly formatted. Note that IMMARKUS requires secure HTTPS URLs–standard browser security will otherwise prevent importing content from non-secure HTTP sites.
