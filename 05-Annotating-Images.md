@@ -133,7 +133,7 @@ Automatically transcribe text from an image or a selected region. The transcribe
         * Kim Sino NOM (Hán Nôm OCR model developed by project [Digitizing Việt Nam](https://www.digitizingvietnam.com/en))
         * Doubao 1.5 Vision Pro via Volcano Engine ([how to get API key](https://www.volcengine.com/docs/6291/216556))
 
-This list may change over time. Suggestions for additional models and collaboration are welcome at [infrastructurelives@kuleuven.be](mailto:infrastructurelives@kuleuven.be).
+<mark> This list may change over time. Suggestions for additional models and collaboration are welcome at [infrastructurelives@kuleuven.be](mailto:infrastructurelives@kuleuven.be).</mark> 
 
 4. Set your Endpoint and API key as required, select the image area, then click **Run Transcription** (outlined in **Figure 9**). For some services, you can choose how the text is grouped in the results, for example, merged by word, sentence, or paragraph.
     
