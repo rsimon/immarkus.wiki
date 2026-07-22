@@ -1,6 +1,6 @@
 When working with IMMARKUS, you may occasionally encounter performance issues or application errors. This page covers the most frequently reported problems and how to resolve them. 
 
-*(Note: If you are experiencing issues specifically related to IIIF manifests, please refer to the dedicated Troubleshooting [IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports) section.)*
+*(Note: If you are experiencing issues specifically related to IIIF manifests, please refer to the dedicated [Troubleshooting IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports) section.)*
 
 ## Issues Related to Importing Images
 
@@ -34,5 +34,5 @@ If the interface hangs or becomes unresponsive while trying to automatically sel
 ### Getting Stuck When Indexing Images for [Visual Search](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#visual-search)
 If the progress bar for indexing images halts and fails to complete, consider these potential fixes:
 * **Check connection:** Verify that your internet connection to the server remains stable.
-* **Reload and try again:** If it remains stuck, reload and try again. Ensure your computer does not go to sleep.
-* **IIIF manifest issues:** IMMARKUS will try to skip manifests that cannot be accessed and produce an error list after the indexing process is completed. Check the Troubleshooting [IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports) section for help with common IIIF access issues.
+* **Reload and try again:** If it remains stuck, reload and try again. Ensure your computer does not go to sleep during indexing.
+* **IIIF manifest issues:** IMMARKUS will try to skip manifests that cannot be accessed and produce an error list after the indexing process is completed. Check the [Troubleshooting IIIF Manifest Imports](https://github.com/rsimon/immarkus/wiki/Troubleshooting-IIIF-Manifest-Imports) section for help with common IIIF access issues.
