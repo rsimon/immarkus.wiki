@@ -12,6 +12,7 @@ Each property is exported as a column followed by the image snippet, the file na
 You can opt to export annotations with or without image snippets. In the former case, you can export with either bounding boxes or exact shapes.
 
 ![08_exporting-data_fig1] (https://github.com/user-attachments/assets/1dbc68a3-5034-488c-ab00-414222c437e3) 
+
 **Figure 1.** Exporting Annotations
 
 ![08_exporting-data_fig2](https://github.com/user-attachments/assets/ffe077c4-b719-432c-a26a-ad1138512462)    
