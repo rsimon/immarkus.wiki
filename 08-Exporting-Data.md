@@ -9,9 +9,9 @@ Click and download **Annotations**.
  2. **Annotations and Images**: generates one XLSX file with multiple worksheets. Each worksheet is for each top-level (parent) entity class. 
 Each property is exported as a column followed by the image snippet, the file name, the annotation ID, and the time when the annotation was created.
 
-For image snippets, you can choose to export them as either with bounding boxes or exact shapes.
+You can opt to export annotations with or without image snippets. In the former case, you can export with either bounding boxes or exact shapes.
 
-![08_exporting-data_fig1](https://github.com/user-attachments/assets/6528d079-adab-4744-aeac-4ae5843230f9)  
+<img width="1216" height="786" alt="Screenshot 2026-07-22 at 17 19 13" src="https://github.com/user-attachments/assets/1dbc68a3-5034-488c-ab00-414222c437e3" /> 
 **Figure 1.** Exporting Annotations
 
 ![08_exporting-data_fig2](https://github.com/user-attachments/assets/ffe077c4-b719-432c-a26a-ad1138512462)    
