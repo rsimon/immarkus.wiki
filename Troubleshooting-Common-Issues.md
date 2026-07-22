@@ -26,11 +26,12 @@ If a IIIF manifest imports successfully, but the images render as solid grey box
 ## Issues Related to Annotating Images with Smart Tools
 
 ### Getting Stuck in [Auto Select](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#auto-select)
-If the interfacehangs or becomes unresponsive while trying to automatically select or bound an area, try the following steps:
-* **Refresh the interface:** Reload the page to reset the selection state.
+If the interface hangs or becomes unresponsive while trying to automatically select or bound an area, try the following steps:
+* **Refresh the interface:** Reload the page to reset the selection.
 * **Adjust the detection area:** Extremely high-resolution images or IIIF manifests can slow down the autoselect algorithm. Try zooming in closer to your target; this narrows the detection area, reduces visual clutter, and allows the algorithm to focus on and detect the object faster.
 
 
 ### Getting Stuck When Indexing Images for [Visual Search](https://github.com/rsimon/immarkus/wiki/05-Annotating-Images#visual-search)
 If the progress bar for indexing images halts and fails to complete, consider these potential fixes:
 * **Check connection:** Verify that your internet connection to the server remains stable.
+* **Reload and try again:** If it remains stuck, reload and try again. Ensure your computer does not go to sleep.
