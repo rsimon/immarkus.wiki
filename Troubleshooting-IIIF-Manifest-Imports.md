@@ -6,7 +6,7 @@ This error indicates that the collection that hosts the manifest may possibly bl
 
 __What you can do:__
 
-- __Verify the manifest link:__ Ensure you are using the correct manifest URL. A common mistake is pasting the URL of a page displaying the zoomable image rather than the manifest, which may also lead to this error. Note that in some collections, the manifest URL can be a bit hard to find. You may have to scroll down or open an additional dropdown to get to it. We have collected some examples below.
+- __Verify the manifest link:__ Ensure you are using the correct manifest URL. A common mistake is pasting the URL of a page displaying the zoomable image rather than the manifest. Note that in some collections, the manifest URL can be difficult to locate. You may have to scroll down or open an additional menu or dropdown list to get to it. We have collected some examples below.
 
 - __Test in other viewers:__ Try opening the manifest in alternative viewers like [Universal Viewer](https://universalviewer.io/) or [Theseus Viewer](https://theseusviewer.org/). If the manifest doesn’t load there either, the issue is with the source server, not IMMARKUS.
 
