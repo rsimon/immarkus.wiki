@@ -109,7 +109,7 @@ __What you can do:__
 
 ## Need Further Assistance?
 
-If these solutions don't resolve your issue or you encounter an error not listed above, please contact us at [infrastructurelives@kuleuven.be](mailto:infrastructurelives@kuleuven.be). To help us diagnose your problem, please include:
+If these solutions do not resolve your issue or you encounter an error not listed above, please contact us at [infrastructurelives@kuleuven.be](mailto:infrastructurelives@kuleuven.be). To help us diagnose your problem, please include:
 
 - The exact URL you are trying to import
 - The complete error message
