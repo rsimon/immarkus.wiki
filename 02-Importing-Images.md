@@ -1,4 +1,4 @@
-IMMARKUS stores annotations locally and works best with **Chrome** or **Edge** on the desktop. You can also access and work with IMMARKUS on these browsers on newer mobile devices. This relies on an experimental browser feature, so not all browsers are currently supported (see [browser compatibility table](https://developer.mozilla.org/en-US/docs/Web/API/Window/showDirectoryPicker#browser_compatibility)).
+IMMARKUS stores annotations locally and works best with **Chrome** or **Edge** on the desktop. You can also access and work with IMMARKUS on these browsers on newer mobile devices. Because it relies on an experimental browser feature, not all browsers are currently supported (see [browser compatibility table](https://developer.mozilla.org/en-US/docs/Web/API/Window/showDirectoryPicker#browser_compatibility)).
 
 1. To start working with images in IMMARKUS, create or locate a folder with JPEG or PNG files on your computer. If you prefer to work with IIIF images, select or create a folder within which to import IIIF Manifests.
 
