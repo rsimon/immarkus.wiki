@@ -32,3 +32,19 @@ Hilde De Weerdt, Rainer Simon, Dawn Zhuang, Lee Sunkyu, and Iva Stojević. Image
 **Code**:
 
 Rainer Simon. IMMARKUS: Image Annotation in X-MARKUS. 2024-. [github.com/rsimon/immarkus](https://github.com/rsimon/immarkus) 
+
+# **IMMARKUS in Use**
+
+Have you written a blog post, tutorial, or case study about using IMMARKUS? We would love to hear about it and feature it here!
+
+- **“Creating and Downloading Annotations.”** *IIIF Online Workshop*.  
+  [https://training.iiif.io/digital-humanities/day-four/annotating-immarkus.html](https://training.iiif.io/digital-humanities/day-four/annotating-immarkus.html)  
+  *A hands-on tutorial on using IMMARKUS to annotate images from IIIF manifests and view the resulting annotations. Part of the official IIIF training documentation and workshop materials maintained by the [IIIF Consortium](https://iiif.io/community/consortium/).*
+
+- **Brian Wong**, “Mapping Prefectural-Level Financial Mobilisation in Wartime Japan,” *The Digital Orientalist*, 6 October 2026.  
+  https://digitalorientalist.com/2026/10/06/mapping-prefectural-level-financial-mobilisation-in-wartime-japan/  
+  *Uses IMMARKUS for AI-assisted OCR and transcription of historical Japanese sources.*
+
+- **Shawn Graham**, “Image Annotation: for Training or Insight? Roboflow & IMMARKUS,” *Electric Archaeology*, 3 September 2026.  
+  https://electricarchaeology.ca/2026/09/03/image-annotation-for-training-or-insight-roboflow-immarkus/  
+  *Discusses IMMARKUS for semantic image annotation, custom annotation models, and knowledge-graph exploration.*
