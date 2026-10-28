@@ -37,6 +37,10 @@ Rainer Simon. IMMARKUS: Image Annotation in X-MARKUS. 2024-. [github.com/rsimon/
 
 Have you written a blog post, tutorial, or case study about using IMMARKUS? We would love to hear about it and feature it here!
 
+- **Digitizing Vietnam**, "Image OCR Platform."  
+  [https://ocr.digitizingvietnam.com/en](https://ocr.digitizingvietnam.com/en)  
+  *An integration of IMMARKUS supporting OCR, transcription, and annotation workflows for Vietnam-related images of texts. The platform is part of the [Digitizing Vietnam](https://www.digitizingvietnam.com/en) reseearch hub.*
+
 - **“Creating and Downloading Annotations.”** *IIIF Online Workshop*.  
   [https://training.iiif.io/digital-humanities/day-four/annotating-immarkus.html](https://training.iiif.io/digital-humanities/day-four/annotating-immarkus.html)  
   *A hands-on tutorial on using IMMARKUS to annotate images from IIIF manifests and view the resulting annotations. Part of the official IIIF training documentation and workshop materials maintained by the [IIIF Consortium](https://iiif.io/community/consortium/).*
