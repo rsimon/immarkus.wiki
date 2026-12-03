@@ -45,7 +45,7 @@ Have you written a blog post, tutorial, or case study about using IMMARKUS? We w
   [https://training.iiif.io/digital-humanities/day-four/annotating-immarkus.html](https://training.iiif.io/digital-humanities/day-four/annotating-immarkus.html)  
   *A hands-on tutorial on using IMMARKUS to annotate images from IIIF manifests and view the resulting annotations. Part of the official IIIF training documentation and workshop materials maintained by the [IIIF Consortium](https://iiif.io/community/consortium/).*
 
-- **Iva Stojević**, “Materiality and Construction: Exploring the Extraordinary and the Mundane in the Layers of Yangzhou City Walls*, November 2026.  
+- **Iva Stojević**, “Materiality and Construction: Exploring the Extraordinary and the Mundane in the Layers of Yangzhou City Walls,” *Journal of Urban Archaeology 14*, November 2026.  
   [https://www.brepolsonline.net/content/journals/10.1484/J.JUA.5.156276/](https://www.brepolsonline.net/content/journals/10.1484/J.JUA.5.156276/)  
   *Uses IMMARKUS to annotate images from archaeological excavation reports with a customized schema, building a timeline of the Yangzhou city wall's construction from its stratigraphy, materials, and structures and showing how these processes shaped time and space in Yangzhou.*
 
